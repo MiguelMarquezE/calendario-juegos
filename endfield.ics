@@ -11,18 +11,25 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:endfield-1.7@calendario-juegos
-DTSTAMP:20261217T133000Z
-SEQUENCE:4
+DTSTAMP:20261217T140057Z
+SEQUENCE:5
 DTSTART:20261125T040000Z
 DTEND:20270107T040000Z
 SUMMARY:Arknights: Endfield 1.7 - Kay
 DESCRIPTION:Nombre de la versión: Meeting You in the World o'Shrooms\nEsta
  do: CONFIRMADA (versión en curso).\nNuevo: Kay · Mimino gratis.\n\nEQUIP
- OS SUGERIDOS:\n- Kay: 6★ Vanguard de Naturaleza (lanza) / soporte y habi
- litadora · arma Sweet Deal (alternativa: Raid Comet) (Fuente: Icy Veins /
-  OSLink)\n- Equipos concretos: por confirmar · Prydwen e Icy Veins aún n
- o publican listas para Kay (Fuente: Prydwen / Icy Veins)\n\nRevisado: 2026
- -12-17.
+ OS SUGERIDOS:\n- Kay: pull de comodidad recomendado sobre todo para Typhoe
+ us · Naturaleza mono: Typhoeus + Kay + Lo o Gilberta · su combo fuerza e
+ stallidos de Naturaleza (cargas para Typhoeus) y su habilidad aplica combu
+ stión · si faltan piezas: Ardelia / Perlica / Fluorite (Fuente: IWinToLo
+ se Gaming\, 2026-11-25)\n- Kay en otros equipos (Arts DPS / Rossi / Yvonne
+ ): funciona pero no conviene tirarla por ellos · con un DPS de Arts rinde
+  menos que Akekuri o Camille porque no da Link (Fuente: IWinToLose Gaming\
+ , 2026-11-25)\n- Kay armas: firma Sweet Deal (buff de ATK y daño Arts al 
+ equipo) · F2P: Raid Comet (pase) / Beacon of Duty / Chimeric Justice / fi
+ rma de Camille · set Frontier con prioridad en ganancia de definitiva · 
+ potenciales no necesarios (Fuente: IWinToLose Gaming\, 2026-11-25)\n\nRevi
+ sado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

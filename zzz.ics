@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zzz-3.4-f1@calendario-juegos
-DTSTAMP:20261217T133000Z
-SEQUENCE:3
+DTSTAMP:20261217T140057Z
+SEQUENCE:4
 DTSTART:20261202T030000Z
 DTEND:20270101T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 1 - Sunbringer / Robin
@@ -30,20 +30,23 @@ DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  by · doble DPS con Claret · Rina en lugar de Robin como última opción 
  (Fuente: Edyssey\, 2026-12-08 · IWinToLose Gaming\, 2026-12-02)\n- Sunbri
  nger F2P: arma del pase en R5 si no tienes su W-Engine · si vas por copia
- s apunta a M2 (Fuente: Edyssey\, 2026-12-08)\n- Kafka (fase 2): Kafka + Vi
- vian + Yuzuha · Disorder flexible (Fuente: GamsGo / GameMarket)\n- Kafka 
- alternativos: Kafka + Burnice + Yuzuha · Kafka + Nangong Yu + Yuzuha · K
- afka + Vivian + Remielle (Fuente: GuruGamer / GamsGo)\n- Kafka necesita ot
- ro agente de Anomalía o soporte: no es carry en solitario (Fuente: GuruGa
- mer)\n\nTIRADAS: por confirmar.\n\nFuentes: HoYoLAB · TopUpLive · Playda
- y.\nRevisado: 2026-12-17.
+ s apunta a M2 (Fuente: Edyssey\, 2026-12-08)\n- Robin (gratis): solo bufa 
+ a agentes Armorer (hoy Sunbringer y Claret) · casi sin tiempo en campo ·
+  F2P: W-Engine gratis con escudo o el de Caesar · su firma da ~16% más d
+ año pero es opcional · con Sunbringer usa Robin antes que Rina aunque Ri
+ na M1 con arma rinda ~5% más (Fuente: Edyssey\, 2026-12-02)\n- Kafka (fas
+ e 2 · pre-análisis): Kafka + Yuzuha + Vivian (Kafka es quien más aprove
+ cha las cargas de Vivian) · Alice en lugar de Vivian para doble bufo de D
+ isorder · Yuzuha le da la energía que necesita (Fuente: Edyssey\, 2026-1
+ 1-20)\n\nTIRADAS: por confirmar.\n\nFuentes: HoYoLAB · TopUpLive · Playd
+ ay.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.4-f2@calendario-juegos
-DTSTAMP:20261217T133000Z
-SEQUENCE:3
+DTSTAMP:20261217T140057Z
+SEQUENCE:4
 DTSTART:20270101T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 2 - Kafka
@@ -61,13 +64,16 @@ DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  by · doble DPS con Claret · Rina en lugar de Robin como última opción 
  (Fuente: Edyssey\, 2026-12-08 · IWinToLose Gaming\, 2026-12-02)\n- Sunbri
  nger F2P: arma del pase en R5 si no tienes su W-Engine · si vas por copia
- s apunta a M2 (Fuente: Edyssey\, 2026-12-08)\n- Kafka (fase 2): Kafka + Vi
- vian + Yuzuha · Disorder flexible (Fuente: GamsGo / GameMarket)\n- Kafka 
- alternativos: Kafka + Burnice + Yuzuha · Kafka + Nangong Yu + Yuzuha · K
- afka + Vivian + Remielle (Fuente: GuruGamer / GamsGo)\n- Kafka necesita ot
- ro agente de Anomalía o soporte: no es carry en solitario (Fuente: GuruGa
- mer)\n\nTIRADAS: por confirmar.\n\nFuentes: HoYoLAB · TopUpLive · Playda
- y.\nRevisado: 2026-12-17.
+ s apunta a M2 (Fuente: Edyssey\, 2026-12-08)\n- Robin (gratis): solo bufa 
+ a agentes Armorer (hoy Sunbringer y Claret) · casi sin tiempo en campo ·
+  F2P: W-Engine gratis con escudo o el de Caesar · su firma da ~16% más d
+ año pero es opcional · con Sunbringer usa Robin antes que Rina aunque Ri
+ na M1 con arma rinda ~5% más (Fuente: Edyssey\, 2026-12-02)\n- Kafka (fas
+ e 2 · pre-análisis): Kafka + Yuzuha + Vivian (Kafka es quien más aprove
+ cha las cargas de Vivian) · Alice en lugar de Vivian para doble bufo de D
+ isorder · Yuzuha le da la energía que necesita (Fuente: Edyssey\, 2026-1
+ 1-20)\n\nTIRADAS: por confirmar.\n\nFuentes: HoYoLAB · TopUpLive · Playd
+ ay.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

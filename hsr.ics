@@ -11,18 +11,26 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:hsr-4.7@calendario-juegos
-DTSTAMP:20261217T140000Z
-SEQUENCE:3
+DTSTAMP:20261217T140057Z
+SEQUENCE:4
 DTSTART:20261111T030000Z
 DTEND:20261223T030000Z
 SUMMARY:Honkai: Star Rail 4.7 - Aha
 DESCRIPTION:Nombre de la versión: Now\, Lay Laughter to All Stars\nEstado:
   CONFIRMADA (versión en curso).\nNuevo 5★: Aha (Aeon).\nTiradas F2P seg
- ún bookkeeping: ~116 (GamsGo).\n\nEQUIPOS SUGERIDOS:\n- Aha: Silver Wolf 
- LV.999 + Aha + Yao Guang + Pearl o Huohuo (Fuente: Icy Veins)\n- Aha alter
- nativos: Sparxie + Aha + Yao Guang + Pearl · Aventurine • Waveflair + A
- ha + Yao Guang + Pearl (Fuente: Icy Veins)\n- Aha con Evanescia: Evanescia
-  + Aha + Yao Guang + Pearl (Fuente: Beebom)\n\nRevisado: 2026-12-17.
+ ún bookkeeping: ~116 (GamsGo).\n\nEQUIPOS SUGERIDOS:\n- Aha con Silver Wo
+ lf LV.999: Silver Wolf LV.999 + Yao Guang + Aha + Pearl (su mejor equipo) 
+ · variante con Sparxie en lugar de Yao Guang (Fuente: Godlon\, 2026-11-10
+ )\n- Aha con Sparxie DPS: Sparxie + Yao Guang + Aha + Pearl · el Trazacam
+ inos de Exultación puede reemplazar a Yao Guang (rinde algo menos) (Fuent
+ e: Godlon\, 2026-11-10)\n- Aha con Evanescia: Evanescia + Yao Guang o Traz
+ acaminos de Exultación + Aha + Pearl · el Trazacaminos suele rendir más
+  que Yao Guang (Fuente: Godlon\, 2026-11-10)\n- Aha DPS: Aha con Pearl · 
+ variante sin sanador con Evanescia como sub-DPS/soporte · equipo de Avent
+ urine o full Exultación (este último le dio mejores resultados) (Fuente:
+  Godlon\, 2026-11-10)\n- Pearl está en casi todos sus equipos: su único 
+ reemplazo pierde mucho daño (Fuente: Godlon\, 2026-11-10)\n\nRevisado: 20
+ 26-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -116,14 +124,25 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-5.0@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+DTSTAMP:20261217T140057Z
+SEQUENCE:3
 DTSTART:20270201T030000Z
 DTEND:20270315T030000Z
 SUMMARY:Honkai: Star Rail 5.0 - por confirmar [estimada]
 DESCRIPTION:Estado: ESTIMADA (no anunciada).\nContenido: el Expreso viaja a
-  Terra Innominata (anunciado en el programa de la 4.8).\nPersonajes / equi
- pos / tiradas: por confirmar.\nRevisado: 2026-12-17.
+  Terra Innominata (anunciado en el programa de la 4.8).\nPersonajes: por c
+ onfirmar.\n\nEQUIPOS SUGERIDOS:\n- Firefly nueva versión (especulación 
+ · drip marketing y filtración antigua): 5★ Fuego de la nueva vía Fina
+ lidad · sigue en Ruptura · su mejor compañera probable sería Dahlia ju
+ nto al Trazacaminos de Finalidad (Fuente: Godlon\, 2026-12-12)\n- Nuevo 5
+ ★ Físico de Armonía (especulación): soporte global estilo Robin · pe
+ rsonaje del Expreso (Fuente: Godlon\, 2026-12-12)\n- Trazacaminos de Final
+ idad (especulación): Viento · según filtración soporte global que entr
+ aría en todos los arquetipos de Finalidad · tomar con cautela (Fuente: G
+ odlon\, 2026-12-12)\n\nTIRADAS:\n- Conteo: por confirmar · novedad oficia
+ l de la 5.0: tienda para canjear 5★ gratis con moneda que se gana jugand
+ o (hasta 2 copias por personaje · Robin y Sparkle confirmadas) (Fuente: G
+ odlon\, 2026-12-14)\n\nRevisado: 2026-12-17.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -11,17 +11,28 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:wuwa-3.8@calendario-juegos
-DTSTAMP:20261217T140000Z
-SEQUENCE:3
+DTSTAMP:20261217T140109Z
+SEQUENCE:4
 DTSTART:20261112T030000Z
 DTEND:20261222T030000Z
 SUMMARY:Wuthering Waves 3.8 - Lily
 DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo 5★: Lily.\nRer
  uns: Sigrika · Qiuyuan (fase 1) / Yangyang Xuanling · Suisui · Hiyuki (
- fase 2).\n\nEQUIPOS SUGERIDOS:\n- Lily en Unison: Hsin + Suoming + Lily (F
- uente: GuruGamer / LDShop)\n- Lily en Echo Skill: Sigrika + Qiuyuan + Lily
-  · Galbrena + Qiuyuan o Lucilla + Lily (Fuente: LDShop)\n\nRevisado: 2026
- -12-17.
+ fase 2).\n\nEQUIPOS SUGERIDOS:\n- Lily en Echo Skill: Sigrika + Qiuyuan o 
+ Lucilla + Lily · también Galbrena + Lily (Fuente: Kanen\, 2026-11-15 · 
+ IWinToLose Gaming\, 2026-11-12)\n- Lily en Unison: Hsin + Suoming + Lily 
+ · Lily no da puntos de Unison: sin Suoming no sirve para Hsin (Fuente: Ka
+ nen\, 2026-11-15 · IWinToLose Gaming\, 2026-11-12)\n- Lily frente a Shore
+ keeper: con Sigrika ~5% más daño (Lily sin arma ≈ Shorekeeper con arma
+ ) · con Hsin y con Galbrena rinde igual · fuera de Unison/Echo puede ren
+ dir peor que Verina · no tirarla sin un carry que la aproveche · nivel 4
+ 0 basta (Fuente: Kanen\, 2026-11-15)\n- Lily como sanadora general (bufo d
+ e amplificación y ATK) usable en casi cualquier equipo · p. ej. con Lucy
+  y Rebecca · con Hsin y Suoming mejora ~5% sobre Shorekeeper (Fuente: IWi
+ nToLose Gaming\, 2026-11-12)\n- Lily F2P: Cadenza basta y R1 rinde igual q
+ ue R5 · prioriza 260% de recarga (sus bufos dependen de eso) · S2 la vue
+ lve opción para casi cualquier equipo (Fuente: Haruki Raiden\, 2026-11-14
+ )\n\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
