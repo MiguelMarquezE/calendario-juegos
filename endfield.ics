@@ -12,12 +12,13 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:endfield-1.7@calendario-juegos
 DTSTAMP:20261217T120000Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20261125T040000Z
 DTEND:20270107T040000Z
-SUMMARY:Arknights: Endfield 1.7 - Meeting You in the World o'Shrooms
-DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo: Kay · Mimino g
- ratis.\nRevisado: 2026-12-17.
+SUMMARY:Arknights: Endfield 1.7 - Kay
+DESCRIPTION:Nombre de la versión: Meeting You in the World o'Shrooms\nEsta
+ do: CONFIRMADA (versión en curso).\nNuevo: Kay · Mimino gratis.\nRevisad
+ o: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -47,10 +48,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:endfield-2.0@calendario-juegos
 DTSTAMP:20261217T120000Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20270107T040000Z
 DTEND:20270218T040000Z
-SUMMARY:Arknights: Endfield 2.0 [estimada]
+SUMMARY:Arknights: Endfield 2.0 - Warfarin / M3 (especulación) [estimada]
 DESCRIPTION:Estado: ESTIMADA (anunciada para el año nuevo sin fecha).\n\nC
  ONTENIDO: nueva región Gypsosia · nave de Rhodes Island explorable · 10
   operadores nuevos a lo largo del capítulo (Warfarin y M3 ya revelados).\

@@ -12,26 +12,27 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:silverpalace-1.0@calendario-juegos
 DTSTAMP:20261217T120000Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20261214T030000Z
 DTEND:20270125T030000Z
-SUMMARY:Silver Palace 1.0 - Burned to Cinders
-DESCRIPTION:Estado: CONFIRMADA (lanzamiento · versión en curso).\n\nBANNE
- RS:\n- Cinderella (14-dic a 4-ene) · Skill Striker · facción Fableborne
- .\n- Red Rose (4-ene a 25-ene).\n\nGRATIS: Cynthia II 5★ y su Motive 5
- ★ por inicio de sesión · más de 100 tiradas de bienvenida.\n\nMotives
-  de firma / equipos / bookkeeping: por confirmar.\n\nFuentes: Gematsu · S
- ilver Palace Meta.\nRevisado: 2026-12-17.
+SUMMARY:Silver Palace 1.0 - Cinderella / Red Rose
+DESCRIPTION:Nombre de la versión: Burned to Cinders\nEstado: CONFIRMADA (l
+ anzamiento · versión en curso).\n\nBANNERS:\n- Cinderella (14-dic a 4-en
+ e) · Skill Striker · facción Fableborne.\n- Red Rose (4-ene a 25-ene).\
+ n\nGRATIS: Cynthia II 5★ y su Motive 5★ por inicio de sesión · más 
+ de 100 tiradas de bienvenida.\n\nMotives de firma / equipos / bookkeeping:
+  por confirmar.\n\nFuentes: Gematsu · Silver Palace Meta.\nRevisado: 2026
+ -12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:silverpalace-1.0-fase2@calendario-juegos
 DTSTAMP:20261217T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Silver Palace 1.0 - Banner de Red Rose
+SUMMARY:Silver Palace 1.0 - Fase 2: Red Rose
 DESCRIPTION:Estado: CONFIRMADA (calendario oficial).\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -39,13 +40,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:silverpalace-1.1@calendario-juegos
 DTSTAMP:20261217T120000Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20270125T030000Z
 DTEND:20270218T030000Z
-SUMMARY:Silver Palace - Of Bygone Dreams and First Snow
-DESCRIPTION:Estado: CONFIRMADA (fecha del calendario oficial / hora según 
- la del lanzamiento).\nBanner: Bunsen (desde 25-ene).\nRevisado: 2026-12-17
- .
+SUMMARY:Silver Palace 1.1 - Bunsen
+DESCRIPTION:Nombre de la versión: Of Bygone Dreams and First Snow\nEstado:
+  CONFIRMADA (fecha del calendario oficial / hora según la del lanzamiento
+ ).\nBanner: Bunsen (desde 25-ene).\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

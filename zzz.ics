@@ -12,29 +12,30 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zzz-3.4@calendario-juegos
 DTSTAMP:20261217T120000Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20261202T030000Z
 DTEND:20270113T030000Z
-SUMMARY:Zenless Zone Zero 3.4 - The Finality of the Day
-DESCRIPTION:Estado: CONFIRMADA (versión en curso).\n\nNUEVOS S:\n- Fase 1:
-  Sunbringer · Viento · Armorer (nueva especialidad) · DPS principal · 
- facción Roscaelifer.\n- Fase 1: Robin · Defensa · soporte defensivo. Gr
- atis por inicio de sesión.\n- Fase 2 (1-ene): Kafka · Eléctrico · Anom
- alía · DPS de Disorder. W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fas
- e 2 · Física · Anomalía).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y
-  Kafka).\n\nEQUIPOS SUGERIDOS: Sunbringer + Norma + Robin.\n\nTIRADAS: sin
-  conteo de bookkeeping a la mano.\n\nFuentes: HoYoLAB · TopUpLive · Play
- day.\nRevisado: 2026-12-17.
+SUMMARY:Zenless Zone Zero 3.4 - Sunbringer / Robin / Kafka
+DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
+ ADA (versión en curso).\n\nNUEVOS S:\n- Fase 1: Sunbringer · Viento · A
+ rmorer (nueva especialidad) · DPS principal · facción Roscaelifer.\n- F
+ ase 1: Robin · Defensa · soporte defensivo. Gratis por inicio de sesión
+ .\n- Fase 2 (1-ene): Kafka · Eléctrico · Anomalía · DPS de Disorder. 
+ W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fase 2 · Física · Anomalí
+ a).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERI
+ DOS: Sunbringer + Norma + Robin.\n\nTIRADAS: sin conteo de bookkeeping a l
+ a mano.\n\nFuentes: HoYoLAB · TopUpLive · Playday.\nRevisado: 2026-12-17
+ .
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.4-fase2@calendario-juegos
 DTSTAMP:20261217T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Zenless Zone Zero 3.4 - Fase 2 de banners
+SUMMARY:Zenless Zone Zero 3.4 - Fase 2: Kafka
 DESCRIPTION:Estado: CONFIRMADA.\nNuevo S: Kafka · Eléctrico · Anomalía.
   W-Engine: Requiem Araneae.\nRerun: Alice.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
@@ -65,10 +66,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.5@calendario-juegos
 DTSTAMP:20261217T120000Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20270113T030000Z
 DTEND:20270224T030000Z
-SUMMARY:Zenless Zone Zero 3.5 [estimada]
+SUMMARY:Zenless Zone Zero 3.5 - Cecilia / Hugie [estimada]
 DESCRIPTION:Estado: fecha ESTIMADA (ciclo de 42 días / una fuente indica 2
  2-ene).\n\nNUEVOS S (anunciados oficialmente / orden de fases sin confirma
  r):\n- Cecilia Lorei · Viento · Soporte · Angels of Delusion.\n- Hugie 

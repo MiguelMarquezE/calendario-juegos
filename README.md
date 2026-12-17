@@ -18,10 +18,12 @@ Cada archivo es un VCALENDAR propio con X-WR-CALNAME = nombre del juego y su col
 
 | Tipo | UID | Título | Duración |
 | --- | --- | --- | --- |
-| Versión | `juego-X.Y@calendario-juegos` | `Nombre completo X.Y - Nombre de la versión` | Desde la salida hasta la salida de la versión siguiente (TRANSP:TRANSPARENT) |
+| Versión | `juego-X.Y@calendario-juegos` | `Nombre completo X.Y - Personaje1 / Personaje2` (personajes promocionales 5★/6★ nuevos de la versión, en orden de fase; el nombre de la versión va en la primera línea de la descripción) | Desde la salida hasta la salida de la versión siguiente (TRANSP:TRANSPARENT) |
 | Mantenimiento | `juego-X.Y-mant@…` | `… X.Y - Mantenimiento` | Ventana de mantenimiento (UTC) |
-| Fase 2 de banners | `juego-X.Y-fase2@…` | `… X.Y - Fase 2 de banners` | Día completo |
+| Fase 2 de banners | `juego-X.Y-fase2@…` | `… X.Y - Fase 2: Personaje` (el 5★/6★ nuevo de la fase; si no hay, el rerun principal con "(rerun)") | Día completo |
 | Livestream | `juego-X.Y-live@…` | `… X.Y - Livestream de preview` | Hora exacta si se conoce, si no día completo |
+
+Si los personajes no se conocen: "por confirmar"; si solo hay filtraciones: nombres con "(especulación)".
 
 Prefijos de UID: hsr, wuwa, zzz, nte, endfield, silverpalace, ananta.
 
