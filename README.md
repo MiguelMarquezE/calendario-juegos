@@ -56,7 +56,8 @@ Reglas de precedencia para EQUIPOS SUGERIDOS y TIRADAS:
 
 1. Cada línea termina con su fuente entre paréntesis, p. ej. "(Fuente: Godlon, 2026-12-15)" o "(Fuente: Icy Veins)". No hay líneas sin fuente.
 2. Orden: primero las líneas de canales de la tabla (fuentes de confianza), después las de fuentes generales.
-3. Sin repeticiones: si una fuente de confianza ya cubre un equipo (mismo personaje y mismos compañeros, o la misma alternativa), se elimina la línea de fuente general que lo repite. Una línea general solo se mantiene si aporta algo que las de confianza no dicen.
+3. Por personaje: si al menos un canal de confianza ya habla de un personaje, se eliminan TODAS las líneas de fuentes generales sobre ese personaje (aunque digan algo distinto). Las fuentes generales solo se usan para personajes que ningún canal de confianza ha cubierto aún.
+3b. Sin repeticiones: si una fuente de confianza ya cubre un equipo (mismo personaje y mismos compañeros, o la misma alternativa), se elimina la línea de fuente general que lo repite. Una línea general solo se mantiene si aporta algo que las de confianza no dicen.
 4. Si dos fuentes de confianza dicen lo mismo, se fusionan en una sola línea con ambas fuentes: "(Fuente: Edyssey, 2026-12-08 · IWinToLose Gaming, 2026-12-02)".
 5. La revisión en la nube nunca reemplaza ni borra líneas de fuentes de confianza; solo agrega líneas generales que no repitan lo ya cubierto. Lo de confianza lo reemplaza únicamente la revisión de YouTube (video más reciente del mismo canal) o una instrucción del usuario.
 6. Si la información oficial contradice algo, se mantiene la línea y se agrega "(desactualizado: kit oficial distinto)".

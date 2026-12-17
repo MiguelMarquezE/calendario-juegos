@@ -38,8 +38,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f1@calendario-juegos
-DTSTAMP:20261217T133000Z
-SEQUENCE:3
+DTSTAMP:20261217T135000Z
+SEQUENCE:4
 DTSTART:20261222T030000Z
 DTEND:20270114T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 1 - Anna
@@ -57,22 +57,19 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  e (pre-análisis): soporte que cura y bufa (quizá con escudo) · probable
  mente para la nueva tonalidad Concord · esperar su kit (Fuente: Kanen\, 2
  026-12-12)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: 
- Kanen\, 2026-12-12)\n- Anna: Aemeath (DPS) + Anna + Mornye o Lucielle (Fue
- nte: TopUpLive)\n- Anna alternativo: Lupa u otro DPS de Fusión + Anna + S
- horekeeper o Verina (Fuente: TopUpLive)\n- Anna en equipos Tune: Suoming +
-  Anna + Lucielle (Fuente: TopUpLive)\n\nTIRADAS:\n- Al menos 1.100 Astrita
- s en recompensas anunciadas (800 login + 300 misión principal) · sin con
- teo completo de bookkeeping aún (Fuente: fpsgen)\n- Recomendación: no ti
- rar por Anna ni Lucielle salvo que gusten · su carry de Concord llegaría
-  en la 4.1 · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n
- \nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ Kanen\, 2026-12-12)\n\nTIRADAS:\n- Al menos 1.100 Astritas en recompensas 
+ anunciadas (800 login + 300 misión principal) · sin conteo completo de b
+ ookkeeping aún (Fuente: fpsgen)\n- Recomendación: no tirar por Anna ni L
+ ucielle salvo que gusten · su carry de Concord llegaría en la 4.1 · Luc
+ y y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n\nFuentes: fpsgen
+  · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f2@calendario-juegos
-DTSTAMP:20261217T133000Z
-SEQUENCE:3
+DTSTAMP:20261217T135000Z
+SEQUENCE:4
 DTSTART:20270114T030000Z
 DTEND:20270202T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 2 - Lucielle
@@ -90,15 +87,12 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  e (pre-análisis): soporte que cura y bufa (quizá con escudo) · probable
  mente para la nueva tonalidad Concord · esperar su kit (Fuente: Kanen\, 2
  026-12-12)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: 
- Kanen\, 2026-12-12)\n- Anna: Aemeath (DPS) + Anna + Mornye o Lucielle (Fue
- nte: TopUpLive)\n- Anna alternativo: Lupa u otro DPS de Fusión + Anna + S
- horekeeper o Verina (Fuente: TopUpLive)\n- Anna en equipos Tune: Suoming +
-  Anna + Lucielle (Fuente: TopUpLive)\n\nTIRADAS:\n- Al menos 1.100 Astrita
- s en recompensas anunciadas (800 login + 300 misión principal) · sin con
- teo completo de bookkeeping aún (Fuente: fpsgen)\n- Recomendación: no ti
- rar por Anna ni Lucielle salvo que gusten · su carry de Concord llegaría
-  en la 4.1 · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n
- \nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ Kanen\, 2026-12-12)\n\nTIRADAS:\n- Al menos 1.100 Astritas en recompensas 
+ anunciadas (800 login + 300 misión principal) · sin conteo completo de b
+ ookkeeping aún (Fuente: fpsgen)\n- Recomendación: no tirar por Anna ni L
+ ucielle salvo que gusten · su carry de Concord llegaría en la 4.1 · Luc
+ y y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n\nFuentes: fpsgen
+  · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
