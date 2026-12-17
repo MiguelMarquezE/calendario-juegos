@@ -14,6 +14,10 @@ Calendarios de versiones de juegos, uno por juego, para suscribirse desde Outloo
 
 Cada archivo es un VCALENDAR propio con X-WR-CALNAME = nombre del juego y su color sugerido (X-APPLE-CALENDAR-COLOR y COLOR). El color real lo fija el usuario en su app de calendario. Un juego nuevo = un archivo nuevo con el mismo encabezado, más una fila en esta tabla.
 
+## Alcance
+
+Siempre se cubre la versión en curso (aunque le queden pocos días) y todas las versiones futuras: con eventos, personajes, equipos y tiradas. Las versiones terminadas no se actualizan más.
+
 ## Tipos de evento (por versión)
 
 | Tipo | UID | Título | Duración |
