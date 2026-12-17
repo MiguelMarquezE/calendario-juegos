@@ -9,173 +9,443 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:hsr-4.7@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261111T030000Z
-DTEND:20261111T040000Z
-SUMMARY:HSR 4.7 - Now\, Lay Laughter to All Stars
-DESCRIPTION:Honkai: Star Rail. Estado: CONFIRMADA. Revisado 2026-12-17.
+DTEND:20261223T030000Z
+SUMMARY:Honkai: Star Rail 4.7 - Now\, Lay Laughter to All Stars
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo 5★: Aha (Aeon)
+ .\nTiradas F2P según bookkeeping: ~116 (GamsGo).\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-4.8-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20261222T220000Z
+DTEND:20261223T030000Z
+SUMMARY:Honkai: Star Rail 4.8 - Mantenimiento
+DESCRIPTION:Estado: hora ESTIMADA (horario habitual de HoYoverse: 06:00-11:
+ 00 UTC+8).\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261223T030000Z
-DTEND:20261223T040000Z
-SUMMARY:HSR 4.8 - Traveler from the Film Reel
-DESCRIPTION:Honkai: Star Rail. Estado: CONFIRMADA (fecha oficial\; hora
-  segun horario habitual). Revisado 2026-12-17.
+DTEND:20270201T030000Z
+SUMMARY:Honkai: Star Rail 4.8 - Traveler from the Film Reel
+DESCRIPTION:Estado: CONFIRMADA.\n\nNUEVOS 5★ (colaboración con Zenless Z
+ one Zero):\n- Ellen · Hielo · Destrucción · DPS principal. Cono de luz
+ : No Shifts on Rainy Days.\n- Astra Yao · Cuántico · Armonía · soport
+ e. Cono de luz: Shine Bright Like Her. Gratis por inicio de sesión durant
+ e la 4.8.\n\nRERUNS:\n- Fase 1: Robin • Summeretto (cono: Rise and Sing)
+ .\n- Fase 2: Aventurine • Waveflair (cono: Summer Rides the Surf).\n\nCO
+ LABORACIÓN: Zenless Zone Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUI
+ POS SUGERIDOS:\n- Ellen + Astra Yao + Robin • Summeretto + Hyacine / Huo
+ huo.\n- Ellen + Astra Yao + Trailblazer Recuerdo + Huohuo.\n- Astra Yao es
+  soporte obligatorio de Ellen.\n\nTIRADAS: sin conteo de bookkeeping publi
+ cado aún (4.7 fue ~116 F2P).\n\nFuentes: RPG Site · Icy Veins · GamsGo.
+ \nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-4.8-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Honkai: Star Rail 4.8 - Fase 2 de banners [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (ciclo habitual de 3 semanas).\nRerun: A
+ venturine • Waveflair.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-5.0-live@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Honkai: Star Rail 5.0 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 10 días antes de la versión).\nR
+ evisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-5.0-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270131T220000Z
+DTEND:20270201T030000Z
+SUMMARY:Honkai: Star Rail 5.0 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-5.0@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20270201T030000Z
-DTEND:20270201T040000Z
-SUMMARY:HSR 5.0 [estimada]
-DESCRIPTION:Honkai: Star Rail. Estado: ESTIMADA (no anunciada). Revisado
-  2026-12-17.
+DTEND:20270315T030000Z
+SUMMARY:Honkai: Star Rail 5.0 [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada).\nContenido: el Expreso viaja a
+  Terra Innominata (anunciado en el programa de la 4.8).\nPersonajes / equi
+ pos / tiradas: por confirmar.\nRevisado: 2026-12-17.
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-3.8@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261112T030000Z
-DTEND:20261112T040000Z
-SUMMARY:WuWa 3.8
-DESCRIPTION:Wuthering Waves. Estado: CONFIRMADA. Revisado 2026-12-17.
+DTEND:20261222T030000Z
+SUMMARY:Wuthering Waves 3.8
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo 5★: Lily.\nRer
+ uns: Sigrika · Qiuyuan (fase 1) / Yangyang Xuanling · Suisui · Hiyuki (
+ fase 2).\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.0-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20261221T200000Z
+DTEND:20261222T030000Z
+SUMMARY:Wuthering Waves 4.0 - Mantenimiento
+DESCRIPTION:Estado: hora ESTIMADA (aún no publicada / se usa la ventana de
+  la 3.8).\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261222T030000Z
-DTEND:20261222T040000Z
-SUMMARY:WuWa 4.0 - Embers of the Everbright
-DESCRIPTION:Wuthering Waves. Estado: CONFIRMADA (fecha oficial\; hora de
-  mantencion aun no publicada\, se usa la habitual). Revisado 2026-12-17.
+DTEND:20270202T030000Z
+SUMMARY:Wuthering Waves 4.0 - Embers of the Everbright
+DESCRIPTION:Estado: CONFIRMADA.\n\nNUEVOS 5★:\n- Fase 1: Anna · Fusión 
+ · Rectificador · sub-DPS y buffer. Arma: Nightmare's Desire.\n- Fase 2 (
+ 14-ene): Lucielle · Spectro · Pistolas · sanadora y buffer (rol según 
+ filtraciones). Arma: Meow.\n\nRERUNS:\n- Fase 1: Aemeath · Mornye.\n- Fas
+ e 2: Qingxiao · Denia.\n- Toda la versión: Lucy y Rebecca (armas: Spectr
+ al Trigger / Skull Thrasher).\n\nCOLABORACIÓN: rerun de Cyberpunk: Edgeru
+ nners.\n\nCONTENIDO: Nueva Federación (región Sierra Buffalo) · primera
+  zona submarina · Strider Mechsuit gratis.\n\nEQUIPOS SUGERIDOS: Anna pot
+ encia a DPS de ataque básico y Tune Break / compañeras flexibles: Mornye
+  o Lucielle.\n\nTIRADAS: al menos 1.100 Astritas en recompensas anunciadas
+  (800 login + 300 misión principal). Sin conteo completo de bookkeeping a
+ ún.\n\nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.0-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Wuthering Waves 4.0 - Fase 2 de banners
+DESCRIPTION:Estado: CONFIRMADA.\nNuevo 5★: Lucielle · Spectro · Pistola
+ s. Arma: Meow.\nReruns: Qingxiao · Denia.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.1-live@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Wuthering Waves 4.1 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 11 días antes de la versión).\nR
+ evisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.1-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270201T200000Z
+DTEND:20270202T030000Z
+SUMMARY:Wuthering Waves 4.1 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.1@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20270202T030000Z
-DTEND:20270202T040000Z
-SUMMARY:WuWa 4.1 [estimada]
-DESCRIPTION:Wuthering Waves. Estado: ESTIMADA (no anunciada). Revisado
-  2026-12-17.
+DTEND:20270316T030000Z
+SUMMARY:Wuthering Waves 4.1 [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada).\nPersonajes / equipos / tirada
+ s: por confirmar.\nRevisado: 2026-12-17.
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.4@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261202T030000Z
-DTEND:20261202T040000Z
-SUMMARY:ZZZ 3.4 - The Finality of the Day
-DESCRIPTION:Zenless Zone Zero. Estado: CONFIRMADA. Revisado 2026-12-17.
+DTEND:20270113T030000Z
+SUMMARY:Zenless Zone Zero 3.4 - The Finality of the Day
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\n\nNUEVOS S:\n- Fase 1:
+  Sunbringer · Viento · Armorer (nueva especialidad) · DPS principal · 
+ facción Roscaelifer.\n- Fase 1: Robin · Defensa · soporte defensivo. Gr
+ atis por inicio de sesión.\n- Fase 2 (1-ene): Kafka · Eléctrico · Anom
+ alía · DPS de Disorder. W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fas
+ e 2 · Física · Anomalía).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y
+  Kafka).\n\nEQUIPOS SUGERIDOS: Sunbringer + Norma + Robin.\n\nTIRADAS: sin
+  conteo de bookkeeping a la mano.\n\nFuentes: HoYoLAB · TopUpLive · Play
+ day.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-3.4-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Zenless Zone Zero 3.4 - Fase 2 de banners
+DESCRIPTION:Estado: CONFIRMADA.\nNuevo S: Kafka · Eléctrico · Anomalía.
+  W-Engine: Requiem Araneae.\nRerun: Alice.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-3.5-live@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Zenless Zone Zero 3.5 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 12 días antes de la versión).\nR
+ evisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-3.5-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270112T220000Z
+DTEND:20270113T030000Z
+SUMMARY:Zenless Zone Zero 3.5 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.5@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20270113T030000Z
-DTEND:20270113T040000Z
-SUMMARY:ZZZ 3.5 [estimada]
-DESCRIPTION:Zenless Zone Zero. Estado: ESTIMADA (no anunciada\; ciclo de
-  42 dias. Alguna fuente indica 22-ene). Revisado 2026-12-17.
+DTEND:20270224T030000Z
+SUMMARY:Zenless Zone Zero 3.5 [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (ciclo de 42 días / una fuente indica 2
+ 2-ene).\n\nNUEVOS S (anunciados oficialmente / orden de fases sin confirma
+ r):\n- Cecilia Lorei · Viento · Soporte · Angels of Delusion.\n- Hugie 
+ Hermond · Hielo · Rupture · Ridu Times.\n\nW-Engines / reruns / equipos
+  / tiradas: por confirmar.\n\nFuentes: Dot Esports · TopUpLive.\nRevisado
+ : 2026-12-17.
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.5@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261111T030000Z
-DTEND:20261111T040000Z
-SUMMARY:NTE 1.5 - Once Upon a Glitched Call
-DESCRIPTION:Neverness to Everness. Estado: CONFIRMADA. Revisado
-  2026-12-17.
+DTEND:20261223T030000Z
+SUMMARY:Neverness to Everness 1.5 - Once Upon a Glitched Call
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevos S: Elyms (fase 
+ 1) · Exe (fase 2).\nRerun: Shinku.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-1.6-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20261222T220000Z
+DTEND:20261223T030000Z
+SUMMARY:Neverness to Everness 1.6 - Mantenimiento
+DESCRIPTION:Estado: hora de inicio ESTIMADA (la versión abre a las 11:00 U
+ TC+8).\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.6@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261223T030000Z
-DTEND:20261223T040000Z
-SUMMARY:NTE 1.6 - Crimson Vows and Final Bows
-DESCRIPTION:Neverness to Everness. Estado: CONFIRMADA. Segunda mitad: 13
- -ene-2027. Revisado 2026-12-17.
+DTEND:20270203T030000Z
+SUMMARY:Neverness to Everness 1.6 - Crimson Vows and Final Bows
+DESCRIPTION:Estado: CONFIRMADA.\n\nNUEVOS S:\n- Fase 1: Nitsa · Psyche. Ba
+ nner: Theory of Fluidity.\n- Fase 2 (13-ene): Ellie · Incantation. Banner
+ : The Paradox of Puppetry.\n- Rol / arc de firma: el arc de cada nueva sal
+ e junto a su banner / nombres por confirmar.\n\nRERUNS:\n- Fase 1: Iroi (a
+ rc: The Wrong Gate).\n- Fase 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO
+ : historia de Pukaland · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS
+  / TIRADAS: por confirmar (kits aún no publicados).\n\nFuentes: Gematsu 
+ · NTEBuild.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-1.6-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Neverness to Everness 1.6 - Fase 2 de banners
+DESCRIPTION:Estado: CONFIRMADA.\nNuevo S: Ellie · Incantation.\nRerun: Zan
+ kou (arc: Ravenous Blade).\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-2.0-live@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Neverness to Everness 2.0 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 14 días antes de la versión).\nR
+ evisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-2.0-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270202T220000Z
+DTEND:20270203T030000Z
+SUMMARY:Neverness to Everness 2.0 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-2.0@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20270203T030000Z
-DTEND:20270203T040000Z
-SUMMARY:NTE 2.0 [estimada]
-DESCRIPTION:Neverness to Everness. Estado: ESTIMADA (fin de banners 1.6:
-  3-feb). Revisado 2026-12-17.
+DTEND:20270317T030000Z
+SUMMARY:Neverness to Everness 2.0 [estimada]
+DESCRIPTION:Estado: ESTIMADA (los banners de la 1.6 terminan el 3-feb).\nPe
+ rsonajes / equipos / tiradas: por confirmar.\nRevisado: 2026-12-17.
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:endfield-1.7@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261125T040000Z
-DTEND:20261125T050000Z
-SUMMARY:Endfield 1.7 - Meeting You in the World o'Shrooms
-DESCRIPTION:Arknights: Endfield. Estado: CONFIRMADA. Revisado 2026-12-17.
+DTEND:20270107T040000Z
+SUMMARY:Arknights: Endfield 1.7 - Meeting You in the World o'Shrooms
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo: Kay · Mimino g
+ ratis.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:endfield-2.0@calendario-juegos
-DTSTAMP:20261217T110000Z
+UID:endfield-2.0-live@calendario-juegos
+DTSTAMP:20261217T120000Z
 SEQUENCE:0
-DTSTART:20270107T040000Z
-DTEND:20270107T050000Z
-SUMMARY:Endfield 2.0 [estimada]
-DESCRIPTION:Arknights: Endfield. Estado: ESTIMADA (ciclo de 6 semanas).
-  Revisado 2026-12-17.
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Arknights: Endfield 2.0 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (el de la 1.7 fue 4 días antes de la ve
+ rsión).\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:endfield-2.0-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270106T220000Z
+DTEND:20270107T040000Z
+SUMMARY:Arknights: Endfield 2.0 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA (habitual: 06:00-12:00 UTC+8).\nRevisado: 2026
+ -12-17.
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:endfield-2.0@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20270107T040000Z
+DTEND:20270218T040000Z
+SUMMARY:Arknights: Endfield 2.0 [estimada]
+DESCRIPTION:Estado: ESTIMADA (anunciada para el año nuevo sin fecha).\n\nC
+ ONTENIDO: nueva región Gypsosia · nave de Rhodes Island explorable · 10
+  operadores nuevos a lo largo del capítulo (Warfarin y M3 ya revelados).\
+ n\nBanners / armas / equipos / tiradas: por confirmar.\n\nFuentes: Dot Esp
+ orts · KeenGamer · GamsGo.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:silverpalace-1.0@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20261214T030000Z
-DTEND:20261214T040000Z
-SUMMARY:Silver Palace 1.0 - Burned to Cinders (lanzamiento)
-DESCRIPTION:Silver Palace. Estado: CONFIRMADA. Revisado 2026-12-17.
+DTEND:20270125T030000Z
+SUMMARY:Silver Palace 1.0 - Burned to Cinders
+DESCRIPTION:Estado: CONFIRMADA (lanzamiento · versión en curso).\n\nBANNE
+ RS:\n- Cinderella (14-dic a 4-ene) · Skill Striker · facción Fableborne
+ .\n- Red Rose (4-ene a 25-ene).\n\nGRATIS: Cynthia II 5★ y su Motive 5
+ ★ por inicio de sesión · más de 100 tiradas de bienvenida.\n\nMotives
+  de firma / equipos / bookkeeping: por confirmar.\n\nFuentes: Gematsu · S
+ ilver Palace Meta.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silverpalace-1.0-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Silver Palace 1.0 - Banner de Red Rose
+DESCRIPTION:Estado: CONFIRMADA (calendario oficial).\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:silverpalace-1.1@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART:20270125T030000Z
-DTEND:20270125T040000Z
+DTEND:20270218T030000Z
 SUMMARY:Silver Palace - Of Bygone Dreams and First Snow
-DESCRIPTION:Silver Palace. Estado: CONFIRMADA (fecha del calendario
-  oficial\; hora segun la del lanzamiento). Revisado 2026-12-17.
+DESCRIPTION:Estado: CONFIRMADA (fecha del calendario oficial / hora según 
+ la del lanzamiento).\nBanner: Bunsen (desde 25-ene).\nRevisado: 2026-12-17
+ .
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ananta-lanzamiento@calendario-juegos
-DTSTAMP:20261217T110000Z
-SEQUENCE:0
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Ananta - Lanzamiento global
-DESCRIPTION:Ananta (NetEase). Estado: CONFIRMADA (sitio oficial\; hora aun
-  no anunciada). Revisado 2026-12-17.
+DESCRIPTION:Estado: CONFIRMADA (sitio oficial / hora aún no anunciada).\nP
+ ersonajes / banners / equipos: por confirmar.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
