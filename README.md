@@ -21,7 +21,7 @@ Prefijos de UID: hsr, wuwa, zzz, nte, endfield, silverpalace, ananta.
 
 ## Descripción del evento de versión
 
-Secciones, en este orden, cuando haya datos: Estado · NUEVOS 5★ (por fase: elemento/tipo, vía/arma/especialidad, rol, arma/cono/W-Engine/Motive de firma) · RERUNS · COLABORACIÓN · CONTENIDO · EQUIPOS SUGERIDOS · TIRADAS (conteo de bookkeeping F2P) · Fuentes · Revisado. Lo que no se sepa: "por confirmar".
+Secciones, en este orden, cuando haya datos: Estado · NUEVOS 5★ (por fase: elemento/tipo, vía/arma/especialidad, rol, arma/cono/W-Engine/Motive de firma) · RERUNS · COLABORACIÓN · CONTENIDO · EQUIPOS SUGERIDOS · TIRADAS (conteo de bookkeeping F2P) · Fuentes · Revisado. Si no hay información oficial pero sí filtraciones o guías especulativas (personajes, kits, equipos, tiradas), se incluyen con la etiqueta "(especulación)" y se reemplazan cuando salga la información oficial. "Por confirmar" solo cuando no existe ni eso.
 
 ## Reglas
 
