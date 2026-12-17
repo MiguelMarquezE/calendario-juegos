@@ -11,14 +11,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:wuwa-3.8@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+DTSTAMP:20261217T140000Z
+SEQUENCE:3
 DTSTART:20261112T030000Z
 DTEND:20261222T030000Z
 SUMMARY:Wuthering Waves 3.8 - Lily
 DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo 5★: Lily.\nRer
  uns: Sigrika · Qiuyuan (fase 1) / Yangyang Xuanling · Suisui · Hiyuki (
- fase 2).\nRevisado: 2026-12-17.
+ fase 2).\n\nEQUIPOS SUGERIDOS:\n- Lily en Unison: Hsin + Suoming + Lily (F
+ uente: GuruGamer / LDShop)\n- Lily en Echo Skill: Sigrika + Qiuyuan + Lily
+  · Galbrena + Qiuyuan o Lucilla + Lily (Fuente: LDShop)\n\nRevisado: 2026
+ -12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

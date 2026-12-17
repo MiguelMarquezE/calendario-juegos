@@ -11,27 +11,37 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:nte-1.5-f1@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T140000Z
+SEQUENCE:1
 DTSTART:20261111T030000Z
 DTEND:20261202T030000Z
 SUMMARY:Neverness to Everness 1.5 · Fase 1 - Elyms
 DESCRIPTION:Nombre de la versión: Once Upon a Glitched Call\nEstado: CONFI
  RMADA (versión en curso).\nNuevos S: Elyms (fase 1) · Exe (fase 2).\nRer
- un: Shinku.\nRevisado: 2026-12-17.
+ un: Shinku.\n\nEQUIPOS SUGERIDOS:\n- Elyms (fase 1): Shinku (DPS Cosmos) +
+  Elyms como buffer (Fuente: EnjoyGM)\n- Elyms en Blossom: Nanally + Jiuyua
+ n + Zero + Elyms (Fuente: Mobalytics)\n- Exe (fase 2): Exe + Blackbird + S
+ akiri + Linko · Iroi en lugar de Linko para más aguante (Fuente: Beat Co
+ p / Rosenberry Rooms)\n- Exe alternativo F2P: Exe + Haniel + Sakiri + Fadi
+ a (Fuente: Rosenberry Rooms)\n\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.5-f2@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T140000Z
+SEQUENCE:1
 DTSTART:20261202T030000Z
 DTEND:20261223T030000Z
 SUMMARY:Neverness to Everness 1.5 · Fase 2 - Exe
 DESCRIPTION:Nombre de la versión: Once Upon a Glitched Call\nEstado: CONFI
  RMADA (versión en curso).\nNuevos S: Elyms (fase 1) · Exe (fase 2).\nRer
- un: Shinku.\nRevisado: 2026-12-17.
+ un: Shinku.\n\nEQUIPOS SUGERIDOS:\n- Elyms (fase 1): Shinku (DPS Cosmos) +
+  Elyms como buffer (Fuente: EnjoyGM)\n- Elyms en Blossom: Nanally + Jiuyua
+ n + Zero + Elyms (Fuente: Mobalytics)\n- Exe (fase 2): Exe + Blackbird + S
+ akiri + Linko · Iroi en lugar de Linko para más aguante (Fuente: Beat Co
+ p / Rosenberry Rooms)\n- Exe alternativo F2P: Exe + Haniel + Sakiri + Fadi
+ a (Fuente: Rosenberry Rooms)\n\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

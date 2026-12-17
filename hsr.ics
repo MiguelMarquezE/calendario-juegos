@@ -11,14 +11,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:hsr-4.7@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+DTSTAMP:20261217T140000Z
+SEQUENCE:3
 DTSTART:20261111T030000Z
 DTEND:20261223T030000Z
 SUMMARY:Honkai: Star Rail 4.7 - Aha
 DESCRIPTION:Nombre de la versión: Now\, Lay Laughter to All Stars\nEstado:
   CONFIRMADA (versión en curso).\nNuevo 5★: Aha (Aeon).\nTiradas F2P seg
- ún bookkeeping: ~116 (GamsGo).\nRevisado: 2026-12-17.
+ ún bookkeeping: ~116 (GamsGo).\n\nEQUIPOS SUGERIDOS:\n- Aha: Silver Wolf 
+ LV.999 + Aha + Yao Guang + Pearl o Huohuo (Fuente: Icy Veins)\n- Aha alter
+ nativos: Sparxie + Aha + Yao Guang + Pearl · Aventurine • Waveflair + A
+ ha + Yao Guang + Pearl (Fuente: Icy Veins)\n- Aha con Evanescia: Evanescia
+  + Aha + Yao Guang + Pearl (Fuente: Beebom)\n\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
