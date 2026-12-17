@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zzz-3.4-f1@calendario-juegos
-DTSTAMP:20261217T123000Z
-SEQUENCE:1
+DTSTAMP:20261217T123149Z
+SEQUENCE:2
 DTSTART:20261202T030000Z
 DTEND:20270101T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 1 - Sunbringer / Robin
@@ -23,19 +23,30 @@ DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  .\n- Fase 2 (1-ene): Kafka · Eléctrico · Anomalía · DPS de Disorder. 
  W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fase 2 · Física · Anomalí
  a).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERI
- DOS:\n- Sunbringer (fase 1): Sunbringer + Norma + Robin.\n- Kafka (fase 2)
- : Kafka + Vivian + Yuzuha (Disorder flexible).\n- Kafka alternativos: Kafk
- a + Burnice + Yuzuha · Kafka + Nangong Yu + Yuzuha · Kafka + Vivian + Re
- mielle.\n- Kafka necesita otro agente de Anomalía o soporte: no es carry 
- en solitario.\n\nTIRADAS: sin conteo de bookkeeping a la mano.\n\nFuentes:
-  HoYoLAB · TopUpLive · Playday.\nRevisado: 2026-12-17.
+ DOS:\n- Sunbringer: mejor equipo Sunbringer + Roxy + Robin · más cómodo
+  Sunbringer + Norma + Robin (Fuente: Edyssey\, 2026-12-08)\n- Sunbringer a
+ lternativas: Trigger o Ju Fufu en lugar de Roxy · Koleda aturde más pero
+  bufa menos · doble DPS con Claret · Robin + Rina es la última opción 
+ (Fuente: Edyssey\, 2026-12-08)\n- Sunbringer F2P: arma del pase en R5 si n
+ o tienes su W-Engine · si vas por copias apunta a M2 (Fuente: Edyssey\, 2
+ 026-12-08)\n- Sunbringer: Sunbringer + Robin + Roxy · Norma / Trigger / J
+ u Fufu también sirven · sin aturdidor premium: Anby (Fuente: IWinToLose 
+ Gaming\, 2026-12-02)\n- Sunbringer alternativa: Rina en lugar de Robin con
+  un aturdidor / defensor / armorer en el otro espacio · doble DPS con Cla
+ ret (Fuente: IWinToLose Gaming\, 2026-12-02)\n- Sunbringer (fase 1): Sunbr
+ inger + Norma + Robin.\n- Kafka (fase 2): Kafka + Vivian + Yuzuha (Disorde
+ r flexible).\n- Kafka alternativos: Kafka + Burnice + Yuzuha · Kafka + Na
+ ngong Yu + Yuzuha · Kafka + Vivian + Remielle.\n- Kafka necesita otro age
+ nte de Anomalía o soporte: no es carry en solitario.\n\nTIRADAS: sin cont
+ eo de bookkeeping a la mano.\n\nFuentes: HoYoLAB · TopUpLive · Playday.\
+ nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.4-f2@calendario-juegos
-DTSTAMP:20261217T123000Z
-SEQUENCE:1
+DTSTAMP:20261217T123149Z
+SEQUENCE:2
 DTSTART:20270101T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 2 - Kafka
@@ -46,12 +57,23 @@ DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  .\n- Fase 2 (1-ene): Kafka · Eléctrico · Anomalía · DPS de Disorder. 
  W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fase 2 · Física · Anomalí
  a).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERI
- DOS:\n- Sunbringer (fase 1): Sunbringer + Norma + Robin.\n- Kafka (fase 2)
- : Kafka + Vivian + Yuzuha (Disorder flexible).\n- Kafka alternativos: Kafk
- a + Burnice + Yuzuha · Kafka + Nangong Yu + Yuzuha · Kafka + Vivian + Re
- mielle.\n- Kafka necesita otro agente de Anomalía o soporte: no es carry 
- en solitario.\n\nTIRADAS: sin conteo de bookkeeping a la mano.\n\nFuentes:
-  HoYoLAB · TopUpLive · Playday.\nRevisado: 2026-12-17.
+ DOS:\n- Sunbringer: mejor equipo Sunbringer + Roxy + Robin · más cómodo
+  Sunbringer + Norma + Robin (Fuente: Edyssey\, 2026-12-08)\n- Sunbringer a
+ lternativas: Trigger o Ju Fufu en lugar de Roxy · Koleda aturde más pero
+  bufa menos · doble DPS con Claret · Robin + Rina es la última opción 
+ (Fuente: Edyssey\, 2026-12-08)\n- Sunbringer F2P: arma del pase en R5 si n
+ o tienes su W-Engine · si vas por copias apunta a M2 (Fuente: Edyssey\, 2
+ 026-12-08)\n- Sunbringer: Sunbringer + Robin + Roxy · Norma / Trigger / J
+ u Fufu también sirven · sin aturdidor premium: Anby (Fuente: IWinToLose 
+ Gaming\, 2026-12-02)\n- Sunbringer alternativa: Rina en lugar de Robin con
+  un aturdidor / defensor / armorer en el otro espacio · doble DPS con Cla
+ ret (Fuente: IWinToLose Gaming\, 2026-12-02)\n- Sunbringer (fase 1): Sunbr
+ inger + Norma + Robin.\n- Kafka (fase 2): Kafka + Vivian + Yuzuha (Disorde
+ r flexible).\n- Kafka alternativos: Kafka + Burnice + Yuzuha · Kafka + Na
+ ngong Yu + Yuzuha · Kafka + Vivian + Remielle.\n- Kafka necesita otro age
+ nte de Anomalía o soporte: no es carry en solitario.\n\nTIRADAS: sin cont
+ eo de bookkeeping a la mano.\n\nFuentes: HoYoLAB · TopUpLive · Playday.\
+ nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -79,8 +101,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.5@calendario-juegos
-DTSTAMP:20261217T123000Z
-SEQUENCE:3
+DTSTAMP:20261217T123149Z
+SEQUENCE:4
 DTSTART:20270113T030000Z
 DTEND:20270224T030000Z
 SUMMARY:Zenless Zone Zero 3.5 - Cecilia / Hugie [estimada]
@@ -88,9 +110,14 @@ DESCRIPTION:Estado: fecha ESTIMADA (ciclo de 42 días / una fuente indica 2
  2-ene).\n\nNUEVOS S (anunciados oficialmente / orden de fases sin confirma
  r):\n- Cecilia Lorei · Viento · Soporte · Angels of Delusion.\n- Hugie 
  Hermond · Hielo · Rupture · Ridu Times.\n\nEQUIPOS SUGERIDOS:\n- Cecili
- a y Hugie: por confirmar (kits no revelados).\n\nW-Engines / reruns / equi
- pos / tiradas: por confirmar.\n\nFuentes: Dot Esports · TopUpLive.\nRevis
- ado: 2026-12-17.
+ a (especulación · solo drip marketing): soporte de Viento · podría ser
+ vir a Sunbringer (en lugar de Robin) / a Kafka y Disorder (en lugar de Yuz
+ uha) o a Ruptura (en lugar de Lucia) · recomienda conseguirla (Fuente: Ed
+ yssey\, 2026-11-29)\n- Hugie (especulación): Ruptura de Hielo · probable
+ mente DPS · el video la ubica en la fase 2 (Fuente: Edyssey\, 2026-11-29)
+ \n- Cecilia y Hugie: por confirmar (kits no revelados).\n\nW-Engines / rer
+ uns / equipos / tiradas: por confirmar.\n\nFuentes: Dot Esports · TopUpLi
+ ve.\nRevisado: 2026-12-17.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

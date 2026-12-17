@@ -35,8 +35,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f1@calendario-juegos
-DTSTAMP:20261217T123000Z
-SEQUENCE:1
+DTSTAMP:20261217T123149Z
+SEQUENCE:2
 DTSTART:20261222T030000Z
 DTEND:20270114T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 1 - Anna
@@ -48,21 +48,29 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  - Toda la versión: Lucy y Rebecca (armas: Spectral Trigger / Skull Thrash
  er).\n\nCOLABORACIÓN: rerun de Cyberpunk: Edgerunners.\n\nCONTENIDO: Nuev
  a Federación (región Sierra Buffalo) · primera zona submarina · Stride
- r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna (fase 1): Aemeath (DPS) +
-  Anna + Mornye o Lucielle.\n- Anna alternativo: Lupa u otro DPS de Fusión
-  + Anna + Shorekeeper o Verina.\n- Anna en equipos Tune: Suoming + Anna + 
- Lucielle.\n- Lucielle (fase 2): sanadora y buffer para equipos Tune Ruptur
- e / Tune Concord. Ej.: Aemeath + Anna + Lucielle (especulación: kit filtr
- ado).\n\nTIRADAS: al menos 1.100 Astritas en recompensas anunciadas (800 l
- ogin + 300 misión principal). Sin conteo completo de bookkeeping aún.\n\
- nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna (pre-análisis): sub-DPS 
+ que bufa al siguiente personaje · en modo Tune Impact: Lynae + Anna + Mor
+ nye · en equipos de DoT con Denia (Fuente: Kanen\, 2026-12-12)\n- Luciell
+ e (pre-análisis): soporte que cura y bufa (quizá con escudo) · probable
+ mente para la nueva tonalidad Concord · esperar su kit (Fuente: Kanen\, 2
+ 026-12-12)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: 
+ Kanen\, 2026-12-12)\n- Anna (fase 1): Aemeath (DPS) + Anna + Mornye o Luci
+ elle.\n- Anna alternativo: Lupa u otro DPS de Fusión + Anna + Shorekeeper
+  o Verina.\n- Anna en equipos Tune: Suoming + Anna + Lucielle.\n- Lucielle
+  (fase 2): sanadora y buffer para equipos Tune Rupture / Tune Concord. Ej.
+ : Aemeath + Anna + Lucielle (especulación: kit filtrado).\n\nTIRADAS: al 
+ menos 1.100 Astritas en recompensas anunciadas (800 login + 300 misión pr
+ incipal). Sin conteo completo de bookkeeping aún.\n- Recomendación: no t
+ irar por Anna ni Lucielle salvo que gusten · su carry de Concord llegarí
+ a en la 4.1 · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\
+ n\nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f2@calendario-juegos
-DTSTAMP:20261217T123000Z
-SEQUENCE:1
+DTSTAMP:20261217T123149Z
+SEQUENCE:2
 DTSTART:20270114T030000Z
 DTEND:20270202T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 2 - Lucielle
@@ -74,14 +82,22 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  - Toda la versión: Lucy y Rebecca (armas: Spectral Trigger / Skull Thrash
  er).\n\nCOLABORACIÓN: rerun de Cyberpunk: Edgerunners.\n\nCONTENIDO: Nuev
  a Federación (región Sierra Buffalo) · primera zona submarina · Stride
- r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna (fase 1): Aemeath (DPS) +
-  Anna + Mornye o Lucielle.\n- Anna alternativo: Lupa u otro DPS de Fusión
-  + Anna + Shorekeeper o Verina.\n- Anna en equipos Tune: Suoming + Anna + 
- Lucielle.\n- Lucielle (fase 2): sanadora y buffer para equipos Tune Ruptur
- e / Tune Concord. Ej.: Aemeath + Anna + Lucielle (especulación: kit filtr
- ado).\n\nTIRADAS: al menos 1.100 Astritas en recompensas anunciadas (800 l
- ogin + 300 misión principal). Sin conteo completo de bookkeeping aún.\n\
- nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna (pre-análisis): sub-DPS 
+ que bufa al siguiente personaje · en modo Tune Impact: Lynae + Anna + Mor
+ nye · en equipos de DoT con Denia (Fuente: Kanen\, 2026-12-12)\n- Luciell
+ e (pre-análisis): soporte que cura y bufa (quizá con escudo) · probable
+ mente para la nueva tonalidad Concord · esperar su kit (Fuente: Kanen\, 2
+ 026-12-12)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: 
+ Kanen\, 2026-12-12)\n- Anna (fase 1): Aemeath (DPS) + Anna + Mornye o Luci
+ elle.\n- Anna alternativo: Lupa u otro DPS de Fusión + Anna + Shorekeeper
+  o Verina.\n- Anna en equipos Tune: Suoming + Anna + Lucielle.\n- Lucielle
+  (fase 2): sanadora y buffer para equipos Tune Rupture / Tune Concord. Ej.
+ : Aemeath + Anna + Lucielle (especulación: kit filtrado).\n\nTIRADAS: al 
+ menos 1.100 Astritas en recompensas anunciadas (800 login + 300 misión pr
+ incipal). Sin conteo completo de bookkeeping aún.\n- Recomendación: no t
+ irar por Anna ni Lucielle salvo que gusten · su carry de Concord llegarí
+ a en la 4.1 · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\
+ n\nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

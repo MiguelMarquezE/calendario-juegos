@@ -35,8 +35,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-f1@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123149Z
+SEQUENCE:1
 DTSTART:20261223T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Honkai: Star Rail 4.8 · Fase 1 - Ellen / Astra Yao
@@ -48,18 +48,24 @@ DESCRIPTION:Nombre de la versión: Traveler from the Film Reel\nEstado: CON
  - Fase 1: Robin • Summeretto (cono: Rise and Sing).\n- Fase 2: Aventurin
  e • Waveflair (cono: Summer Rides the Surf).\n\nCOLABORACIÓN: Zenless Z
  one Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUIPOS SUGERIDOS:\n- Elle
- n + Astra Yao + Robin • Summeretto + Hyacine / Huohuo.\n- Ellen + Astra 
- Yao + Trailblazer Recuerdo + Huohuo.\n- Astra Yao es soporte obligatorio d
- e Ellen.\n\nTIRADAS: sin conteo de bookkeeping publicado aún (4.7 fue ~11
- 6 F2P).\n\nFuentes: RPG Site · Icy Veins · GamsGo.\nRevisado: 2026-12-17
- .
+ n + Astra Yao + Robin o Huohuo · Astra necesita apoyo de energía y sin R
+ obin el equipo rinde mal (Fuente: Godlon\, 2026-12-15)\n- Astra Yao fuera 
+ de Ellen: rinde por debajo de Robin o Tribbie · con Dan Heng IL Robin sup
+ eró a Astra (2 ciclos contra 4) (Fuente: Godlon\, 2026-12-15)\n- Ellen + 
+ Astra Yao + Robin • Summeretto + Hyacine / Huohuo.\n- Ellen + Astra Yao 
+ + Trailblazer Recuerdo + Huohuo.\n- Astra Yao es soporte obligatorio de El
+ len.\n\nTIRADAS: sin conteo de bookkeeping publicado aún (4.7 fue ~116 F2
+ P).\n- 10 pases gratis por inicio de sesión en la 4.8 · Godlon recomiend
+ a ahorrar para la 5.0: solo Robin vale la pena esta versión (Fuente: Godl
+ on\, 2026-12-11)\n\nFuentes: RPG Site · Icy Veins · GamsGo.\nRevisado: 2
+ 026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-f2@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123149Z
+SEQUENCE:1
 DTSTART:20270113T030000Z
 DTEND:20270201T030000Z
 SUMMARY:Honkai: Star Rail 4.8 · Fase 2 - Aventurine • Waveflair (rerun) 
@@ -72,11 +78,17 @@ DESCRIPTION:Nombre de la versión: Traveler from the Film Reel\nEstado: CON
  - Fase 1: Robin • Summeretto (cono: Rise and Sing).\n- Fase 2: Aventurin
  e • Waveflair (cono: Summer Rides the Surf).\n\nCOLABORACIÓN: Zenless Z
  one Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUIPOS SUGERIDOS:\n- Elle
- n + Astra Yao + Robin • Summeretto + Hyacine / Huohuo.\n- Ellen + Astra 
- Yao + Trailblazer Recuerdo + Huohuo.\n- Astra Yao es soporte obligatorio d
- e Ellen.\n\nTIRADAS: sin conteo de bookkeeping publicado aún (4.7 fue ~11
- 6 F2P).\n\nFuentes: RPG Site · Icy Veins · GamsGo.\nRevisado: 2026-12-17
- .
+ n + Astra Yao + Robin o Huohuo · Astra necesita apoyo de energía y sin R
+ obin el equipo rinde mal (Fuente: Godlon\, 2026-12-15)\n- Astra Yao fuera 
+ de Ellen: rinde por debajo de Robin o Tribbie · con Dan Heng IL Robin sup
+ eró a Astra (2 ciclos contra 4) (Fuente: Godlon\, 2026-12-15)\n- Ellen + 
+ Astra Yao + Robin • Summeretto + Hyacine / Huohuo.\n- Ellen + Astra Yao 
+ + Trailblazer Recuerdo + Huohuo.\n- Astra Yao es soporte obligatorio de El
+ len.\n\nTIRADAS: sin conteo de bookkeeping publicado aún (4.7 fue ~116 F2
+ P).\n- 10 pases gratis por inicio de sesión en la 4.8 · Godlon recomiend
+ a ahorrar para la 5.0: solo Robin vale la pena esta versión (Fuente: Godl
+ on\, 2026-12-11)\n\nFuentes: RPG Site · Icy Veins · GamsGo.\nRevisado: 2
+ 026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
