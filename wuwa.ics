@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:wuwa-3.8@calendario-juegos
-DTSTAMP:20261217T140109Z
-SEQUENCE:4
+DTSTAMP:20261217T140217Z
+SEQUENCE:5
 DTSTART:20261112T030000Z
 DTEND:20261222T030000Z
 SUMMARY:Wuthering Waves 3.8 - Lily
@@ -32,7 +32,11 @@ DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo 5★: Lily.\nRer
  nToLose Gaming\, 2026-11-12)\n- Lily F2P: Cadenza basta y R1 rinde igual q
  ue R5 · prioriza 260% de recarga (sus bufos dependen de eso) · S2 la vue
  lve opción para casi cualquier equipo (Fuente: Haruki Raiden\, 2026-11-14
- )\n\nRevisado: 2026-12-17.
+ )\n\nTIRADAS:\n- Conteo de bookkeeping: no publicado por los canales de co
+ nfianza · recomendación: tirar por Lily solo si ya tienes Hsin + Suoming
+  y Sigrika + Lucilla y te faltan soportes · si no ahorrar para la 4.0 (fr
+ ente a Shorekeeper la diferencia es casi nula) (Fuente: Haruki Raiden\, 20
+ 26-11-10)\n\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
