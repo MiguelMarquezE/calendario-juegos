@@ -65,3 +65,9 @@ Reglas de precedencia para EQUIPOS SUGERIDOS y TIRADAS:
 4. Si dos fuentes de confianza dicen lo mismo, se fusionan en una sola línea con ambas fuentes: "(Fuente: Edyssey, 2026-12-08 · IWinToLose Gaming, 2026-12-02)".
 5. La revisión en la nube nunca reemplaza ni borra líneas de fuentes de confianza; solo agrega líneas generales que no repitan lo ya cubierto. Lo de confianza lo reemplaza únicamente la revisión de YouTube (video más reciente del mismo canal) o una instrucción del usuario.
 6. Si la información oficial contradice algo, se mantiene la línea y se agrega "(desactualizado: kit oficial distinto)".
+
+Búsqueda de la revisión de YouTube (por par personaje–canal):
+
+- Fecha de corte = fecha del último commit cuyo mensaje contenga "desde YouTube".
+- Si un canal YA tiene una línea sobre un personaje: en ese canal se buscan solo videos de ese personaje publicados después de la fecha de corte.
+- Si un canal AÚN NO tiene ninguna línea sobre un personaje (aunque otro canal sí la tenga): en ese canal se hace búsqueda amplia, desde unas 4 semanas antes de la salida de la versión del personaje hasta hoy.
