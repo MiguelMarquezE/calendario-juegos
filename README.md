@@ -54,6 +54,9 @@ Para los demás juegos: fuentes transversales (Prydwen, Icy Veins, Game8, HoYoLA
 
 Reglas de precedencia para EQUIPOS SUGERIDOS y TIRADAS:
 
-1. Cada línea de equipo o de tiradas termina con su fuente entre paréntesis, p. ej. "(Fuente: IWinToLose)" o "(Fuente: Icy Veins)".
-2. Lo marcado con una fuente de esta tabla tiene prioridad: la revisión en la nube no lo reemplaza ni lo borra; solo puede agregar líneas debajo con otras fuentes. Lo reemplaza únicamente la revisión de YouTube (con un video más reciente) o una instrucción del usuario.
-3. Si la información oficial contradice algo (p. ej. el kit cambió), se mantiene la línea y se agrega una nota "(desactualizado: kit oficial distinto)".
+1. Cada línea termina con su fuente entre paréntesis, p. ej. "(Fuente: Godlon, 2026-12-15)" o "(Fuente: Icy Veins)". No hay líneas sin fuente.
+2. Orden: primero las líneas de canales de la tabla (fuentes de confianza), después las de fuentes generales.
+3. Sin repeticiones: si una fuente de confianza ya cubre un equipo (mismo personaje y mismos compañeros, o la misma alternativa), se elimina la línea de fuente general que lo repite. Una línea general solo se mantiene si aporta algo que las de confianza no dicen.
+4. Si dos fuentes de confianza dicen lo mismo, se fusionan en una sola línea con ambas fuentes: "(Fuente: Edyssey, 2026-12-08 · IWinToLose Gaming, 2026-12-02)".
+5. La revisión en la nube nunca reemplaza ni borra líneas de fuentes de confianza; solo agrega líneas generales que no repitan lo ya cubierto. Lo de confianza lo reemplaza únicamente la revisión de YouTube (video más reciente del mismo canal) o una instrucción del usuario.
+6. Si la información oficial contradice algo, se mantiene la línea y se agrega "(desactualizado: kit oficial distinto)".

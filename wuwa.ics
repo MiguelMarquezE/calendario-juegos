@@ -35,8 +35,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f1@calendario-juegos
-DTSTAMP:20261217T123149Z
-SEQUENCE:2
+DTSTAMP:20261217T133000Z
+SEQUENCE:3
 DTSTART:20261222T030000Z
 DTEND:20270114T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 1 - Anna
@@ -54,23 +54,22 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  e (pre-análisis): soporte que cura y bufa (quizá con escudo) · probable
  mente para la nueva tonalidad Concord · esperar su kit (Fuente: Kanen\, 2
  026-12-12)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: 
- Kanen\, 2026-12-12)\n- Anna (fase 1): Aemeath (DPS) + Anna + Mornye o Luci
- elle.\n- Anna alternativo: Lupa u otro DPS de Fusión + Anna + Shorekeeper
-  o Verina.\n- Anna en equipos Tune: Suoming + Anna + Lucielle.\n- Lucielle
-  (fase 2): sanadora y buffer para equipos Tune Rupture / Tune Concord. Ej.
- : Aemeath + Anna + Lucielle (especulación: kit filtrado).\n\nTIRADAS: al 
- menos 1.100 Astritas en recompensas anunciadas (800 login + 300 misión pr
- incipal). Sin conteo completo de bookkeeping aún.\n- Recomendación: no t
- irar por Anna ni Lucielle salvo que gusten · su carry de Concord llegarí
- a en la 4.1 · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\
- n\nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ Kanen\, 2026-12-12)\n- Anna: Aemeath (DPS) + Anna + Mornye o Lucielle (Fue
+ nte: TopUpLive)\n- Anna alternativo: Lupa u otro DPS de Fusión + Anna + S
+ horekeeper o Verina (Fuente: TopUpLive)\n- Anna en equipos Tune: Suoming +
+  Anna + Lucielle (Fuente: TopUpLive)\n\nTIRADAS:\n- Al menos 1.100 Astrita
+ s en recompensas anunciadas (800 login + 300 misión principal) · sin con
+ teo completo de bookkeeping aún (Fuente: fpsgen)\n- Recomendación: no ti
+ rar por Anna ni Lucielle salvo que gusten · su carry de Concord llegaría
+  en la 4.1 · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n
+ \nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f2@calendario-juegos
-DTSTAMP:20261217T123149Z
-SEQUENCE:2
+DTSTAMP:20261217T133000Z
+SEQUENCE:3
 DTSTART:20270114T030000Z
 DTEND:20270202T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 2 - Lucielle
@@ -88,16 +87,15 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  e (pre-análisis): soporte que cura y bufa (quizá con escudo) · probable
  mente para la nueva tonalidad Concord · esperar su kit (Fuente: Kanen\, 2
  026-12-12)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: 
- Kanen\, 2026-12-12)\n- Anna (fase 1): Aemeath (DPS) + Anna + Mornye o Luci
- elle.\n- Anna alternativo: Lupa u otro DPS de Fusión + Anna + Shorekeeper
-  o Verina.\n- Anna en equipos Tune: Suoming + Anna + Lucielle.\n- Lucielle
-  (fase 2): sanadora y buffer para equipos Tune Rupture / Tune Concord. Ej.
- : Aemeath + Anna + Lucielle (especulación: kit filtrado).\n\nTIRADAS: al 
- menos 1.100 Astritas en recompensas anunciadas (800 login + 300 misión pr
- incipal). Sin conteo completo de bookkeeping aún.\n- Recomendación: no t
- irar por Anna ni Lucielle salvo que gusten · su carry de Concord llegarí
- a en la 4.1 · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\
- n\nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ Kanen\, 2026-12-12)\n- Anna: Aemeath (DPS) + Anna + Mornye o Lucielle (Fue
+ nte: TopUpLive)\n- Anna alternativo: Lupa u otro DPS de Fusión + Anna + S
+ horekeeper o Verina (Fuente: TopUpLive)\n- Anna en equipos Tune: Suoming +
+  Anna + Lucielle (Fuente: TopUpLive)\n\nTIRADAS:\n- Al menos 1.100 Astrita
+ s en recompensas anunciadas (800 login + 300 misión principal) · sin con
+ teo completo de bookkeeping aún (Fuente: fpsgen)\n- Recomendación: no ti
+ rar por Anna ni Lucielle salvo que gusten · su carry de Concord llegaría
+  en la 4.1 · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n
+ \nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
