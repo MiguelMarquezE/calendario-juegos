@@ -18,16 +18,18 @@ Cada archivo es un VCALENDAR propio con X-WR-CALNAME = nombre del juego y su col
 
 | Tipo | UID | Título | Duración |
 | --- | --- | --- | --- |
-| Versión | `juego-X.Y@calendario-juegos` | `Nombre completo X.Y - Personaje1 / Personaje2` (personajes promocionales 5★/6★ nuevos de la versión, en orden de fase; el nombre de la versión va en la primera línea de la descripción) | Desde la salida hasta la salida de la versión siguiente (TRANSP:TRANSPARENT) |
+| Fase | `juego-X.Y-f1@…`, `juego-X.Y-f2@…` (f3 si hay) | `Nombre completo X.Y · Fase N - Personaje` (5★/6★ nuevo de la fase; varios con " / "; si no hay nuevo, el rerun principal con "(rerun)") | Desde el inicio de la fase hasta el inicio de la siguiente (o de la versión siguiente). TRANSP:TRANSPARENT. Cada fase lleva la descripción completa de la versión |
+| Versión sin fases anunciadas | `juego-X.Y@calendario-juegos` | `Nombre completo X.Y - Personaje1 / Personaje2` | Desde la salida hasta la salida de la versión siguiente. Cuando se anuncien las fases, se reemplaza por eventos de fase (el UID sin sufijo se elimina) |
 | Mantenimiento | `juego-X.Y-mant@…` | `… X.Y - Mantenimiento` | Ventana de mantenimiento (UTC) |
-| Fase 2 de banners | `juego-X.Y-fase2@…` | `… X.Y - Fase 2: Personaje` (el 5★/6★ nuevo de la fase; si no hay, el rerun principal con "(rerun)") | Día completo |
 | Livestream | `juego-X.Y-live@…` | `… X.Y - Livestream de preview` | Hora exacta si se conoce, si no día completo |
 
 Si los personajes no se conocen: "por confirmar"; si solo hay filtraciones: nombres con "(especulación)".
 
 Prefijos de UID: hsr, wuwa, zzz, nte, endfield, silverpalace, ananta.
 
-## Descripción del evento de versión
+## Descripción del evento de versión o fase
+
+Primera línea: "Nombre de la versión: …".
 
 Secciones, en este orden, cuando haya datos: Estado · NUEVOS 5★ (por fase: elemento/tipo, vía/arma/especialidad, rol, arma/cono/W-Engine/Motive de firma) · RERUNS · COLABORACIÓN · CONTENIDO · EQUIPOS SUGERIDOS · TIRADAS (conteo de bookkeeping F2P) · Fuentes · Revisado. Si no hay información oficial pero sí filtraciones o guías especulativas (personajes, kits, equipos, tiradas), se incluyen con la etiqueta "(especulación)" y se reemplazan cuando salga la información oficial. "Por confirmar" solo cuando no existe ni eso.
 

@@ -10,12 +10,12 @@ COLOR:#F5A623
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:zzz-3.4@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+UID:zzz-3.4-f1@calendario-juegos
+DTSTAMP:20261217T121500Z
+SEQUENCE:0
 DTSTART:20261202T030000Z
-DTEND:20270113T030000Z
-SUMMARY:Zenless Zone Zero 3.4 - Sunbringer / Robin / Kafka
+DTEND:20270101T030000Z
+SUMMARY:Zenless Zone Zero 3.4 · Fase 1 - Sunbringer / Robin
 DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  ADA (versión en curso).\n\nNUEVOS S:\n- Fase 1: Sunbringer · Viento · A
  rmorer (nueva especialidad) · DPS principal · facción Roscaelifer.\n- F
@@ -30,14 +30,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:zzz-3.4-fase2@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Zenless Zone Zero 3.4 - Fase 2: Kafka
-DESCRIPTION:Estado: CONFIRMADA.\nNuevo S: Kafka · Eléctrico · Anomalía.
-  W-Engine: Requiem Araneae.\nRerun: Alice.\nRevisado: 2026-12-17.
+UID:zzz-3.4-f2@calendario-juegos
+DTSTAMP:20261217T121500Z
+SEQUENCE:0
+DTSTART:20270101T030000Z
+DTEND:20270113T030000Z
+SUMMARY:Zenless Zone Zero 3.4 · Fase 2 - Kafka
+DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
+ ADA (versión en curso).\n\nNUEVOS S:\n- Fase 1: Sunbringer · Viento · A
+ rmorer (nueva especialidad) · DPS principal · facción Roscaelifer.\n- F
+ ase 1: Robin · Defensa · soporte defensivo. Gratis por inicio de sesión
+ .\n- Fase 2 (1-ene): Kafka · Eléctrico · Anomalía · DPS de Disorder. 
+ W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fase 2 · Física · Anomalí
+ a).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERI
+ DOS: Sunbringer + Norma + Robin.\n\nTIRADAS: sin conteo de bookkeeping a l
+ a mano.\n\nFuentes: HoYoLAB · TopUpLive · Playday.\nRevisado: 2026-12-17
+ .
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

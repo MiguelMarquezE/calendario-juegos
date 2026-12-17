@@ -10,12 +10,25 @@ COLOR:#E0457B
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:nte-1.5@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+UID:nte-1.5-f1@calendario-juegos
+DTSTAMP:20261217T121500Z
+SEQUENCE:0
 DTSTART:20261111T030000Z
+DTEND:20261202T030000Z
+SUMMARY:Neverness to Everness 1.5 · Fase 1 - Elyms
+DESCRIPTION:Nombre de la versión: Once Upon a Glitched Call\nEstado: CONFI
+ RMADA (versión en curso).\nNuevos S: Elyms (fase 1) · Exe (fase 2).\nRer
+ un: Shinku.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-1.5-f2@calendario-juegos
+DTSTAMP:20261217T121500Z
+SEQUENCE:0
+DTSTART:20261202T030000Z
 DTEND:20261223T030000Z
-SUMMARY:Neverness to Everness 1.5 - Elyms / Exe
+SUMMARY:Neverness to Everness 1.5 · Fase 2 - Exe
 DESCRIPTION:Nombre de la versión: Once Upon a Glitched Call\nEstado: CONFI
  RMADA (versión en curso).\nNuevos S: Elyms (fase 1) · Exe (fase 2).\nRer
  un: Shinku.\nRevisado: 2026-12-17.
@@ -34,12 +47,12 @@ DESCRIPTION:Estado: hora de inicio ESTIMADA (la versión abre a las 11:00 U
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:nte-1.6@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+UID:nte-1.6-f1@calendario-juegos
+DTSTAMP:20261217T121500Z
+SEQUENCE:0
 DTSTART:20261223T030000Z
-DTEND:20270203T030000Z
-SUMMARY:Neverness to Everness 1.6 - Nitsa / Ellie
+DTEND:20270113T030000Z
+SUMMARY:Neverness to Everness 1.6 · Fase 1 - Nitsa
 DESCRIPTION:Nombre de la versión: Crimson Vows and Final Bows\nEstado: CON
  FIRMADA.\n\nNUEVOS S:\n- Fase 1: Nitsa · Psyche. Banner: Theory of Fluidi
  ty.\n- Fase 2 (13-ene): Ellie · Incantation. Banner: The Paradox of Puppe
@@ -53,14 +66,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nte-1.6-fase2@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Neverness to Everness 1.6 - Fase 2: Ellie
-DESCRIPTION:Estado: CONFIRMADA.\nNuevo S: Ellie · Incantation.\nRerun: Zan
- kou (arc: Ravenous Blade).\nRevisado: 2026-12-17.
+UID:nte-1.6-f2@calendario-juegos
+DTSTAMP:20261217T121500Z
+SEQUENCE:0
+DTSTART:20270113T030000Z
+DTEND:20270203T030000Z
+SUMMARY:Neverness to Everness 1.6 · Fase 2 - Ellie
+DESCRIPTION:Nombre de la versión: Crimson Vows and Final Bows\nEstado: CON
+ FIRMADA.\n\nNUEVOS S:\n- Fase 1: Nitsa · Psyche. Banner: Theory of Fluidi
+ ty.\n- Fase 2 (13-ene): Ellie · Incantation. Banner: The Paradox of Puppe
+ try.\n- Rol / arc de firma: el arc de cada nueva sale junto a su banner / 
+ nombres por confirmar.\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n
+ - Fase 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland
+  · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS / TIRADAS: por confir
+ mar (kits aún no publicados).\n\nFuentes: Gematsu · NTEBuild.\nRevisado:
+  2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
