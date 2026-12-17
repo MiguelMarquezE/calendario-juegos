@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MiguelMarquezE//calendario-juegos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neverness to Everness
+X-WR-TIMEZONE:America/Santiago
+X-APPLE-CALENDAR-COLOR:#E0457B
+COLOR:#E0457B
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nte-1.5@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20261111T030000Z
+DTEND:20261223T030000Z
+SUMMARY:Neverness to Everness 1.5 - Once Upon a Glitched Call
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevos S: Elyms (fase 
+ 1) · Exe (fase 2).\nRerun: Shinku.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-1.6-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20261222T220000Z
+DTEND:20261223T030000Z
+SUMMARY:Neverness to Everness 1.6 - Mantenimiento
+DESCRIPTION:Estado: hora de inicio ESTIMADA (la versión abre a las 11:00 U
+ TC+8).\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-1.6@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20261223T030000Z
+DTEND:20270203T030000Z
+SUMMARY:Neverness to Everness 1.6 - Crimson Vows and Final Bows
+DESCRIPTION:Estado: CONFIRMADA.\n\nNUEVOS S:\n- Fase 1: Nitsa · Psyche. Ba
+ nner: Theory of Fluidity.\n- Fase 2 (13-ene): Ellie · Incantation. Banner
+ : The Paradox of Puppetry.\n- Rol / arc de firma: el arc de cada nueva sal
+ e junto a su banner / nombres por confirmar.\n\nRERUNS:\n- Fase 1: Iroi (a
+ rc: The Wrong Gate).\n- Fase 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO
+ : historia de Pukaland · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS
+  / TIRADAS: por confirmar (kits aún no publicados).\n\nFuentes: Gematsu 
+ · NTEBuild.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-1.6-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Neverness to Everness 1.6 - Fase 2 de banners
+DESCRIPTION:Estado: CONFIRMADA.\nNuevo S: Ellie · Incantation.\nRerun: Zan
+ kou (arc: Ravenous Blade).\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-2.0-live@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Neverness to Everness 2.0 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 14 días antes de la versión).\nR
+ evisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-2.0-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270202T220000Z
+DTEND:20270203T030000Z
+SUMMARY:Neverness to Everness 2.0 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:nte-2.0@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20270203T030000Z
+DTEND:20270317T030000Z
+SUMMARY:Neverness to Everness 2.0 [estimada]
+DESCRIPTION:Estado: ESTIMADA (los banners de la 1.6 terminan el 3-feb).\nPe
+ rsonajes / equipos / tiradas: por confirmar.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

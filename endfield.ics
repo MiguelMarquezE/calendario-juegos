@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MiguelMarquezE//calendario-juegos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arknights: Endfield
+X-WR-TIMEZONE:America/Santiago
+X-APPLE-CALENDAR-COLOR:#7A7F87
+COLOR:#7A7F87
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:endfield-1.7@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20261125T040000Z
+DTEND:20270107T040000Z
+SUMMARY:Arknights: Endfield 1.7 - Meeting You in the World o'Shrooms
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo: Kay · Mimino g
+ ratis.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:endfield-2.0-live@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Arknights: Endfield 2.0 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (el de la 1.7 fue 4 días antes de la ve
+ rsión).\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:endfield-2.0-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270106T220000Z
+DTEND:20270107T040000Z
+SUMMARY:Arknights: Endfield 2.0 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA (habitual: 06:00-12:00 UTC+8).\nRevisado: 2026
+ -12-17.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:endfield-2.0@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20270107T040000Z
+DTEND:20270218T040000Z
+SUMMARY:Arknights: Endfield 2.0 [estimada]
+DESCRIPTION:Estado: ESTIMADA (anunciada para el año nuevo sin fecha).\n\nC
+ ONTENIDO: nueva región Gypsosia · nave de Rhodes Island explorable · 10
+  operadores nuevos a lo largo del capítulo (Warfarin y M3 ya revelados).\
+ n\nBanners / armas / equipos / tiradas: por confirmar.\n\nFuentes: Dot Esp
+ orts · KeenGamer · GamsGo.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

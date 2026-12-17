@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MiguelMarquezE//calendario-juegos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Silver Palace
+X-WR-TIMEZONE:America/Santiago
+X-APPLE-CALENDAR-COLOR:#9B6BD6
+COLOR:#9B6BD6
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:silverpalace-1.0@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20261214T030000Z
+DTEND:20270125T030000Z
+SUMMARY:Silver Palace 1.0 - Burned to Cinders
+DESCRIPTION:Estado: CONFIRMADA (lanzamiento · versión en curso).\n\nBANNE
+ RS:\n- Cinderella (14-dic a 4-ene) · Skill Striker · facción Fableborne
+ .\n- Red Rose (4-ene a 25-ene).\n\nGRATIS: Cynthia II 5★ y su Motive 5
+ ★ por inicio de sesión · más de 100 tiradas de bienvenida.\n\nMotives
+  de firma / equipos / bookkeeping: por confirmar.\n\nFuentes: Gematsu · S
+ ilver Palace Meta.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silverpalace-1.0-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Silver Palace 1.0 - Banner de Red Rose
+DESCRIPTION:Estado: CONFIRMADA (calendario oficial).\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silverpalace-1.1@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20270125T030000Z
+DTEND:20270218T030000Z
+SUMMARY:Silver Palace - Of Bygone Dreams and First Snow
+DESCRIPTION:Estado: CONFIRMADA (fecha del calendario oficial / hora según 
+ la del lanzamiento).\nBanner: Bunsen (desde 25-ene).\nRevisado: 2026-12-17
+ .
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

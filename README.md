@@ -1,12 +1,18 @@
 # calendario-juegos
 
-Calendario de versiones de juegos, para suscribirse desde Outlook.com.
+Calendarios de versiones de juegos, uno por juego, para suscribirse desde Outlook.com (o Calendario de Apple).
 
-URL de suscripción:
+| Juego | Archivo | URL de suscripción |
+| --- | --- | --- |
+| Honkai: Star Rail | hsr.ics | https://raw.githubusercontent.com/MiguelMarquezE/calendario-juegos/main/hsr.ics |
+| Wuthering Waves | wuwa.ics | https://raw.githubusercontent.com/MiguelMarquezE/calendario-juegos/main/wuwa.ics |
+| Zenless Zone Zero | zzz.ics | https://raw.githubusercontent.com/MiguelMarquezE/calendario-juegos/main/zzz.ics |
+| Neverness to Everness | nte.ics | https://raw.githubusercontent.com/MiguelMarquezE/calendario-juegos/main/nte.ics |
+| Arknights: Endfield | endfield.ics | https://raw.githubusercontent.com/MiguelMarquezE/calendario-juegos/main/endfield.ics |
+| Silver Palace | silverpalace.ics | https://raw.githubusercontent.com/MiguelMarquezE/calendario-juegos/main/silverpalace.ics |
+| Ananta | ananta.ics | https://raw.githubusercontent.com/MiguelMarquezE/calendario-juegos/main/ananta.ics |
 
-https://raw.githubusercontent.com/MiguelMarquezE/calendario-juegos/main/calendario.ics
-
-Juegos: Honkai: Star Rail, Wuthering Waves, Zenless Zone Zero, Neverness to Everness, Arknights: Endfield, Silver Palace y Ananta.
+Cada archivo es un VCALENDAR propio con X-WR-CALNAME = nombre del juego y su color sugerido (X-APPLE-CALENDAR-COLOR y COLOR). El color real lo fija el usuario en su app de calendario. Un juego nuevo = un archivo nuevo con el mismo encabezado, más una fila en esta tabla.
 
 ## Tipos de evento (por versión)
 

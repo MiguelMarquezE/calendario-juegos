@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MiguelMarquezE//calendario-juegos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wuthering Waves
+X-WR-TIMEZONE:America/Santiago
+X-APPLE-CALENDAR-COLOR:#2BB3A3
+COLOR:#2BB3A3
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wuwa-3.8@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20261112T030000Z
+DTEND:20261222T030000Z
+SUMMARY:Wuthering Waves 3.8
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo 5★: Lily.\nRer
+ uns: Sigrika · Qiuyuan (fase 1) / Yangyang Xuanling · Suisui · Hiyuki (
+ fase 2).\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.0-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20261221T200000Z
+DTEND:20261222T030000Z
+SUMMARY:Wuthering Waves 4.0 - Mantenimiento
+DESCRIPTION:Estado: hora ESTIMADA (aún no publicada / se usa la ventana de
+  la 3.8).\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.0@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20261222T030000Z
+DTEND:20270202T030000Z
+SUMMARY:Wuthering Waves 4.0 - Embers of the Everbright
+DESCRIPTION:Estado: CONFIRMADA.\n\nNUEVOS 5★:\n- Fase 1: Anna · Fusión 
+ · Rectificador · sub-DPS y buffer. Arma: Nightmare's Desire.\n- Fase 2 (
+ 14-ene): Lucielle · Spectro · Pistolas · sanadora y buffer (rol según 
+ filtraciones). Arma: Meow.\n\nRERUNS:\n- Fase 1: Aemeath · Mornye.\n- Fas
+ e 2: Qingxiao · Denia.\n- Toda la versión: Lucy y Rebecca (armas: Spectr
+ al Trigger / Skull Thrasher).\n\nCOLABORACIÓN: rerun de Cyberpunk: Edgeru
+ nners.\n\nCONTENIDO: Nueva Federación (región Sierra Buffalo) · primera
+  zona submarina · Strider Mechsuit gratis.\n\nEQUIPOS SUGERIDOS: Anna pot
+ encia a DPS de ataque básico y Tune Break / compañeras flexibles: Mornye
+  o Lucielle.\n\nTIRADAS: al menos 1.100 Astritas en recompensas anunciadas
+  (800 login + 300 misión principal). Sin conteo completo de bookkeeping a
+ ún.\n\nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.0-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Wuthering Waves 4.0 - Fase 2 de banners
+DESCRIPTION:Estado: CONFIRMADA.\nNuevo 5★: Lucielle · Spectro · Pistola
+ s. Arma: Meow.\nReruns: Qingxiao · Denia.\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.1-live@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Wuthering Waves 4.1 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 11 días antes de la versión).\nR
+ evisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.1-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270201T200000Z
+DTEND:20270202T030000Z
+SUMMARY:Wuthering Waves 4.1 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.1@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20270202T030000Z
+DTEND:20270316T030000Z
+SUMMARY:Wuthering Waves 4.1 [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada).\nPersonajes / equipos / tirada
+ s: por confirmar.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

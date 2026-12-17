@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MiguelMarquezE//calendario-juegos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Honkai: Star Rail
+X-WR-TIMEZONE:America/Santiago
+X-APPLE-CALENDAR-COLOR:#5B6CFF
+COLOR:#5B6CFF
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:hsr-4.7@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20261111T030000Z
+DTEND:20261223T030000Z
+SUMMARY:Honkai: Star Rail 4.7 - Now\, Lay Laughter to All Stars
+DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo 5★: Aha (Aeon)
+ .\nTiradas F2P según bookkeeping: ~116 (GamsGo).\nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-4.8-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20261222T220000Z
+DTEND:20261223T030000Z
+SUMMARY:Honkai: Star Rail 4.8 - Mantenimiento
+DESCRIPTION:Estado: hora ESTIMADA (horario habitual de HoYoverse: 06:00-11:
+ 00 UTC+8).\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-4.8@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20261223T030000Z
+DTEND:20270201T030000Z
+SUMMARY:Honkai: Star Rail 4.8 - Traveler from the Film Reel
+DESCRIPTION:Estado: CONFIRMADA.\n\nNUEVOS 5★ (colaboración con Zenless Z
+ one Zero):\n- Ellen · Hielo · Destrucción · DPS principal. Cono de luz
+ : No Shifts on Rainy Days.\n- Astra Yao · Cuántico · Armonía · soport
+ e. Cono de luz: Shine Bright Like Her. Gratis por inicio de sesión durant
+ e la 4.8.\n\nRERUNS:\n- Fase 1: Robin • Summeretto (cono: Rise and Sing)
+ .\n- Fase 2: Aventurine • Waveflair (cono: Summer Rides the Surf).\n\nCO
+ LABORACIÓN: Zenless Zone Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUI
+ POS SUGERIDOS:\n- Ellen + Astra Yao + Robin • Summeretto + Hyacine / Huo
+ huo.\n- Ellen + Astra Yao + Trailblazer Recuerdo + Huohuo.\n- Astra Yao es
+  soporte obligatorio de Ellen.\n\nTIRADAS: sin conteo de bookkeeping publi
+ cado aún (4.7 fue ~116 F2P).\n\nFuentes: RPG Site · Icy Veins · GamsGo.
+ \nRevisado: 2026-12-17.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-4.8-fase2@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Honkai: Star Rail 4.8 - Fase 2 de banners [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (ciclo habitual de 3 semanas).\nRerun: A
+ venturine • Waveflair.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-5.0-live@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Honkai: Star Rail 5.0 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 10 días antes de la versión).\nR
+ evisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-5.0-mant@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:0
+DTSTART:20270131T220000Z
+DTEND:20270201T030000Z
+SUMMARY:Honkai: Star Rail 5.0 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-5.0@calendario-juegos
+DTSTAMP:20261217T120000Z
+SEQUENCE:1
+DTSTART:20270201T030000Z
+DTEND:20270315T030000Z
+SUMMARY:Honkai: Star Rail 5.0 [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada).\nContenido: el Expreso viaja a
+  Terra Innominata (anunciado en el programa de la 4.8).\nPersonajes / equi
+ pos / tiradas: por confirmar.\nRevisado: 2026-12-17.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
