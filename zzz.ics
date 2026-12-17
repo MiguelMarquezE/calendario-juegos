@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zzz-3.4-f1@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123000Z
+SEQUENCE:1
 DTSTART:20261202T030000Z
 DTEND:20270101T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 1 - Sunbringer / Robin
@@ -23,16 +23,19 @@ DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  .\n- Fase 2 (1-ene): Kafka · Eléctrico · Anomalía · DPS de Disorder. 
  W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fase 2 · Física · Anomalí
  a).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERI
- DOS: Sunbringer + Norma + Robin.\n\nTIRADAS: sin conteo de bookkeeping a l
- a mano.\n\nFuentes: HoYoLAB · TopUpLive · Playday.\nRevisado: 2026-12-17
- .
+ DOS:\n- Sunbringer (fase 1): Sunbringer + Norma + Robin.\n- Kafka (fase 2)
+ : Kafka + Vivian + Yuzuha (Disorder flexible).\n- Kafka alternativos: Kafk
+ a + Burnice + Yuzuha · Kafka + Nangong Yu + Yuzuha · Kafka + Vivian + Re
+ mielle.\n- Kafka necesita otro agente de Anomalía o soporte: no es carry 
+ en solitario.\n\nTIRADAS: sin conteo de bookkeeping a la mano.\n\nFuentes:
+  HoYoLAB · TopUpLive · Playday.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.4-f2@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123000Z
+SEQUENCE:1
 DTSTART:20270101T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 2 - Kafka
@@ -43,9 +46,12 @@ DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  .\n- Fase 2 (1-ene): Kafka · Eléctrico · Anomalía · DPS de Disorder. 
  W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fase 2 · Física · Anomalí
  a).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERI
- DOS: Sunbringer + Norma + Robin.\n\nTIRADAS: sin conteo de bookkeeping a l
- a mano.\n\nFuentes: HoYoLAB · TopUpLive · Playday.\nRevisado: 2026-12-17
- .
+ DOS:\n- Sunbringer (fase 1): Sunbringer + Norma + Robin.\n- Kafka (fase 2)
+ : Kafka + Vivian + Yuzuha (Disorder flexible).\n- Kafka alternativos: Kafk
+ a + Burnice + Yuzuha · Kafka + Nangong Yu + Yuzuha · Kafka + Vivian + Re
+ mielle.\n- Kafka necesita otro agente de Anomalía o soporte: no es carry 
+ en solitario.\n\nTIRADAS: sin conteo de bookkeeping a la mano.\n\nFuentes:
+  HoYoLAB · TopUpLive · Playday.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -73,17 +79,18 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.5@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+DTSTAMP:20261217T123000Z
+SEQUENCE:3
 DTSTART:20270113T030000Z
 DTEND:20270224T030000Z
 SUMMARY:Zenless Zone Zero 3.5 - Cecilia / Hugie [estimada]
 DESCRIPTION:Estado: fecha ESTIMADA (ciclo de 42 días / una fuente indica 2
  2-ene).\n\nNUEVOS S (anunciados oficialmente / orden de fases sin confirma
  r):\n- Cecilia Lorei · Viento · Soporte · Angels of Delusion.\n- Hugie 
- Hermond · Hielo · Rupture · Ridu Times.\n\nW-Engines / reruns / equipos
-  / tiradas: por confirmar.\n\nFuentes: Dot Esports · TopUpLive.\nRevisado
- : 2026-12-17.
+ Hermond · Hielo · Rupture · Ridu Times.\n\nEQUIPOS SUGERIDOS:\n- Cecili
+ a y Hugie: por confirmar (kits no revelados).\n\nW-Engines / reruns / equi
+ pos / tiradas: por confirmar.\n\nFuentes: Dot Esports · TopUpLive.\nRevis
+ ado: 2026-12-17.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

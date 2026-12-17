@@ -48,8 +48,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.6-f1@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123000Z
+SEQUENCE:1
 DTSTART:20261223T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Neverness to Everness 1.6 · Fase 1 - Nitsa
@@ -59,16 +59,17 @@ DESCRIPTION:Nombre de la versión: Crimson Vows and Final Bows\nEstado: CON
  try.\n- Rol / arc de firma: el arc de cada nueva sale junto a su banner / 
  nombres por confirmar.\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n
  - Fase 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland
-  · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS / TIRADAS: por confir
- mar (kits aún no publicados).\n\nFuentes: Gematsu · NTEBuild.\nRevisado:
-  2026-12-17.
+  · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa y
+  Ellie: Prydwen e Icy Veins aún no publican equipos porque los kits no se
+  han revelado. Se completa tras el lanzamiento del 23-dic.\n\nTIRADAS: por
+  confirmar.\n\nFuentes: Gematsu · NTEBuild.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.6-f2@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123000Z
+SEQUENCE:1
 DTSTART:20270113T030000Z
 DTEND:20270203T030000Z
 SUMMARY:Neverness to Everness 1.6 · Fase 2 - Ellie
@@ -78,9 +79,10 @@ DESCRIPTION:Nombre de la versión: Crimson Vows and Final Bows\nEstado: CON
  try.\n- Rol / arc de firma: el arc de cada nueva sale junto a su banner / 
  nombres por confirmar.\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n
  - Fase 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland
-  · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS / TIRADAS: por confir
- mar (kits aún no publicados).\n\nFuentes: Gematsu · NTEBuild.\nRevisado:
-  2026-12-17.
+  · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa y
+  Ellie: Prydwen e Icy Veins aún no publican equipos porque los kits no se
+  han revelado. Se completa tras el lanzamiento del 23-dic.\n\nTIRADAS: por
+  confirmar.\n\nFuentes: Gematsu · NTEBuild.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

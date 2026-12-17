@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:silverpalace-1.0-f1@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123000Z
+SEQUENCE:1
 DTSTART:20261214T030000Z
 DTEND:20270104T030000Z
 SUMMARY:Silver Palace 1.0 · Fase 1 - Cinderella
@@ -21,15 +21,19 @@ DESCRIPTION:Nombre de la versión: Burned to Cinders\nEstado: CONFIRMADA (l
  e) · Skill Striker · facción Fableborne.\n- Red Rose (4-ene a 25-ene).\
  n\nGRATIS: Cynthia II 5★ y su Motive 5★ por inicio de sesión · más 
  de 100 tiradas de bienvenida.\n\nMotives de firma / equipos / bookkeeping:
-  por confirmar.\n\nFuentes: Gematsu · Silver Palace Meta.\nRevisado: 2026
- -12-17.
+  por confirmar.\n\nEQUIPOS SUGERIDOS:\n- Cinderella: Cinderella + Tinsley 
+ + Cynthia II + Gratia.\n- Cinderella alternativo: Cinderella + Cordelia + 
+ Cynthia II + Gratia.\n- Con Red Rose: Cinderella + Red Rose + Alf + Gratia
+  o Firtho.\n- Red Rose sin Cinderella: Red Rose + Alf o Cordelia + Gratia 
+ o Firtho + sanador.\n\nFuentes: Gematsu · Silver Palace Meta.\nRevisado: 
+ 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:silverpalace-1.0-f2@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123000Z
+SEQUENCE:1
 DTSTART:20270104T030000Z
 DTEND:20270125T030000Z
 SUMMARY:Silver Palace 1.0 · Fase 2 - Red Rose
@@ -38,8 +42,12 @@ DESCRIPTION:Nombre de la versión: Burned to Cinders\nEstado: CONFIRMADA (l
  e) · Skill Striker · facción Fableborne.\n- Red Rose (4-ene a 25-ene).\
  n\nGRATIS: Cynthia II 5★ y su Motive 5★ por inicio de sesión · más 
  de 100 tiradas de bienvenida.\n\nMotives de firma / equipos / bookkeeping:
-  por confirmar.\n\nFuentes: Gematsu · Silver Palace Meta.\nRevisado: 2026
- -12-17.
+  por confirmar.\n\nEQUIPOS SUGERIDOS:\n- Cinderella: Cinderella + Tinsley 
+ + Cynthia II + Gratia.\n- Cinderella alternativo: Cinderella + Cordelia + 
+ Cynthia II + Gratia.\n- Con Red Rose: Cinderella + Red Rose + Alf + Gratia
+  o Firtho.\n- Red Rose sin Cinderella: Red Rose + Alf o Cordelia + Gratia 
+ o Firtho + sanador.\n\nFuentes: Gematsu · Silver Palace Meta.\nRevisado: 
+ 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

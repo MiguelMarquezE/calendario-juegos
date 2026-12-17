@@ -35,8 +35,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f1@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123000Z
+SEQUENCE:1
 DTSTART:20261222T030000Z
 DTEND:20270114T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 1 - Anna
@@ -48,18 +48,21 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  - Toda la versión: Lucy y Rebecca (armas: Spectral Trigger / Skull Thrash
  er).\n\nCOLABORACIÓN: rerun de Cyberpunk: Edgerunners.\n\nCONTENIDO: Nuev
  a Federación (región Sierra Buffalo) · primera zona submarina · Stride
- r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS: Anna potencia a DPS de ataque bá
- sico y Tune Break / compañeras flexibles: Mornye o Lucielle.\n\nTIRADAS: 
- al menos 1.100 Astritas en recompensas anunciadas (800 login + 300 misión
-  principal). Sin conteo completo de bookkeeping aún.\n\nFuentes: fpsgen 
- · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna (fase 1): Aemeath (DPS) +
+  Anna + Mornye o Lucielle.\n- Anna alternativo: Lupa u otro DPS de Fusión
+  + Anna + Shorekeeper o Verina.\n- Anna en equipos Tune: Suoming + Anna + 
+ Lucielle.\n- Lucielle (fase 2): sanadora y buffer para equipos Tune Ruptur
+ e / Tune Concord. Ej.: Aemeath + Anna + Lucielle (especulación: kit filtr
+ ado).\n\nTIRADAS: al menos 1.100 Astritas en recompensas anunciadas (800 l
+ ogin + 300 misión principal). Sin conteo completo de bookkeeping aún.\n\
+ nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f2@calendario-juegos
-DTSTAMP:20261217T121500Z
-SEQUENCE:0
+DTSTAMP:20261217T123000Z
+SEQUENCE:1
 DTSTART:20270114T030000Z
 DTEND:20270202T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 2 - Lucielle
@@ -71,11 +74,14 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  - Toda la versión: Lucy y Rebecca (armas: Spectral Trigger / Skull Thrash
  er).\n\nCOLABORACIÓN: rerun de Cyberpunk: Edgerunners.\n\nCONTENIDO: Nuev
  a Federación (región Sierra Buffalo) · primera zona submarina · Stride
- r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS: Anna potencia a DPS de ataque bá
- sico y Tune Break / compañeras flexibles: Mornye o Lucielle.\n\nTIRADAS: 
- al menos 1.100 Astritas en recompensas anunciadas (800 login + 300 misión
-  principal). Sin conteo completo de bookkeeping aún.\n\nFuentes: fpsgen 
- · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna (fase 1): Aemeath (DPS) +
+  Anna + Mornye o Lucielle.\n- Anna alternativo: Lupa u otro DPS de Fusión
+  + Anna + Shorekeeper o Verina.\n- Anna en equipos Tune: Suoming + Anna + 
+ Lucielle.\n- Lucielle (fase 2): sanadora y buffer para equipos Tune Ruptur
+ e / Tune Concord. Ej.: Aemeath + Anna + Lucielle (especulación: kit filtr
+ ado).\n\nTIRADAS: al menos 1.100 Astritas en recompensas anunciadas (800 l
+ ogin + 300 misión principal). Sin conteo completo de bookkeeping aún.\n\
+ nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

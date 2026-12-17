@@ -11,14 +11,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:endfield-1.7@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+DTSTAMP:20261217T123000Z
+SEQUENCE:3
 DTSTART:20261125T040000Z
 DTEND:20270107T040000Z
 SUMMARY:Arknights: Endfield 1.7 - Kay
 DESCRIPTION:Nombre de la versión: Meeting You in the World o'Shrooms\nEsta
- do: CONFIRMADA (versión en curso).\nNuevo: Kay · Mimino gratis.\nRevisad
- o: 2026-12-17.
+ do: CONFIRMADA (versión en curso).\nNuevo: Kay · Mimino gratis.\n\nEQUIP
+ OS SUGERIDOS:\n- Kay: 6★ Vanguard de Naturaleza (lanza) / soporte y habi
+ litadora. Arma: Sweet Deal (alternativa: Raid Comet).\n- Equipos concretos
+ : Prydwen e Icy Veins aún no publican listas para Kay.\n\nRevisado: 2026-
+ 12-17.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
