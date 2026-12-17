@@ -39,3 +39,21 @@ Secciones, en este orden, cuando haya datos: Estado · NUEVOS 5★ (por fase: el
 - No anunciado: `[estimada]` en el título y STATUS:TENTATIVE. Confirmado: sin la marca y STATUS:CONFIRMED.
 - Horas en UTC. Texto sin comas ni punto y coma (usar · o /); si se usan, escaparlas.
 - CRLF y líneas plegadas a 75 octetos.
+
+## Fuentes de confianza del usuario (YouTube)
+
+| Canal | Juegos |
+| --- | --- |
+| IWinToLose Gaming | Todos |
+| Haruki Raiden | Wuthering Waves |
+| Kanen | Wuthering Waves |
+| Godlon | Honkai: Star Rail |
+| Edyssey | Zenless Zone Zero |
+
+Para los demás juegos: fuentes transversales (Prydwen, Icy Veins, Game8, HoYoLAB) y, si no hay nada, blogs; hasta que el usuario indique otra fuente.
+
+Reglas de precedencia para EQUIPOS SUGERIDOS y TIRADAS:
+
+1. Cada línea de equipo o de tiradas termina con su fuente entre paréntesis, p. ej. "(Fuente: IWinToLose)" o "(Fuente: Icy Veins)".
+2. Lo marcado con una fuente de esta tabla tiene prioridad: la revisión en la nube no lo reemplaza ni lo borra; solo puede agregar líneas debajo con otras fuentes. Lo reemplaza únicamente la revisión de YouTube (con un video más reciente) o una instrucción del usuario.
+3. Si la información oficial contradice algo (p. ej. el kit cambió), se mantiene la línea y se agrega una nota "(desactualizado: kit oficial distinto)".
