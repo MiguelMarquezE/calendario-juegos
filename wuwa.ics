@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:wuwa-3.8@calendario-juegos
-DTSTAMP:20261217T140217Z
-SEQUENCE:5
+DTSTAMP:20261219T230000Z
+SEQUENCE:6
 DTSTART:20261112T030000Z
 DTEND:20261222T030000Z
 SUMMARY:Wuthering Waves 3.8 - Lily
@@ -36,20 +36,22 @@ DESCRIPTION:Estado: CONFIRMADA (versión en curso).\nNuevo 5★: Lily.\nRer
  nfianza · recomendación: tirar por Lily solo si ya tienes Hsin + Suoming
   y Sigrika + Lucilla y te faltan soportes · si no ahorrar para la 4.0 (fr
  ente a Shorekeeper la diferencia es casi nula) (Fuente: Haruki Raiden\, 20
- 26-11-10)\n\nRevisado: 2026-12-17.
+ 26-11-10)\n- Estimación de la comunidad: ~10.300 Astritas · ~83 tiradas 
+ limitadas F2P (Fuente: TopUpLive)\n\nRevisado: 2026-12-19.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-mant@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:0
+DTSTAMP:20261219T230000Z
+SEQUENCE:1
 DTSTART:20261221T200000Z
 DTEND:20261222T030000Z
 SUMMARY:Wuthering Waves 4.0 - Mantenimiento
-DESCRIPTION:Estado: hora ESTIMADA (aún no publicada / se usa la ventana de
-  la 3.8).\nRevisado: 2026-12-17.
-STATUS:TENTATIVE
+DESCRIPTION:Estado: CONFIRMADA (aviso de mantenimiento: 21-dic 17:00 a 22-d
+ ic 00:00 hora de Brasilia · unas 7 horas · el término puede extenderse)
+ .\nFuente: Critical Hits.\nRevisado: 2026-12-19.
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f1@calendario-juegos
@@ -135,13 +137,19 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.1@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+DTSTAMP:20261219T230000Z
+SEQUENCE:3
 DTSTART:20270202T030000Z
 DTEND:20270316T030000Z
-SUMMARY:Wuthering Waves 4.1 - por confirmar [estimada]
-DESCRIPTION:Estado: ESTIMADA (no anunciada).\nPersonajes / equipos / tirada
- s: por confirmar.\nRevisado: 2026-12-17.
+SUMMARY:Wuthering Waves 4.1 - Cairn / Amethyst (especulación) [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada).\n\nNUEVOS 5★ (especulación 
+ · filtraciones sin confirmar):\n- Amethyst · mecha humanoide · posible 
+ DPS.\n- Cairn · posible forma SP ligada a Calcharo.\n- Aimoshesh · posib
+ le Fusión · DPS principal (no está en todas las listas de la 4.1).\n\nA
+ NUNCIADOS en el tráiler de la 4.0 (versión sin fijar): April · Gordia 
+ · Cairn · IYA · Simulsys.\n\nEQUIPOS SUGERIDOS: por confirmar (sin kits
+  ni equipos teóricos publicados).\n\nTIRADAS: por confirmar.\n\nFuentes: 
+ TopUpLive · Notebookcheck.\nRevisado: 2026-12-19.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

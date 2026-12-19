@@ -124,25 +124,35 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-5.0@calendario-juegos
-DTSTAMP:20261217T140057Z
-SEQUENCE:3
+DTSTAMP:20261219T230000Z
+SEQUENCE:4
 DTSTART:20270201T030000Z
 DTEND:20270315T030000Z
-SUMMARY:Honkai: Star Rail 5.0 - por confirmar [estimada]
-DESCRIPTION:Estado: ESTIMADA (no anunciada).\nContenido: el Expreso viaja a
-  Terra Innominata (anunciado en el programa de la 4.8).\nPersonajes: por c
- onfirmar.\n\nEQUIPOS SUGERIDOS:\n- Firefly nueva versión (especulación 
- · drip marketing y filtración antigua): 5★ Fuego de la nueva vía Fina
- lidad · sigue en Ruptura · su mejor compañera probable sería Dahlia ju
- nto al Trazacaminos de Finalidad (Fuente: Godlon\, 2026-12-12)\n- Nuevo 5
- ★ Físico de Armonía (especulación): soporte global estilo Robin · pe
- rsonaje del Expreso (Fuente: Godlon\, 2026-12-12)\n- Trazacaminos de Final
- idad (especulación): Viento · según filtración soporte global que entr
- aría en todos los arquetipos de Finalidad · tomar con cautela (Fuente: G
- odlon\, 2026-12-12)\n\nTIRADAS:\n- Conteo: por confirmar · novedad oficia
- l de la 5.0: tienda para canjear 5★ gratis con moneda que se gana jugand
- o (hasta 2 copias por personaje · Robin y Sparkle confirmadas) (Fuente: G
- odlon\, 2026-12-14)\n\nRevisado: 2026-12-17.
+SUMMARY:Honkai: Star Rail 5.0 - Firefly • Afterflare / Hearthlorn (especu
+ lación) [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada · filtraciones y estimaciones l
+ a ubican entre el 1 y el 3-feb).\nCONTENIDO: el Expreso viaja a Terra Inno
+ minata (anunciado en el programa de la 4.8).\n\nNUEVOS 5★ (especulación
+  · filtraciones · fases sin anunciar):\n- Fase 1: Firefly • Afterflare
+  · Fuego · Finalidad (vía nueva) · líder que carga la barra de Finali
+ dad con reducción de dureza.\n- Fase 2 (~22-feb): Hearthlorn (Mikhail) ·
+  Físico · Armonía · soporte.\n- Gratis por historia: Trazacaminos de F
+ inalidad · Viento (filtraciones antiguas decían Imaginario).\n\nANUNCIAD
+ OS PARA LA SERIE 5.X (programa de la 4.8 · versión exacta por confirmar)
+ : Berta III · Hearthlorn · Obsidian · Terminus · Xuan Quan · variante
+ s de Kafka y Firefly · colaboración con Final Fantasy VII (Tifa).\n\nEQU
+ IPOS SUGERIDOS:\n- Firefly nueva versión (especulación · drip marketing
+  y filtración antigua): 5★ Fuego de la nueva vía Finalidad · sigue en
+  Ruptura · su mejor compañera probable sería Dahlia junto al Trazacamin
+ os de Finalidad (Fuente: Godlon\, 2026-12-12)\n- Nuevo 5★ Físico de Arm
+ onía (especulación): soporte global estilo Robin · personaje del Expres
+ o (Fuente: Godlon\, 2026-12-12)\n- Trazacaminos de Finalidad (especulació
+ n): Viento · según filtración soporte global que entraría en todos los
+  arquetipos de Finalidad · tomar con cautela (Fuente: Godlon\, 2026-12-12
+ )\n\nTIRADAS:\n- Conteo: por confirmar · novedad oficial de la 5.0: tiend
+ a para canjear 5★ gratis con moneda que se gana jugando (hasta 2 copias 
+ por personaje · Robin y Sparkle confirmadas) (Fuente: Godlon\, 2026-12-14
+ )\n\nFuentes: Siliconera · FandomWire · GamsGo.\nRevisado: 2026-12-19.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

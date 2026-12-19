@@ -11,8 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zzz-3.4-f1@calendario-juegos
-DTSTAMP:20261217T140057Z
-SEQUENCE:4
+DTSTAMP:20261219T230000Z
+SEQUENCE:5
 DTSTART:20261202T030000Z
 DTEND:20270101T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 1 - Sunbringer / Robin
@@ -38,15 +38,16 @@ DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  e 2 · pre-análisis): Kafka + Yuzuha + Vivian (Kafka es quien más aprove
  cha las cargas de Vivian) · Alice en lugar de Vivian para doble bufo de D
  isorder · Yuzuha le da la energía que necesita (Fuente: Edyssey\, 2026-1
- 1-20)\n\nTIRADAS: por confirmar.\n\nFuentes: HoYoLAB · TopUpLive · Playd
- ay.\nRevisado: 2026-12-17.
+ 1-20)\n\nTIRADAS:\n- Estimación de la comunidad: ~13.200 Polychrome · ~1
+ 02 tiradas F2P (Fuente: TopUpLive)\n\nFuentes: HoYoLAB · TopUpLive · Pla
+ yday.\nRevisado: 2026-12-19.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.4-f2@calendario-juegos
-DTSTAMP:20261217T140057Z
-SEQUENCE:4
+DTSTAMP:20261219T230000Z
+SEQUENCE:5
 DTSTART:20270101T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 2 - Kafka
@@ -72,8 +73,9 @@ DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
  e 2 · pre-análisis): Kafka + Yuzuha + Vivian (Kafka es quien más aprove
  cha las cargas de Vivian) · Alice en lugar de Vivian para doble bufo de D
  isorder · Yuzuha le da la energía que necesita (Fuente: Edyssey\, 2026-1
- 1-20)\n\nTIRADAS: por confirmar.\n\nFuentes: HoYoLAB · TopUpLive · Playd
- ay.\nRevisado: 2026-12-17.
+ 1-20)\n\nTIRADAS:\n- Estimación de la comunidad: ~13.200 Polychrome · ~1
+ 02 tiradas F2P (Fuente: TopUpLive)\n\nFuentes: HoYoLAB · TopUpLive · Pla
+ yday.\nRevisado: 2026-12-19.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -101,22 +103,27 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.5@calendario-juegos
-DTSTAMP:20261217T133000Z
-SEQUENCE:5
+DTSTAMP:20261219T230000Z
+SEQUENCE:6
 DTSTART:20270113T030000Z
 DTEND:20270224T030000Z
 SUMMARY:Zenless Zone Zero 3.5 - Cecilia / Hugie [estimada]
-DESCRIPTION:Estado: fecha ESTIMADA (ciclo de 42 días / una fuente indica 2
- 2-ene).\n\nNUEVOS S (anunciados oficialmente / orden de fases sin confirma
- r):\n- Cecilia Lorei · Viento · Soporte · Angels of Delusion.\n- Hugie 
- Hermond · Hielo · Rupture · Ridu Times.\n\nEQUIPOS SUGERIDOS:\n- Cecili
- a (especulación · solo drip marketing): soporte de Viento · podría ser
- vir a Sunbringer (en lugar de Robin) / a Kafka y Disorder (en lugar de Yuz
- uha) o a Ruptura (en lugar de Lucia) · recomienda conseguirla (Fuente: Ed
- yssey\, 2026-11-29)\n- Hugie (especulación): Ruptura de Hielo · probable
- mente DPS · el video la ubica en la fase 2 (Fuente: Edyssey\, 2026-11-29)
- \n\nW-Engines / reruns / equipos / tiradas: por confirmar.\n\nFuentes: Dot
-  Esports · TopUpLive.\nRevisado: 2026-12-17.
+DESCRIPTION:Estado: fecha ESTIMADA (ciclo de 42 días: 13-ene / una fuente 
+ indica 22-ene).\n\nNUEVOS S (anunciados oficialmente / orden de fases sin 
+ confirmar):\n- Cecilia Lorei · Viento · Soporte · Angels of Delusion.\n
+ - Hugie Hermond · Hielo · Rupture · Ridu Times.\n- Orden probable (espe
+ culación): Cecilia fase 1 (13-ene) · Hugie fase 2 (~3-feb).\n- Kit filtr
+ ado de Cecilia (especulación): bufo de ATK al equipo que escala con su Pr
+ ob. CRIT · Daño CRIT extra · más multiplicador de daño de aturdimient
+ o · daño de Viento fuera de campo.\n- Hugie (especulación): sin kit fil
+ trado · se espera foco en Sheer DMG como los demás Rupture.\n\nEQUIPOS S
+ UGERIDOS:\n- Cecilia (especulación · solo drip marketing): soporte de Vi
+ ento · podría servir a Sunbringer (en lugar de Robin) / a Kafka y Disord
+ er (en lugar de Yuzuha) o a Ruptura (en lugar de Lucia) · recomienda cons
+ eguirla (Fuente: Edyssey\, 2026-11-29)\n- Hugie (especulación): Ruptura d
+ e Hielo · probablemente DPS · el video la ubica en la fase 2 (Fuente: Ed
+ yssey\, 2026-11-29)\n\nW-Engines / reruns / equipos / tiradas: por confirm
+ ar.\n\nFuentes: Dot Esports · TopUpLive · U7BUY.\nRevisado: 2026-12-19.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

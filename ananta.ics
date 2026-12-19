@@ -11,13 +11,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ananta-lanzamiento@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:1
+DTSTAMP:20261219T230000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Ananta - Lanzamiento global
-DESCRIPTION:Estado: CONFIRMADA (sitio oficial / hora aún no anunciada).\nP
- ersonajes / banners / equipos: por confirmar.\nRevisado: 2026-12-17.
+DESCRIPTION:Estado: CONFIRMADA (sitio oficial / hora no anunciada: un conta
+ dor apunta a 00:00 UTC y la PlayStation Store a 02:00 UTC).\nPlataformas: 
+ PC (cliente oficial y Steam) · PS5 · iOS · Android.\n\nPERSONAJES: Anan
+ ta no tiene gacha de personajes · se obtienen jugando y la monetización 
+ es cosmética (por eso no hay banners ni conteo de tiradas).\n\nEQUIPOS SU
+ GERIDOS: por confirmar.\n\nFuentes: RPG Site · PC Gamer · MeowDB.\nRevis
+ ado: 2026-12-19.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

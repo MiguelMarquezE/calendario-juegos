@@ -58,41 +58,55 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.6-f1@calendario-juegos
-DTSTAMP:20261217T133000Z
-SEQUENCE:2
+DTSTAMP:20261219T230000Z
+SEQUENCE:3
 DTSTART:20261223T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Neverness to Everness 1.6 · Fase 1 - Nitsa
 DESCRIPTION:Nombre de la versión: Crimson Vows and Final Bows\nEstado: CON
- FIRMADA.\n\nNUEVOS S:\n- Fase 1: Nitsa · Psyche. Banner: Theory of Fluidi
- ty.\n- Fase 2 (13-ene): Ellie · Incantation. Banner: The Paradox of Puppe
- try.\n- Rol / arc de firma: el arc de cada nueva sale junto a su banner / 
- nombres por confirmar.\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n
- - Fase 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland
-  · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa y
-  Ellie: por confirmar · Prydwen e Icy Veins aún no publican equipos porq
- ue los kits no se han revelado (Fuente: Prydwen / Icy Veins)\n\nTIRADAS: p
- or confirmar.\n\nFuentes: Gematsu · NTEBuild.\nRevisado: 2026-12-17.
+ FIRMADA.\n\nNUEVOS S:\n- Fase 1 (hasta 13-ene 05:59 UTC+8): Nitsa · Psych
+ e · arc Solid · DPS principal dentro o fuera de campo (habilidades de Al
+ terplasm). Banner: Theory of Fluidity.\n- Fase 2 (13-ene a 3-feb 05:59 UTC
+ +8): Ellie · Incantation · arc Condensate · sanadora y buffer (bufo de 
+ ATK a todo el equipo · daño String tras su definitiva · usa al títere 
+ Crimson Knight). Banner: The Paradox of Puppetry.\n- Arc de firma: sale ju
+ nto a su banner · nombre por confirmar (una guía menciona The Flower The
+ ater para Ellie).\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n- Fas
+ e 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland · e
+ quipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa y Elli
+ e: por confirmar · Icy Veins aún no publica equipos (lo hará cerca del 
+ lanzamiento) (Fuente: Icy Veins)\n\nTIRADAS:\n- Estimación (especulación
+ ): rango habitual de 80 a 140 tiradas limitadas por versión · la 1.5 ron
+ dó ~139 · códigos del livestream + login dan ~12 · total exacto al sal
+ ir el parche (Fuente: EnjoyGM)\n\nFuentes: Gematsu · GuruGamer · EnjoyGM
+ .\nRevisado: 2026-12-19.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.6-f2@calendario-juegos
-DTSTAMP:20261217T133000Z
-SEQUENCE:2
+DTSTAMP:20261219T230000Z
+SEQUENCE:3
 DTSTART:20270113T030000Z
 DTEND:20270203T030000Z
 SUMMARY:Neverness to Everness 1.6 · Fase 2 - Ellie
 DESCRIPTION:Nombre de la versión: Crimson Vows and Final Bows\nEstado: CON
- FIRMADA.\n\nNUEVOS S:\n- Fase 1: Nitsa · Psyche. Banner: Theory of Fluidi
- ty.\n- Fase 2 (13-ene): Ellie · Incantation. Banner: The Paradox of Puppe
- try.\n- Rol / arc de firma: el arc de cada nueva sale junto a su banner / 
- nombres por confirmar.\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n
- - Fase 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland
-  · equipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa y
-  Ellie: por confirmar · Prydwen e Icy Veins aún no publican equipos porq
- ue los kits no se han revelado (Fuente: Prydwen / Icy Veins)\n\nTIRADAS: p
- or confirmar.\n\nFuentes: Gematsu · NTEBuild.\nRevisado: 2026-12-17.
+ FIRMADA.\n\nNUEVOS S:\n- Fase 1 (hasta 13-ene 05:59 UTC+8): Nitsa · Psych
+ e · arc Solid · DPS principal dentro o fuera de campo (habilidades de Al
+ terplasm). Banner: Theory of Fluidity.\n- Fase 2 (13-ene a 3-feb 05:59 UTC
+ +8): Ellie · Incantation · arc Condensate · sanadora y buffer (bufo de 
+ ATK a todo el equipo · daño String tras su definitiva · usa al títere 
+ Crimson Knight). Banner: The Paradox of Puppetry.\n- Arc de firma: sale ju
+ nto a su banner · nombre por confirmar (una guía menciona The Flower The
+ ater para Ellie).\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n- Fas
+ e 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland · e
+ quipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa y Elli
+ e: por confirmar · Icy Veins aún no publica equipos (lo hará cerca del 
+ lanzamiento) (Fuente: Icy Veins)\n\nTIRADAS:\n- Estimación (especulación
+ ): rango habitual de 80 a 140 tiradas limitadas por versión · la 1.5 ron
+ dó ~139 · códigos del livestream + login dan ~12 · total exacto al sal
+ ir el parche (Fuente: EnjoyGM)\n\nFuentes: Gematsu · GuruGamer · EnjoyGM
+ .\nRevisado: 2026-12-19.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
