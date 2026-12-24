@@ -47,8 +47,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-f1@calendario-juegos
-DTSTAMP:20261217T135000Z
-SEQUENCE:3
+DTSTAMP:20261224T170000Z
+SEQUENCE:4
 DTSTART:20261223T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Honkai: Star Rail 4.8 · Fase 1 - Ellen / Astra Yao
@@ -60,22 +60,36 @@ DESCRIPTION:Nombre de la versión: Traveler from the Film Reel\nEstado: CON
  - Fase 1: Robin • Summeretto (cono: Rise and Sing).\n- Fase 2: Aventurin
  e • Waveflair (cono: Summer Rides the Surf).\n\nCOLABORACIÓN: Zenless Z
  one Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUIPOS SUGERIDOS:\n- Elle
- n + Astra Yao + Robin o Huohuo · Astra necesita apoyo de energía y sin R
- obin el equipo rinde mal (Fuente: Godlon\, 2026-12-15)\n- Astra Yao fuera 
- de Ellen: rinde por debajo de Robin o Tribbie · con Dan Heng IL Robin sup
- eró a Astra (2 ciclos contra 4) (Fuente: Godlon\, 2026-12-15)\n\nTIRADAS:
- \n- Sin conteo de bookkeeping publicado aún · referencia: la 4.7 fue ~11
- 6 F2P (Fuente: GamsGo)\n- 10 pases gratis por inicio de sesión en la 4.8 
- · Godlon recomienda ahorrar para la 5.0: solo Robin vale la pena esta ver
- sión (Fuente: Godlon\, 2026-12-11)\n\nFuentes: RPG Site · Icy Veins · G
- amsGo.\nRevisado: 2026-12-17.
+ n + Astra Yao + Robin + Huohuo: su mejor equipo y el único pensado para e
+ lla · Astra Yao es irreemplazable (activa el ataque conjunto) · Robin es
+  la mejor soporte global y Huohuo da la energía a Ellen y a Astra · reem
+ plazos de Robin (o de Huohuo para jugar sin sanador): Tribbie (mejor con E
+ 1) / Sparkle / Trazacaminos de Remembranza (Fuente: Godlon\, 2026-12-22)\n
+ - Ellen inversión: la E1 es su mejor dupe (cuatro puntos de Sharbite al i
+ niciar el turno y adelanto) y la E2 el segundo mejor por costo · conviene
+  detenerse en E2 (Fuente: Godlon\, 2026-12-22)\n- Astra Yao (gratis): su v
+ alor está en el ataque conjunto con Ellen · segundo equipo: Dan Heng IL 
+ con Astra en lugar de Robin (rinde menos que con Robin pero libera a Robin
+  para otro equipo) · fuera de eso es un soporte global mediocre · su mej
+ or dupe es E1 y la E2 es floja (Fuente: Godlon\, 2026-12-21)\n\nTIRADAS:\n
+ - Sin conteo de bookkeeping publicado aún · referencia: la 4.7 fue ~116 
+ F2P (Fuente: GamsGo)\n- 10 pases gratis por inicio de sesión en la 4.8 (F
+ uente: Godlon\, 2026-12-11)\n- Ellen: no tirar por ella (de los DPS más f
+ lojos de Planarcadia y depende de Robin + Huohuo · la 5.0 trae a Firefly)
+  · si la quieres: E1 y su cono (genérico de Destrucción) son la mejor i
+ nversión · Robin: tirar si no la tienes · Aventurine (fase 2): buen DPS
+  (E1 como mínimo) pero mejor esperar las betas de Firefly (Fuente: Godlon
+ \, 2026-12-19)\n- Astra Yao es gratis: no gastar en sus dupes · su cono s
+ olo rinde en Armonías como Sparkle o Tribbie: darle hasta ~20 tiradas sol
+ o si el pity de conos está en 0 (Fuente: Godlon\, 2026-12-19)\n\nFuentes:
+  RPG Site · Icy Veins · GamsGo.\nRevisado: 2026-12-24.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-f2@calendario-juegos
-DTSTAMP:20261217T135000Z
-SEQUENCE:3
+DTSTAMP:20261224T170000Z
+SEQUENCE:4
 DTSTART:20270113T030000Z
 DTEND:20270201T030000Z
 SUMMARY:Honkai: Star Rail 4.8 · Fase 2 - Aventurine • Waveflair (rerun) 
@@ -88,15 +102,29 @@ DESCRIPTION:Nombre de la versión: Traveler from the Film Reel\nEstado: CON
  - Fase 1: Robin • Summeretto (cono: Rise and Sing).\n- Fase 2: Aventurin
  e • Waveflair (cono: Summer Rides the Surf).\n\nCOLABORACIÓN: Zenless Z
  one Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUIPOS SUGERIDOS:\n- Elle
- n + Astra Yao + Robin o Huohuo · Astra necesita apoyo de energía y sin R
- obin el equipo rinde mal (Fuente: Godlon\, 2026-12-15)\n- Astra Yao fuera 
- de Ellen: rinde por debajo de Robin o Tribbie · con Dan Heng IL Robin sup
- eró a Astra (2 ciclos contra 4) (Fuente: Godlon\, 2026-12-15)\n\nTIRADAS:
- \n- Sin conteo de bookkeeping publicado aún · referencia: la 4.7 fue ~11
- 6 F2P (Fuente: GamsGo)\n- 10 pases gratis por inicio de sesión en la 4.8 
- · Godlon recomienda ahorrar para la 5.0: solo Robin vale la pena esta ver
- sión (Fuente: Godlon\, 2026-12-11)\n\nFuentes: RPG Site · Icy Veins · G
- amsGo.\nRevisado: 2026-12-17.
+ n + Astra Yao + Robin + Huohuo: su mejor equipo y el único pensado para e
+ lla · Astra Yao es irreemplazable (activa el ataque conjunto) · Robin es
+  la mejor soporte global y Huohuo da la energía a Ellen y a Astra · reem
+ plazos de Robin (o de Huohuo para jugar sin sanador): Tribbie (mejor con E
+ 1) / Sparkle / Trazacaminos de Remembranza (Fuente: Godlon\, 2026-12-22)\n
+ - Ellen inversión: la E1 es su mejor dupe (cuatro puntos de Sharbite al i
+ niciar el turno y adelanto) y la E2 el segundo mejor por costo · conviene
+  detenerse en E2 (Fuente: Godlon\, 2026-12-22)\n- Astra Yao (gratis): su v
+ alor está en el ataque conjunto con Ellen · segundo equipo: Dan Heng IL 
+ con Astra en lugar de Robin (rinde menos que con Robin pero libera a Robin
+  para otro equipo) · fuera de eso es un soporte global mediocre · su mej
+ or dupe es E1 y la E2 es floja (Fuente: Godlon\, 2026-12-21)\n\nTIRADAS:\n
+ - Sin conteo de bookkeeping publicado aún · referencia: la 4.7 fue ~116 
+ F2P (Fuente: GamsGo)\n- 10 pases gratis por inicio de sesión en la 4.8 (F
+ uente: Godlon\, 2026-12-11)\n- Ellen: no tirar por ella (de los DPS más f
+ lojos de Planarcadia y depende de Robin + Huohuo · la 5.0 trae a Firefly)
+  · si la quieres: E1 y su cono (genérico de Destrucción) son la mejor i
+ nversión · Robin: tirar si no la tienes · Aventurine (fase 2): buen DPS
+  (E1 como mínimo) pero mejor esperar las betas de Firefly (Fuente: Godlon
+ \, 2026-12-19)\n- Astra Yao es gratis: no gastar en sus dupes · su cono s
+ olo rinde en Armonías como Sparkle o Tribbie: darle hasta ~20 tiradas sol
+ o si el pity de conos está en 0 (Fuente: Godlon\, 2026-12-19)\n\nFuentes:
+  RPG Site · Icy Veins · GamsGo.\nRevisado: 2026-12-24.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -124,8 +152,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-5.0@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:4
+DTSTAMP:20261224T170000Z
+SEQUENCE:5
 DTSTART:20270201T030000Z
 DTEND:20270315T030000Z
 SUMMARY:Honkai: Star Rail 5.0 - Firefly • Afterflare / Hearthlorn (especu
@@ -141,18 +169,22 @@ DESCRIPTION:Estado: ESTIMADA (no anunciada · filtraciones y estimaciones l
  OS PARA LA SERIE 5.X (programa de la 4.8 · versión exacta por confirmar)
  : Berta III · Hearthlorn · Obsidian · Terminus · Xuan Quan · variante
  s de Kafka y Firefly · colaboración con Final Fantasy VII (Tifa).\n\nEQU
- IPOS SUGERIDOS:\n- Firefly nueva versión (especulación · drip marketing
-  y filtración antigua): 5★ Fuego de la nueva vía Finalidad · sigue en
-  Ruptura · su mejor compañera probable sería Dahlia junto al Trazacamin
- os de Finalidad (Fuente: Godlon\, 2026-12-12)\n- Nuevo 5★ Físico de Arm
- onía (especulación): soporte global estilo Robin · personaje del Expres
- o (Fuente: Godlon\, 2026-12-12)\n- Trazacaminos de Finalidad (especulació
- n): Viento · según filtración soporte global que entraría en todos los
-  arquetipos de Finalidad · tomar con cautela (Fuente: Godlon\, 2026-12-12
- )\n\nTIRADAS:\n- Conteo: por confirmar · novedad oficial de la 5.0: tiend
- a para canjear 5★ gratis con moneda que se gana jugando (hasta 2 copias 
- por personaje · Robin y Sparkle confirmadas) (Fuente: Godlon\, 2026-12-14
- )\n\nFuentes: Siliconera · FandomWire · GamsGo.\nRevisado: 2026-12-19.
+ IPOS SUGERIDOS:\n- Firefly nueva (especulación · beta 5.0 kit V1 · pued
+ e cambiar): Fuego · Finalidad · daño de contra-ruptura (como la ruptura
+  pero con críticos) · se juega casi igual que la Firefly actual · funci
+ ona como líder de Finalidad y la carga de Finalidad depende de que el equ
+ ipo baje dureza · su E1 vale más que su cono (Fuente: Godlon\, 2026-12-2
+ 4)\n- Firefly nueva (especulación): su mejor compañera probable sería D
+ ahlia junto al Trazacaminos de Finalidad (Fuente: Godlon\, 2026-12-12)\n- 
+ Nuevo 5★ Físico de Armonía (especulación): soporte global estilo Robi
+ n · personaje del Expreso (Fuente: Godlon\, 2026-12-12)\n- Trazacaminos d
+ e Finalidad (especulación): Viento · según filtración soporte global q
+ ue entraría en todos los arquetipos de Finalidad · tomar con cautela (Fu
+ ente: Godlon\, 2026-12-12)\n\nTIRADAS:\n- Conteo: por confirmar · novedad
+  oficial de la 5.0: tienda para canjear 5★ gratis con moneda que se gana
+  jugando (hasta 2 copias por personaje · Robin y Sparkle confirmadas) (Fu
+ ente: Godlon\, 2026-12-14)\n\nFuentes: Siliconera · FandomWire · GamsGo.
+ \nRevisado: 2026-12-24.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -55,8 +55,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f1@calendario-juegos
-DTSTAMP:20261217T135000Z
-SEQUENCE:4
+DTSTAMP:20261224T170000Z
+SEQUENCE:5
 DTSTART:20261222T030000Z
 DTEND:20270114T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 1 - Anna
@@ -68,25 +68,46 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  - Toda la versión: Lucy y Rebecca (armas: Spectral Trigger / Skull Thrash
  er).\n\nCOLABORACIÓN: rerun de Cyberpunk: Edgerunners.\n\nCONTENIDO: Nuev
  a Federación (región Sierra Buffalo) · primera zona submarina · Stride
- r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna (pre-análisis): sub-DPS 
- que bufa al siguiente personaje · en modo Tune Impact: Lynae + Anna + Mor
- nye · en equipos de DoT con Denia (Fuente: Kanen\, 2026-12-12)\n- Luciell
- e (pre-análisis): soporte que cura y bufa (quizá con escudo) · probable
- mente para la nueva tonalidad Concord · esperar su kit (Fuente: Kanen\, 2
- 026-12-12)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: 
- Kanen\, 2026-12-12)\n\nTIRADAS:\n- Al menos 1.100 Astritas en recompensas 
- anunciadas (800 login + 300 misión principal) · sin conteo completo de b
- ookkeeping aún (Fuente: fpsgen)\n- Recomendación: no tirar por Anna ni L
- ucielle salvo que gusten · su carry de Concord llegaría en la 4.1 · Luc
- y y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n\nFuentes: fpsgen
-  · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna en Tonalidad de Impacto: 
+ Aemeath + Anna + Mornye (único equipo de Impacto hoy · Anna ocupa el pue
+ sto de Lynae) · monofusión con Lupa en lugar de Mornye rinde bastante me
+ nos · sin Mornye pierde muchos bufos (Fuente: IWinToLose Gaming\, 2026-12
+ -22 · Kanen\, 2026-12-19 · Haruki Raiden\, 2026-12-19)\n- Anna frente a 
+ Lynae con Aemeath: rinden casi igual · Lynae da +24% de daño a todo el e
+ quipo y Anna +40% solo al DPS · Lynae es más cómoda: con Anna hay que h
+ acer bien la ruptura de tonalidad o se pierde mucho daño (Fuente: Haruki 
+ Raiden\, 2026-12-19 · Kanen\, 2026-12-19)\n- Anna en Concordia (comodín 
+ de ataque básico): Suoming + Anna + Mornye (mejor que con Shorekeeper por
+ que Anna bufa más con Mornye) · también Camellya / Brant / Encore / Can
+ tarella · Suoming y Brant son los más fuertes · aún no hay DPS de Conc
+ ordia (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19 · Har
+ uki Raiden\, 2026-12-19)\n- Anna F2P: S0 es sólido y no necesita copias s
+ alvo como DPS principal · su arma firma (+24% de daño al equipo) es la m
+ ejor pero suma solo ~8-10% al equipo frente a un Rectificador F2P como Aug
+ ment (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19)\n- Luc
+ ielle: soporte que cura y bufa · se intuye que sube la eficiencia de tona
+ lidad como Mornye (¿una Mornye 2.0?) pero no se sabe si servirá en Impac
+ to · se espera para Concordia junto a un DPS específico aún sin anuncia
+ r · con Anna formaría el núcleo de esos equipos (Fuente: Kanen\, 2026-1
+ 2-19 · Haruki Raiden\, 2026-12-19 · IWinToLose Gaming\, 2026-12-22)\n- Q
+ ingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: Kanen\, 2026-12
+ -12)\n\nTIRADAS:\n- Al menos 1.100 Astritas en recompensas anunciadas (800
+  login + 300 misión principal) · sin conteo completo de bookkeeping aún
+  (Fuente: fpsgen)\n- Anna: de momento aporta poco (Lynae y Suoming con Hsi
+ n ya rinden bien) pero mejorará cuando salga su DPS de Concordia (aún si
+ n anunciar) (Fuente: Kanen\, 2026-12-19)\n- Anna: buena inversión como co
+ modín (Impacto y ataque básico) · tirar solo con lo ahorrado y sin ir p
+ or su arma a toda costa (Fuente: Haruki Raiden\, 2026-12-19)\n- Lucielle: 
+ no tirar salvo que guste · Lucy y Rebecca solo si gustan (Fuente: Kanen\,
+  2026-12-12)\n\nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026
+ -12-24.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f2@calendario-juegos
-DTSTAMP:20261217T135000Z
-SEQUENCE:4
+DTSTAMP:20261224T170000Z
+SEQUENCE:5
 DTSTART:20270114T030000Z
 DTEND:20270202T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 2 - Lucielle
@@ -98,18 +119,39 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  - Toda la versión: Lucy y Rebecca (armas: Spectral Trigger / Skull Thrash
  er).\n\nCOLABORACIÓN: rerun de Cyberpunk: Edgerunners.\n\nCONTENIDO: Nuev
  a Federación (región Sierra Buffalo) · primera zona submarina · Stride
- r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna (pre-análisis): sub-DPS 
- que bufa al siguiente personaje · en modo Tune Impact: Lynae + Anna + Mor
- nye · en equipos de DoT con Denia (Fuente: Kanen\, 2026-12-12)\n- Luciell
- e (pre-análisis): soporte que cura y bufa (quizá con escudo) · probable
- mente para la nueva tonalidad Concord · esperar su kit (Fuente: Kanen\, 2
- 026-12-12)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: 
- Kanen\, 2026-12-12)\n\nTIRADAS:\n- Al menos 1.100 Astritas en recompensas 
- anunciadas (800 login + 300 misión principal) · sin conteo completo de b
- ookkeeping aún (Fuente: fpsgen)\n- Recomendación: no tirar por Anna ni L
- ucielle salvo que gusten · su carry de Concord llegaría en la 4.1 · Luc
- y y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n\nFuentes: fpsgen
-  · Timesaver · TopUpLive.\nRevisado: 2026-12-17.
+ r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna en Tonalidad de Impacto: 
+ Aemeath + Anna + Mornye (único equipo de Impacto hoy · Anna ocupa el pue
+ sto de Lynae) · monofusión con Lupa en lugar de Mornye rinde bastante me
+ nos · sin Mornye pierde muchos bufos (Fuente: IWinToLose Gaming\, 2026-12
+ -22 · Kanen\, 2026-12-19 · Haruki Raiden\, 2026-12-19)\n- Anna frente a 
+ Lynae con Aemeath: rinden casi igual · Lynae da +24% de daño a todo el e
+ quipo y Anna +40% solo al DPS · Lynae es más cómoda: con Anna hay que h
+ acer bien la ruptura de tonalidad o se pierde mucho daño (Fuente: Haruki 
+ Raiden\, 2026-12-19 · Kanen\, 2026-12-19)\n- Anna en Concordia (comodín 
+ de ataque básico): Suoming + Anna + Mornye (mejor que con Shorekeeper por
+ que Anna bufa más con Mornye) · también Camellya / Brant / Encore / Can
+ tarella · Suoming y Brant son los más fuertes · aún no hay DPS de Conc
+ ordia (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19 · Har
+ uki Raiden\, 2026-12-19)\n- Anna F2P: S0 es sólido y no necesita copias s
+ alvo como DPS principal · su arma firma (+24% de daño al equipo) es la m
+ ejor pero suma solo ~8-10% al equipo frente a un Rectificador F2P como Aug
+ ment (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19)\n- Luc
+ ielle: soporte que cura y bufa · se intuye que sube la eficiencia de tona
+ lidad como Mornye (¿una Mornye 2.0?) pero no se sabe si servirá en Impac
+ to · se espera para Concordia junto a un DPS específico aún sin anuncia
+ r · con Anna formaría el núcleo de esos equipos (Fuente: Kanen\, 2026-1
+ 2-19 · Haruki Raiden\, 2026-12-19 · IWinToLose Gaming\, 2026-12-22)\n- Q
+ ingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: Kanen\, 2026-12
+ -12)\n\nTIRADAS:\n- Al menos 1.100 Astritas en recompensas anunciadas (800
+  login + 300 misión principal) · sin conteo completo de bookkeeping aún
+  (Fuente: fpsgen)\n- Anna: de momento aporta poco (Lynae y Suoming con Hsi
+ n ya rinden bien) pero mejorará cuando salga su DPS de Concordia (aún si
+ n anunciar) (Fuente: Kanen\, 2026-12-19)\n- Anna: buena inversión como co
+ modín (Impacto y ataque básico) · tirar solo con lo ahorrado y sin ir p
+ or su arma a toda costa (Fuente: Haruki Raiden\, 2026-12-19)\n- Lucielle: 
+ no tirar salvo que guste · Lucy y Rebecca solo si gustan (Fuente: Kanen\,
+  2026-12-12)\n\nFuentes: fpsgen · Timesaver · TopUpLive.\nRevisado: 2026
+ -12-24.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
