@@ -52,7 +52,7 @@ Secciones, en este orden, cuando haya datos: Estado · NUEVOS 5★ (por fase: el
 | Haruki Raiden | Wuthering Waves |
 | Kanen | Wuthering Waves |
 | Godlon | Honkai: Star Rail |
-| Edyssey | Zenless Zone Zero |
+| Edyssey | Zenless Zone Zero · Silver Palace |
 
 Para los demás juegos: fuentes transversales (Prydwen, Icy Veins, Game8, HoYoLAB) y, si no hay nada, blogs; hasta que el usuario indique otra fuente.
 
