@@ -11,84 +11,89 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zzz-3.4-f1@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:5
+DTSTAMP:20261226T223800Z
+SEQUENCE:6
 DTSTART:20261202T030000Z
 DTEND:20270101T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 1 - Sunbringer / Robin
 DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
- ADA (versión en curso).\n\nNUEVOS S:\n- Fase 1: Sunbringer · Viento · A
- rmorer (nueva especialidad) · DPS principal · facción Roscaelifer.\n- F
- ase 1: Robin · Defensa · soporte defensivo. Gratis por inicio de sesión
- .\n- Fase 2 (1-ene): Kafka · Eléctrico · Anomalía · DPS de Disorder. 
- W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fase 2 · Física · Anomalí
- a).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERI
- DOS:\n- Sunbringer: mejor equipo Sunbringer + Roxy + Robin · más cómodo
-  Sunbringer + Norma + Robin (Fuente: Edyssey\, 2026-12-08 · IWinToLose Ga
- ming\, 2026-12-02)\n- Sunbringer alternativas: Trigger o Ju Fufu en lugar 
- de Roxy · Koleda aturde más pero bufa menos · sin aturdidor premium: An
- by · doble DPS con Claret · Rina en lugar de Robin como última opción 
- (Fuente: Edyssey\, 2026-12-08 · IWinToLose Gaming\, 2026-12-02)\n- Sunbri
- nger F2P: arma del pase en R5 si no tienes su W-Engine · si vas por copia
- s apunta a M2 (Fuente: Edyssey\, 2026-12-08)\n- Robin (gratis): solo bufa 
- a agentes Armorer (hoy Sunbringer y Claret) · casi sin tiempo en campo ·
-  F2P: W-Engine gratis con escudo o el de Caesar · su firma da ~16% más d
- año pero es opcional · con Sunbringer usa Robin antes que Rina aunque Ri
- na M1 con arma rinda ~5% más (Fuente: Edyssey\, 2026-12-02)\n- Kafka (fas
- e 2 · pre-análisis): Kafka + Yuzuha + Vivian (Kafka es quien más aprove
- cha las cargas de Vivian) · Alice en lugar de Vivian para doble bufo de D
- isorder · Yuzuha le da la energía que necesita (Fuente: Edyssey\, 2026-1
- 1-20)\n\nTIRADAS:\n- Estimación de la comunidad: ~13.200 Polychrome · ~1
- 02 tiradas F2P (Fuente: TopUpLive)\n\nFuentes: HoYoLAB · TopUpLive · Pla
- yday.\nRevisado: 2026-12-19.
+ ADA (versión en curso).\n\nNUEVOS S:\n- Fase 1 (hasta 12-ene): Sunbringer
+  · Viento · Armorer (nueva especialidad) · DPS principal · facción Ro
+ scaelifer.\n- Fase 1: Robin · Defensa · soporte defensivo. Gratis por in
+ icio de sesión.\n- Fase 2 (desde 1-ene 12:00 hora del servidor · su bann
+ er sigue hasta el 21-ene 14:59 · ya dentro de la 3.5): Kafka · Eléctric
+ o · Anomalía · DPS de Disorder. W-Engine: Requiem Araneae.\n\nRERUNS: A
+ lice (fase 2 · 1 al 12-ene · Física · Anomalía).\n\nCOLABORACIÓN: Ho
+ nkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERIDOS:\n- Sunbringer: mejo
+ r equipo Sunbringer + Roxy + Robin · más cómodo Sunbringer + Norma + Ro
+ bin (Fuente: Edyssey\, 2026-12-08 · IWinToLose Gaming\, 2026-12-02)\n- Su
+ nbringer alternativas: Trigger o Ju Fufu en lugar de Roxy · Koleda aturde
+  más pero bufa menos · sin aturdidor premium: Anby · doble DPS con Clar
+ et · Rina en lugar de Robin como última opción (Fuente: Edyssey\, 2026-
+ 12-08 · IWinToLose Gaming\, 2026-12-02)\n- Sunbringer F2P: arma del pase 
+ en R5 si no tienes su W-Engine · si vas por copias apunta a M2 (Fuente: E
+ dyssey\, 2026-12-08)\n- Robin (gratis): solo bufa a agentes Armorer (hoy S
+ unbringer y Claret) · casi sin tiempo en campo · F2P: W-Engine gratis co
+ n escudo o el de Caesar · su firma da ~16% más daño pero es opcional ·
+  con Sunbringer usa Robin antes que Rina aunque Rina M1 con arma rinda ~5%
+  más (Fuente: Edyssey\, 2026-12-02)\n- Kafka (fase 2 · pre-análisis): K
+ afka + Yuzuha + Vivian (Kafka es quien más aprovecha las cargas de Vivian
+ ) · Alice en lugar de Vivian para doble bufo de Disorder · Yuzuha le da 
+ la energía que necesita (Fuente: Edyssey\, 2026-11-20)\n\nTIRADAS:\n- Est
+ imación de la comunidad: ~13.200 Polychrome · ~102 tiradas F2P (Fuente: 
+ TopUpLive)\n\nFuentes: HoYoLAB · TopUpLive · Playday · Icy Veins · Tim
+ esaver.\nRevisado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.4-f2@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:5
+DTSTAMP:20261226T223800Z
+SEQUENCE:6
 DTSTART:20270101T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Zenless Zone Zero 3.4 · Fase 2 - Kafka
 DESCRIPTION:Nombre de la versión: The Finality of the Day\nEstado: CONFIRM
- ADA (versión en curso).\n\nNUEVOS S:\n- Fase 1: Sunbringer · Viento · A
- rmorer (nueva especialidad) · DPS principal · facción Roscaelifer.\n- F
- ase 1: Robin · Defensa · soporte defensivo. Gratis por inicio de sesión
- .\n- Fase 2 (1-ene): Kafka · Eléctrico · Anomalía · DPS de Disorder. 
- W-Engine: Requiem Araneae.\n\nRERUNS: Alice (fase 2 · Física · Anomalí
- a).\n\nCOLABORACIÓN: Honkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERI
- DOS:\n- Sunbringer: mejor equipo Sunbringer + Roxy + Robin · más cómodo
-  Sunbringer + Norma + Robin (Fuente: Edyssey\, 2026-12-08 · IWinToLose Ga
- ming\, 2026-12-02)\n- Sunbringer alternativas: Trigger o Ju Fufu en lugar 
- de Roxy · Koleda aturde más pero bufa menos · sin aturdidor premium: An
- by · doble DPS con Claret · Rina en lugar de Robin como última opción 
- (Fuente: Edyssey\, 2026-12-08 · IWinToLose Gaming\, 2026-12-02)\n- Sunbri
- nger F2P: arma del pase en R5 si no tienes su W-Engine · si vas por copia
- s apunta a M2 (Fuente: Edyssey\, 2026-12-08)\n- Robin (gratis): solo bufa 
- a agentes Armorer (hoy Sunbringer y Claret) · casi sin tiempo en campo ·
-  F2P: W-Engine gratis con escudo o el de Caesar · su firma da ~16% más d
- año pero es opcional · con Sunbringer usa Robin antes que Rina aunque Ri
- na M1 con arma rinda ~5% más (Fuente: Edyssey\, 2026-12-02)\n- Kafka (fas
- e 2 · pre-análisis): Kafka + Yuzuha + Vivian (Kafka es quien más aprove
- cha las cargas de Vivian) · Alice en lugar de Vivian para doble bufo de D
- isorder · Yuzuha le da la energía que necesita (Fuente: Edyssey\, 2026-1
- 1-20)\n\nTIRADAS:\n- Estimación de la comunidad: ~13.200 Polychrome · ~1
- 02 tiradas F2P (Fuente: TopUpLive)\n\nFuentes: HoYoLAB · TopUpLive · Pla
- yday.\nRevisado: 2026-12-19.
+ ADA (versión en curso).\n\nNUEVOS S:\n- Fase 1 (hasta 12-ene): Sunbringer
+  · Viento · Armorer (nueva especialidad) · DPS principal · facción Ro
+ scaelifer.\n- Fase 1: Robin · Defensa · soporte defensivo. Gratis por in
+ icio de sesión.\n- Fase 2 (desde 1-ene 12:00 hora del servidor · su bann
+ er sigue hasta el 21-ene 14:59 · ya dentro de la 3.5): Kafka · Eléctric
+ o · Anomalía · DPS de Disorder. W-Engine: Requiem Araneae.\n\nRERUNS: A
+ lice (fase 2 · 1 al 12-ene · Física · Anomalía).\n\nCOLABORACIÓN: Ho
+ nkai: Star Rail (Robin y Kafka).\n\nEQUIPOS SUGERIDOS:\n- Sunbringer: mejo
+ r equipo Sunbringer + Roxy + Robin · más cómodo Sunbringer + Norma + Ro
+ bin (Fuente: Edyssey\, 2026-12-08 · IWinToLose Gaming\, 2026-12-02)\n- Su
+ nbringer alternativas: Trigger o Ju Fufu en lugar de Roxy · Koleda aturde
+  más pero bufa menos · sin aturdidor premium: Anby · doble DPS con Clar
+ et · Rina en lugar de Robin como última opción (Fuente: Edyssey\, 2026-
+ 12-08 · IWinToLose Gaming\, 2026-12-02)\n- Sunbringer F2P: arma del pase 
+ en R5 si no tienes su W-Engine · si vas por copias apunta a M2 (Fuente: E
+ dyssey\, 2026-12-08)\n- Robin (gratis): solo bufa a agentes Armorer (hoy S
+ unbringer y Claret) · casi sin tiempo en campo · F2P: W-Engine gratis co
+ n escudo o el de Caesar · su firma da ~16% más daño pero es opcional ·
+  con Sunbringer usa Robin antes que Rina aunque Rina M1 con arma rinda ~5%
+  más (Fuente: Edyssey\, 2026-12-02)\n- Kafka (fase 2 · pre-análisis): K
+ afka + Yuzuha + Vivian (Kafka es quien más aprovecha las cargas de Vivian
+ ) · Alice en lugar de Vivian para doble bufo de Disorder · Yuzuha le da 
+ la energía que necesita (Fuente: Edyssey\, 2026-11-20)\n\nTIRADAS:\n- Est
+ imación de la comunidad: ~13.200 Polychrome · ~102 tiradas F2P (Fuente: 
+ TopUpLive)\n\nFuentes: HoYoLAB · TopUpLive · Playday · Icy Veins · Tim
+ esaver.\nRevisado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.5-live@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Zenless Zone Zero 3.5 - Livestream de preview [estimada]
-DESCRIPTION:Estado: fecha ESTIMADA (unos 12 días antes de la versión).\nR
- evisado: 2026-12-17.
-STATUS:TENTATIVE
+DTSTAMP:20261226T223800Z
+SEQUENCE:1
+DTSTART:20261230T113000Z
+DTEND:20261230T130000Z
+SUMMARY:Zenless Zone Zero 3.5 - Livestream de preview
+DESCRIPTION:Estado: CONFIRMADA (30-dic 19:30 UTC+8 · habrá código de can
+ je · se estima que vence el 1-ene).\nFuente: Timesaver.\nRevisado: 2026-1
+ 2-26.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -103,27 +108,72 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-3.5@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:6
+DTSTAMP:20261226T223800Z
+SEQUENCE:7
 DTSTART:20270113T030000Z
 DTEND:20270224T030000Z
 SUMMARY:Zenless Zone Zero 3.5 - Cecilia / Hugie [estimada]
-DESCRIPTION:Estado: fecha ESTIMADA (ciclo de 42 días: 13-ene / una fuente 
- indica 22-ene).\n\nNUEVOS S (anunciados oficialmente / orden de fases sin 
- confirmar):\n- Cecilia Lorei · Viento · Soporte · Angels of Delusion.\n
- - Hugie Hermond · Hielo · Rupture · Ridu Times.\n- Orden probable (espe
- culación): Cecilia fase 1 (13-ene) · Hugie fase 2 (~3-feb).\n- Kit filtr
- ado de Cecilia (especulación): bufo de ATK al equipo que escala con su Pr
- ob. CRIT · Daño CRIT extra · más multiplicador de daño de aturdimient
- o · daño de Viento fuera de campo.\n- Hugie (especulación): sin kit fil
- trado · se espera foco en Sheer DMG como los demás Rupture.\n\nEQUIPOS S
- UGERIDOS:\n- Cecilia (especulación · solo drip marketing): soporte de Vi
- ento · podría servir a Sunbringer (en lugar de Robin) / a Kafka y Disord
- er (en lugar de Yuzuha) o a Ruptura (en lugar de Lucia) · recomienda cons
- eguirla (Fuente: Edyssey\, 2026-11-29)\n- Hugie (especulación): Ruptura d
- e Hielo · probablemente DPS · el video la ubica en la fase 2 (Fuente: Ed
- yssey\, 2026-11-29)\n\nW-Engines / reruns / equipos / tiradas: por confirm
- ar.\n\nFuentes: Dot Esports · TopUpLive · U7BUY.\nRevisado: 2026-12-19.
+DESCRIPTION:Estado: fecha ESTIMADA (los banners de la 3.4 terminan el 12-en
+ e → 3.5 el 13-ene · el de Kafka sigue hasta el 21-ene y una fuente indi
+ caba 22-ene · filtraciones dicen que la 3.5 podría durar menos de 42 dí
+ as).\n\nNUEVOS S (anunciados oficialmente / orden de fases sin confirmar):
+ \n- Cecilia Lorei · Viento · Soporte · Angels of Delusion.\n- Hugie Her
+ mond · Hielo · Rupture · Ridu Times.\n- Orden probable (especulación):
+  Cecilia fase 1 (13-ene) · Hugie fase 2 (~3-feb).\n- Kit filtrado de Ceci
+ lia (especulación): bufo de ATK al equipo que escala con su Prob. CRIT ·
+  Daño CRIT extra · más multiplicador de daño de aturdimiento · daño 
+ de Viento fuera de campo.\n- W-Engine filtrado de Cecilia (especulación 
+ · beta V1): Lost Pearl of the Ocean's Heart · +24% daño al equipo / +10
+ % ATK al equipo / 15% de ignorar RES de Viento.\n- Kit filtrado de Hugie (
+ especulación · beta): DPS principal de Sheer DMG que escala con PV máx.
+  · su Prob. CRIT sube con PV sobre 12.000 si hay un Soporte / Aturdidor /
+  Defensa en el equipo · W-Engine de firma con Daño CRIT e Sheer DMG de H
+ ielo.\n- RERUNS (especulación · filtraciones del 19-dic): Remielle (Anom
+ alía) y Vivian (Anomalía).\n\nEQUIPOS SUGERIDOS:\n- Cecilia (especulaci
+ ón · solo drip marketing): soporte de Viento · podría servir a Sunbrin
+ ger (en lugar de Robin) / a Kafka y Disorder (en lugar de Yuzuha) o a Rupt
+ ura (en lugar de Lucia) · recomienda conseguirla (Fuente: Edyssey\, 2026-
+ 11-29)\n- Hugie (especulación): Ruptura de Hielo · probablemente DPS · 
+ el video la ubica en la fase 2 (Fuente: Edyssey\, 2026-11-29)\n\nW-Engines
+  oficiales / tiradas: por confirmar · livestream el 30-dic.\n\nFuentes: D
+ ot Esports · TopUpLive · U7BUY · GamsGo · Timesaver.\nRevisado: 2026-1
+ 2-26.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-3.6-live@calendario-juegos
+DTSTAMP:20261226T223800Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Zenless Zone Zero 3.6 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 12 días antes de la versión).\nR
+ evisado: 2026-12-26.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-3.6-mant@calendario-juegos
+DTSTAMP:20261226T223800Z
+SEQUENCE:0
+DTSTART:20270223T220000Z
+DTEND:20270224T030000Z
+SUMMARY:Zenless Zone Zero 3.6 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-26.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-3.6@calendario-juegos
+DTSTAMP:20261226T223800Z
+SEQUENCE:0
+DTSTART:20270224T030000Z
+DTEND:20270407T030000Z
+SUMMARY:Zenless Zone Zero 3.6 - por confirmar [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada · 42 días tras la 3.5 · podr
+ ía adelantarse si la 3.5 es más corta).\nPersonajes: por confirmar (sin 
+ filtraciones publicadas).\n\nEQUIPOS SUGERIDOS: por confirmar.\n\nTIRADAS:
+  por confirmar.\nRevisado: 2026-12-26.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

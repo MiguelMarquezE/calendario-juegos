@@ -58,8 +58,8 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.6-f1@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:3
+DTSTAMP:20261226T223800Z
+SEQUENCE:4
 DTSTART:20261223T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Neverness to Everness 1.6 · Fase 1 - Nitsa
@@ -73,20 +73,28 @@ DESCRIPTION:Nombre de la versión: Crimson Vows and Final Bows\nEstado: CON
  nto a su banner · nombre por confirmar (una guía menciona The Flower The
  ater para Ellie).\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n- Fas
  e 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland · e
- quipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa y Elli
- e: por confirmar · Icy Veins aún no publica equipos (lo hará cerca del 
- lanzamiento) (Fuente: Icy Veins)\n\nTIRADAS:\n- Estimación (especulación
- ): rango habitual de 80 a 140 tiradas limitadas por versión · la 1.5 ron
- dó ~139 · códigos del livestream + login dan ~12 · total exacto al sal
- ir el parche (Fuente: EnjoyGM)\n\nFuentes: Gematsu · GuruGamer · EnjoyGM
- .\nRevisado: 2026-12-19.
+ quipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa en Dis
+ cord: Nitsa + Blackbird + Daffodill + Sakiri (DPS principal con dos person
+ ajes estándar · poca inversión) (Fuente: Icy Veins\, 2026-12-22)\n- Nit
+ sa en Nova/Stain: Nitsa + Skia + Haniel + Daffodill (Nitsa como único pre
+ mium) (Fuente: Icy Veins\, 2026-12-22)\n- Nitsa doble DPS: Nitsa + Fadia +
+  Lacrimosa + Sakiri (Fadia sostiene al equipo) (Fuente: Icy Veins\, 2026-1
+ 2-22)\n- Ellie (Icy Veins aún no publica equipos): Ellie + Nitsa + Blackb
+ ird + Daffodill (el mejor) · Ellie + Zankou + Linko + Daffodill (jefes ·
+  si tienes a Zankou) · Ellie + Exe + Blackbird + Sakiri · Ellie + Akane 
+ Rin + Sakiri + Blackbird · Lacrimosa puede reemplazar a Daffodill (Fuente
+ : EnjoyGM\, 2026-12-23)\n\nTIRADAS:\n- Estimación (especulación): rango 
+ habitual de 80 a 140 tiradas limitadas por versión · la 1.5 rondó ~139 
+ · códigos del livestream + login dan ~12 · total exacto al salir el par
+ che (Fuente: EnjoyGM)\n\nFuentes: Gematsu · GuruGamer · EnjoyGM · Icy V
+ eins.\nRevisado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-1.6-f2@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:3
+DTSTAMP:20261226T223800Z
+SEQUENCE:4
 DTSTART:20270113T030000Z
 DTEND:20270203T030000Z
 SUMMARY:Neverness to Everness 1.6 · Fase 2 - Ellie
@@ -100,13 +108,21 @@ DESCRIPTION:Nombre de la versión: Crimson Vows and Final Bows\nEstado: CON
  nto a su banner · nombre por confirmar (una guía menciona The Flower The
  ater para Ellie).\n\nRERUNS:\n- Fase 1: Iroi (arc: The Wrong Gate).\n- Fas
  e 2: Zankou (arc: Ravenous Blade).\n\nCONTENIDO: historia de Pukaland · e
- quipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa y Elli
- e: por confirmar · Icy Veins aún no publica equipos (lo hará cerca del 
- lanzamiento) (Fuente: Icy Veins)\n\nTIRADAS:\n- Estimación (especulación
- ): rango habitual de 80 a 140 tiradas limitadas por versión · la 1.5 ron
- dó ~139 · códigos del livestream + login dan ~12 · total exacto al sal
- ir el parche (Fuente: EnjoyGM)\n\nFuentes: Gematsu · GuruGamer · EnjoyGM
- .\nRevisado: 2026-12-19.
+ quipos guardados de 6 a 15 · FSR 4.\n\nEQUIPOS SUGERIDOS:\n- Nitsa en Dis
+ cord: Nitsa + Blackbird + Daffodill + Sakiri (DPS principal con dos person
+ ajes estándar · poca inversión) (Fuente: Icy Veins\, 2026-12-22)\n- Nit
+ sa en Nova/Stain: Nitsa + Skia + Haniel + Daffodill (Nitsa como único pre
+ mium) (Fuente: Icy Veins\, 2026-12-22)\n- Nitsa doble DPS: Nitsa + Fadia +
+  Lacrimosa + Sakiri (Fadia sostiene al equipo) (Fuente: Icy Veins\, 2026-1
+ 2-22)\n- Ellie (Icy Veins aún no publica equipos): Ellie + Nitsa + Blackb
+ ird + Daffodill (el mejor) · Ellie + Zankou + Linko + Daffodill (jefes ·
+  si tienes a Zankou) · Ellie + Exe + Blackbird + Sakiri · Ellie + Akane 
+ Rin + Sakiri + Blackbird · Lacrimosa puede reemplazar a Daffodill (Fuente
+ : EnjoyGM\, 2026-12-23)\n\nTIRADAS:\n- Estimación (especulación): rango 
+ habitual de 80 a 140 tiradas limitadas por versión · la 1.5 rondó ~139 
+ · códigos del livestream + login dan ~12 · total exacto al salir el par
+ che (Fuente: EnjoyGM)\n\nFuentes: Gematsu · GuruGamer · EnjoyGM · Icy V
+ eins.\nRevisado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -134,13 +150,21 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:nte-2.0@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+DTSTAMP:20261226T223800Z
+SEQUENCE:3
 DTSTART:20270203T030000Z
 DTEND:20270317T030000Z
 SUMMARY:Neverness to Everness 2.0 - por confirmar [estimada]
-DESCRIPTION:Estado: ESTIMADA (los banners de la 1.6 terminan el 3-feb).\nPe
- rsonajes / equipos / tiradas: por confirmar.\nRevisado: 2026-12-17.
+DESCRIPTION:Estado: ESTIMADA (no anunciada · los banners de la 1.6 termina
+ n el 3-feb 05:59 UTC+8).\n\nCONTENIDO (adelanto oficial del programa de la
+  1.6): cuatro distritos nuevos (Halfport · Wavecho · Deepbay Harbor · H
+ arborfront Industrial Park) · New Downtown · isla Ghroth (prisión del A
+ ppraiser · sin poderes Esper salvo con equipo especial).\n\nANUNCIADOS PA
+ RA LA SERIE 2.X (orden y versión sin confirmar): Yao · Ailin · Maliya 
+ · Lisieux · Nemi · Nemo · Ria · Carmen · Sinclair (gratis).\n\nPerso
+ najes de la 2.0 / equipos / tiradas: por confirmar (sin kits ni filtracion
+ es de banners).\n\nFuentes: TopUpLive · EnjoyGM · Inven Global.\nRevisad
+ o: 2026-12-26.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

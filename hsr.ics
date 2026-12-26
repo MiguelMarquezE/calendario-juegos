@@ -36,95 +36,105 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-mant@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:0
+DTSTAMP:20261226T223800Z
+SEQUENCE:1
 DTSTART:20261222T220000Z
 DTEND:20261223T030000Z
 SUMMARY:Honkai: Star Rail 4.8 - Mantenimiento
-DESCRIPTION:Estado: hora ESTIMADA (horario habitual de HoYoverse: 06:00-11:
- 00 UTC+8).\nRevisado: 2026-12-17.
-STATUS:TENTATIVE
+DESCRIPTION:Estado: CONFIRMADA (22-dic 22:00 UTC / 06:00 UTC+8 · unas 5 ho
+ ras).\nFuente: Everything Edinburgh.\nRevisado: x.
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-f1@calendario-juegos
-DTSTAMP:20261224T170000Z
-SEQUENCE:4
+DTSTAMP:20261226T223800Z
+SEQUENCE:5
 DTSTART:20261223T030000Z
 DTEND:20270113T030000Z
 SUMMARY:Honkai: Star Rail 4.8 · Fase 1 - Ellen / Astra Yao
 DESCRIPTION:Nombre de la versión: Traveler from the Film Reel\nEstado: CON
- FIRMADA.\n\nNUEVOS 5★ (colaboración con Zenless Zone Zero):\n- Ellen ·
-  Hielo · Destrucción · DPS principal. Cono de luz: No Shifts on Rainy D
- ays.\n- Astra Yao · Cuántico · Armonía · soporte. Cono de luz: Shine 
- Bright Like Her. Gratis por inicio de sesión durante la 4.8.\n\nRERUNS:\n
- - Fase 1: Robin • Summeretto (cono: Rise and Sing).\n- Fase 2: Aventurin
- e • Waveflair (cono: Summer Rides the Surf).\n\nCOLABORACIÓN: Zenless Z
- one Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUIPOS SUGERIDOS:\n- Elle
- n + Astra Yao + Robin + Huohuo: su mejor equipo y el único pensado para e
- lla · Astra Yao es irreemplazable (activa el ataque conjunto) · Robin es
-  la mejor soporte global y Huohuo da la energía a Ellen y a Astra · reem
- plazos de Robin (o de Huohuo para jugar sin sanador): Tribbie (mejor con E
- 1) / Sparkle / Trazacaminos de Remembranza (Fuente: Godlon\, 2026-12-22)\n
- - Ellen inversión: la E1 es su mejor dupe (cuatro puntos de Sharbite al i
- niciar el turno y adelanto) y la E2 el segundo mejor por costo · conviene
-  detenerse en E2 (Fuente: Godlon\, 2026-12-22)\n- Astra Yao (gratis): su v
- alor está en el ataque conjunto con Ellen · segundo equipo: Dan Heng IL 
- con Astra en lugar de Robin (rinde menos que con Robin pero libera a Robin
-  para otro equipo) · fuera de eso es un soporte global mediocre · su mej
- or dupe es E1 y la E2 es floja (Fuente: Godlon\, 2026-12-21)\n\nTIRADAS:\n
- - Sin conteo de bookkeeping publicado aún · referencia: la 4.7 fue ~116 
- F2P (Fuente: GamsGo)\n- 10 pases gratis por inicio de sesión en la 4.8 (F
- uente: Godlon\, 2026-12-11)\n- Ellen: no tirar por ella (de los DPS más f
- lojos de Planarcadia y depende de Robin + Huohuo · la 5.0 trae a Firefly)
-  · si la quieres: E1 y su cono (genérico de Destrucción) son la mejor i
- nversión · Robin: tirar si no la tienes · Aventurine (fase 2): buen DPS
-  (E1 como mínimo) pero mejor esperar las betas de Firefly (Fuente: Godlon
- \, 2026-12-19)\n- Astra Yao es gratis: no gastar en sus dupes · su cono s
- olo rinde en Armonías como Sparkle o Tribbie: darle hasta ~20 tiradas sol
- o si el pity de conos está en 0 (Fuente: Godlon\, 2026-12-19)\n\nFuentes:
-  RPG Site · Icy Veins · GamsGo.\nRevisado: 2026-12-24.
+ FIRMADA (fin de la 4.8: 1-feb 06:00 UTC+8 según Siliconera y el fin del p
+ ase / Dot Esports indica 3-feb · inicio de la fase 2 el 13-ene aún estim
+ ado).\n\nNUEVOS 5★ (colaboración con Zenless Zone Zero):\n- Ellen · Hi
+ elo · Destrucción · DPS principal. Cono de luz: No Shifts on Rainy Days
+ .\n- Astra Yao · Cuántico · Armonía · soporte. Cono de luz: Shine Bri
+ ght Like Her. Gratis por inicio de sesión durante la 4.8.\n\nRERUNS:\n- F
+ ase 1: Robin • Summeretto (cono: Rise and Sing).\n- Fase 2: Aventurine 
+ • Waveflair (cono: Summer Rides the Surf).\n\nCOLABORACIÓN: Zenless Zon
+ e Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUIPOS SUGERIDOS:\n- Ellen 
+ + Astra Yao + Robin + Huohuo: su mejor equipo y el único pensado para ell
+ a · Astra Yao es irreemplazable (activa el ataque conjunto) · Robin es l
+ a mejor soporte global y Huohuo da la energía a Ellen y a Astra · reempl
+ azos de Robin (o de Huohuo para jugar sin sanador): Tribbie (mejor con E1)
+  / Sparkle / Trazacaminos de Remembranza (Fuente: Godlon\, 2026-12-22)\n- 
+ Ellen inversión: la E1 es su mejor dupe (cuatro puntos de Sharbite al ini
+ ciar el turno y adelanto) y la E2 el segundo mejor por costo · conviene d
+ etenerse en E2 (Fuente: Godlon\, 2026-12-22)\n- Astra Yao (gratis): su val
+ or está en el ataque conjunto con Ellen · segundo equipo: Dan Heng IL co
+ n Astra en lugar de Robin (rinde menos que con Robin pero libera a Robin p
+ ara otro equipo) · fuera de eso es un soporte global mediocre · su mejor
+  dupe es E1 y la E2 es floja (Fuente: Godlon\, 2026-12-21)\n\nTIRADAS:\n- 
+ Estimación F2P (sitios de fans · difieren): ~76-78 tiradas limitadas (9.
+ 765-10.115 Jades + 15 pases especiales incluidos los 10 de inicio de sesi
+ ón) (Fuente: HSR Tier List) / ~89 (11.090 Jades + 20 pases especiales) (F
+ uente: HSR Pulls) · la 4.7 fue ~116 (Fuente: GamsGo)\n- 10 pases gratis p
+ or inicio de sesión en la 4.8 (Fuente: Godlon\, 2026-12-11)\n- Ellen: no 
+ tirar por ella (de los DPS más flojos de Planarcadia y depende de Robin +
+  Huohuo · la 5.0 trae a Firefly) · si la quieres: E1 y su cono (genéric
+ o de Destrucción) son la mejor inversión · Robin: tirar si no la tienes
+  · Aventurine (fase 2): buen DPS (E1 como mínimo) pero mejor esperar las
+  betas de Firefly (Fuente: Godlon\, 2026-12-19)\n- Astra Yao es gratis: no
+  gastar en sus dupes · su cono solo rinde en Armonías como Sparkle o Tri
+ bbie: darle hasta ~20 tiradas solo si el pity de conos está en 0 (Fuente:
+  Godlon\, 2026-12-19)\n\nFuentes: RPG Site · Icy Veins · GamsGo · Dot E
+ sports · HSR Tier List · HSR Pulls.\nRevisado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-f2@calendario-juegos
-DTSTAMP:20261224T170000Z
-SEQUENCE:4
+DTSTAMP:20261226T223800Z
+SEQUENCE:5
 DTSTART:20270113T030000Z
 DTEND:20270201T030000Z
 SUMMARY:Honkai: Star Rail 4.8 · Fase 2 - Aventurine • Waveflair (rerun) 
  [fecha estimada]
 DESCRIPTION:Nombre de la versión: Traveler from the Film Reel\nEstado: CON
- FIRMADA.\n\nNUEVOS 5★ (colaboración con Zenless Zone Zero):\n- Ellen ·
-  Hielo · Destrucción · DPS principal. Cono de luz: No Shifts on Rainy D
- ays.\n- Astra Yao · Cuántico · Armonía · soporte. Cono de luz: Shine 
- Bright Like Her. Gratis por inicio de sesión durante la 4.8.\n\nRERUNS:\n
- - Fase 1: Robin • Summeretto (cono: Rise and Sing).\n- Fase 2: Aventurin
- e • Waveflair (cono: Summer Rides the Surf).\n\nCOLABORACIÓN: Zenless Z
- one Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUIPOS SUGERIDOS:\n- Elle
- n + Astra Yao + Robin + Huohuo: su mejor equipo y el único pensado para e
- lla · Astra Yao es irreemplazable (activa el ataque conjunto) · Robin es
-  la mejor soporte global y Huohuo da la energía a Ellen y a Astra · reem
- plazos de Robin (o de Huohuo para jugar sin sanador): Tribbie (mejor con E
- 1) / Sparkle / Trazacaminos de Remembranza (Fuente: Godlon\, 2026-12-22)\n
- - Ellen inversión: la E1 es su mejor dupe (cuatro puntos de Sharbite al i
- niciar el turno y adelanto) y la E2 el segundo mejor por costo · conviene
-  detenerse en E2 (Fuente: Godlon\, 2026-12-22)\n- Astra Yao (gratis): su v
- alor está en el ataque conjunto con Ellen · segundo equipo: Dan Heng IL 
- con Astra en lugar de Robin (rinde menos que con Robin pero libera a Robin
-  para otro equipo) · fuera de eso es un soporte global mediocre · su mej
- or dupe es E1 y la E2 es floja (Fuente: Godlon\, 2026-12-21)\n\nTIRADAS:\n
- - Sin conteo de bookkeeping publicado aún · referencia: la 4.7 fue ~116 
- F2P (Fuente: GamsGo)\n- 10 pases gratis por inicio de sesión en la 4.8 (F
- uente: Godlon\, 2026-12-11)\n- Ellen: no tirar por ella (de los DPS más f
- lojos de Planarcadia y depende de Robin + Huohuo · la 5.0 trae a Firefly)
-  · si la quieres: E1 y su cono (genérico de Destrucción) son la mejor i
- nversión · Robin: tirar si no la tienes · Aventurine (fase 2): buen DPS
-  (E1 como mínimo) pero mejor esperar las betas de Firefly (Fuente: Godlon
- \, 2026-12-19)\n- Astra Yao es gratis: no gastar en sus dupes · su cono s
- olo rinde en Armonías como Sparkle o Tribbie: darle hasta ~20 tiradas sol
- o si el pity de conos está en 0 (Fuente: Godlon\, 2026-12-19)\n\nFuentes:
-  RPG Site · Icy Veins · GamsGo.\nRevisado: 2026-12-24.
+ FIRMADA (fin de la 4.8: 1-feb 06:00 UTC+8 según Siliconera y el fin del p
+ ase / Dot Esports indica 3-feb · inicio de la fase 2 el 13-ene aún estim
+ ado).\n\nNUEVOS 5★ (colaboración con Zenless Zone Zero):\n- Ellen · Hi
+ elo · Destrucción · DPS principal. Cono de luz: No Shifts on Rainy Days
+ .\n- Astra Yao · Cuántico · Armonía · soporte. Cono de luz: Shine Bri
+ ght Like Her. Gratis por inicio de sesión durante la 4.8.\n\nRERUNS:\n- F
+ ase 1: Robin • Summeretto (cono: Rise and Sing).\n- Fase 2: Aventurine 
+ • Waveflair (cono: Summer Rides the Surf).\n\nCOLABORACIÓN: Zenless Zon
+ e Zero (Ellen y Astra Yao en Planarcadia).\n\nEQUIPOS SUGERIDOS:\n- Ellen 
+ + Astra Yao + Robin + Huohuo: su mejor equipo y el único pensado para ell
+ a · Astra Yao es irreemplazable (activa el ataque conjunto) · Robin es l
+ a mejor soporte global y Huohuo da la energía a Ellen y a Astra · reempl
+ azos de Robin (o de Huohuo para jugar sin sanador): Tribbie (mejor con E1)
+  / Sparkle / Trazacaminos de Remembranza (Fuente: Godlon\, 2026-12-22)\n- 
+ Ellen inversión: la E1 es su mejor dupe (cuatro puntos de Sharbite al ini
+ ciar el turno y adelanto) y la E2 el segundo mejor por costo · conviene d
+ etenerse en E2 (Fuente: Godlon\, 2026-12-22)\n- Astra Yao (gratis): su val
+ or está en el ataque conjunto con Ellen · segundo equipo: Dan Heng IL co
+ n Astra en lugar de Robin (rinde menos que con Robin pero libera a Robin p
+ ara otro equipo) · fuera de eso es un soporte global mediocre · su mejor
+  dupe es E1 y la E2 es floja (Fuente: Godlon\, 2026-12-21)\n\nTIRADAS:\n- 
+ Estimación F2P (sitios de fans · difieren): ~76-78 tiradas limitadas (9.
+ 765-10.115 Jades + 15 pases especiales incluidos los 10 de inicio de sesi
+ ón) (Fuente: HSR Tier List) / ~89 (11.090 Jades + 20 pases especiales) (F
+ uente: HSR Pulls) · la 4.7 fue ~116 (Fuente: GamsGo)\n- 10 pases gratis p
+ or inicio de sesión en la 4.8 (Fuente: Godlon\, 2026-12-11)\n- Ellen: no 
+ tirar por ella (de los DPS más flojos de Planarcadia y depende de Robin +
+  Huohuo · la 5.0 trae a Firefly) · si la quieres: E1 y su cono (genéric
+ o de Destrucción) son la mejor inversión · Robin: tirar si no la tienes
+  · Aventurine (fase 2): buen DPS (E1 como mínimo) pero mejor esperar las
+  betas de Firefly (Fuente: Godlon\, 2026-12-19)\n- Astra Yao es gratis: no
+  gastar en sus dupes · su cono solo rinde en Armonías como Sparkle o Tri
+ bbie: darle hasta ~20 tiradas solo si el pity de conos está en 0 (Fuente:
+  Godlon\, 2026-12-19)\n\nFuentes: RPG Site · Icy Veins · GamsGo · Dot E
+ sports · HSR Tier List · HSR Pulls.\nRevisado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -185,6 +195,50 @@ DESCRIPTION:Estado: ESTIMADA (no anunciada · filtraciones y estimaciones l
   jugando (hasta 2 copias por personaje · Robin y Sparkle confirmadas) (Fu
  ente: Godlon\, 2026-12-14)\n\nFuentes: Siliconera · FandomWire · GamsGo.
  \nRevisado: 2026-12-24.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-5.1-live@calendario-juegos
+DTSTAMP:20261226T223800Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Honkai: Star Rail 5.1 - Livestream de preview [estimada]
+DESCRIPTION:Estado: fecha ESTIMADA (unos 10 días antes de la versión).\nR
+ evisado: 2026-12-26.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-5.1-mant@calendario-juegos
+DTSTAMP:20261226T223800Z
+SEQUENCE:0
+DTSTART:20270314T220000Z
+DTEND:20270315T030000Z
+SUMMARY:Honkai: Star Rail 5.1 - Mantenimiento [estimada]
+DESCRIPTION:Estado: ESTIMADA.\nRevisado: 2026-12-26.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:hsr-5.1@calendario-juegos
+DTSTAMP:20261226T223800Z
+SEQUENCE:0
+DTSTART:20270315T030000Z
+DTEND:20270426T030000Z
+SUMMARY:Honkai: Star Rail 5.1 - Polka Kakamond (especulación) [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada · ciclo de 42 días tras la 5.0
+ ).\n\nNUEVOS 5★ (especulación · filtraciones sin confirmar):\n- Polka 
+ Kakamond · elemento y vía sin filtrar · posible relación con Berta III
+  (que las filtraciones ubican en la Cacería).\n\nANUNCIADOS PARA LA SERIE
+  5.X (programa de la 4.8 · versión exacta por confirmar): Berta III · H
+ earthlorn · Obsidian · Terminus · Xuan Quan · variantes de Kafka y Fir
+ efly · colaboración con Final Fantasy VII (Tifa).\nFiltraciones posterio
+ res (especulación): 5.2 Kafka SP (Finalidad) y Obsidian (Abundancia) · 5
+ .3 Dan Heng SP y Xuan Quan (Finalidad) · 5.4 Marzo 7 SP (Destrucción).\n
+ \nEQUIPOS SUGERIDOS: por confirmar (sin kits filtrados ni equipos teórico
+ s).\n\nTIRADAS: por confirmar.\n\nFuentes: TopUpList.\nRevisado: 2026-12-2
+ 6.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

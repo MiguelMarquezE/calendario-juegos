@@ -11,76 +11,99 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:silverpalace-1.0-f1@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:4
+DTSTAMP:20261226T223800Z
+SEQUENCE:5
 DTSTART:20261214T030000Z
 DTEND:20270104T030000Z
 SUMMARY:Silver Palace 1.0 · Fase 1 - Cinderella
 DESCRIPTION:Nombre de la versión: Burned to Cinders\nEstado: CONFIRMADA (l
  anzamiento · versión en curso).\n\nBANNERS:\n- Cinderella (14-dic a 4-en
- e) · Skill Striker · facción Fableborne.\n- Red Rose (4-ene a 25-ene) 
- · Ignis · Skill Support · identidad Saviour · sub-DPS y buffer (su def
- initiva aumenta el daño del equipo · kit completo aún no publicado).\n\
- nGRATIS: Cynthia II 5★ y su Motive 5★ por inicio de sesión · más de
-  100 tiradas de bienvenida.\n\nMotives de firma / equipos / bookkeeping: p
- or confirmar.\n\nEQUIPOS SUGERIDOS:\n- Cinderella: Cinderella + Tinsley + 
- Cynthia II + Gratia / Firtho en lugar de Gratia (Fuente: IWinToLose Gaming
- \, 2026-12-14)\n- Cinderella F2P: Captain Kaboom / Cordelia / Lorin en lug
- ar de Tinsley · Cordelia suma daño Ignis con 5 copias (Fuente: IWinToLos
- e Gaming\, 2026-12-14)\n- Con Red Rose: Cinderella + Red Rose + Alf + Grat
- ia o Firtho (Fuente: AllThings.How / Roonby)\n- Red Rose sin Cinderella: R
- ed Rose + Alf o Cordelia + Gratia o Firtho + sanador (Fuente: Roonby)\n\nF
- uentes: Gematsu · Silver Palace Meta · Prydwen · GamsGo.\nRevisado: 202
- 6-12-19.
+ e) · Ignis · Skill Striker · identidad Outlaw · facción Fableborne. M
+ otive de firma: The Burning Stone Mystery. Rate-ups 4★: Bentham / Argos 
+ / Firtho.\n- Red Rose (4-ene a 25-ene) · Ignis · Skill Support · identi
+ dad Saviour · soporte · sus pétalos de rosa alimentan su Skill de daño
+  Ignis · ataque básico cargado da +20% de daño Ignis al equipo · su de
+ finitiva da Daño CRIT al equipo según su ATK. Motive de firma: The Blood
+ bath Mystery (+22% ATK) · F2P: The Snow White Mystery (tienda Curio Excha
+ nge). Rate-ups 4★: Cordelia / Lorin / Gucia.\n\nGRATIS: Cynthia II 5★ 
+ y su Motive 5★ por inicio de sesión · más de 100 tiradas de bienvenid
+ a.\n\nBookkeeping de tiradas: por confirmar.\n\nEQUIPOS SUGERIDOS:\n- Cind
+ erella: Cinderella + Tinsley + Cynthia II + Gratia / Firtho en lugar de Gr
+ atia (Fuente: IWinToLose Gaming\, 2026-12-14)\n- Cinderella F2P: Captain K
+ aboom / Cordelia / Lorin en lugar de Tinsley · Cordelia suma daño Ignis 
+ con 5 copias (Fuente: IWinToLose Gaming\, 2026-12-14)\n- Con Red Rose: Cin
+ derella + Red Rose + Alf + Gratia o Firtho (Fuente: AllThings.How / Roonby
+ )\n- Red Rose sin Cinderella: Red Rose + Alf o Cordelia + Gratia o Firtho 
+ + sanador (Fuente: Roonby)\n\nFuentes: Gematsu · Silver Palace Meta · Pr
+ ydwen · GamsGo · Icy Veins.\nRevisado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:silverpalace-1.0-f2@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:4
+DTSTAMP:20261226T223800Z
+SEQUENCE:5
 DTSTART:20270104T030000Z
 DTEND:20270125T030000Z
 SUMMARY:Silver Palace 1.0 · Fase 2 - Red Rose
 DESCRIPTION:Nombre de la versión: Burned to Cinders\nEstado: CONFIRMADA (l
  anzamiento · versión en curso).\n\nBANNERS:\n- Cinderella (14-dic a 4-en
- e) · Skill Striker · facción Fableborne.\n- Red Rose (4-ene a 25-ene) 
- · Ignis · Skill Support · identidad Saviour · sub-DPS y buffer (su def
- initiva aumenta el daño del equipo · kit completo aún no publicado).\n\
- nGRATIS: Cynthia II 5★ y su Motive 5★ por inicio de sesión · más de
-  100 tiradas de bienvenida.\n\nMotives de firma / equipos / bookkeeping: p
- or confirmar.\n\nEQUIPOS SUGERIDOS:\n- Cinderella: Cinderella + Tinsley + 
- Cynthia II + Gratia / Firtho en lugar de Gratia (Fuente: IWinToLose Gaming
- \, 2026-12-14)\n- Cinderella F2P: Captain Kaboom / Cordelia / Lorin en lug
- ar de Tinsley · Cordelia suma daño Ignis con 5 copias (Fuente: IWinToLos
- e Gaming\, 2026-12-14)\n- Con Red Rose: Cinderella + Red Rose + Alf + Grat
- ia o Firtho (Fuente: AllThings.How / Roonby)\n- Red Rose sin Cinderella: R
- ed Rose + Alf o Cordelia + Gratia o Firtho + sanador (Fuente: Roonby)\n\nF
- uentes: Gematsu · Silver Palace Meta · Prydwen · GamsGo.\nRevisado: 202
- 6-12-19.
+ e) · Ignis · Skill Striker · identidad Outlaw · facción Fableborne. M
+ otive de firma: The Burning Stone Mystery. Rate-ups 4★: Bentham / Argos 
+ / Firtho.\n- Red Rose (4-ene a 25-ene) · Ignis · Skill Support · identi
+ dad Saviour · soporte · sus pétalos de rosa alimentan su Skill de daño
+  Ignis · ataque básico cargado da +20% de daño Ignis al equipo · su de
+ finitiva da Daño CRIT al equipo según su ATK. Motive de firma: The Blood
+ bath Mystery (+22% ATK) · F2P: The Snow White Mystery (tienda Curio Excha
+ nge). Rate-ups 4★: Cordelia / Lorin / Gucia.\n\nGRATIS: Cynthia II 5★ 
+ y su Motive 5★ por inicio de sesión · más de 100 tiradas de bienvenid
+ a.\n\nBookkeeping de tiradas: por confirmar.\n\nEQUIPOS SUGERIDOS:\n- Cind
+ erella: Cinderella + Tinsley + Cynthia II + Gratia / Firtho en lugar de Gr
+ atia (Fuente: IWinToLose Gaming\, 2026-12-14)\n- Cinderella F2P: Captain K
+ aboom / Cordelia / Lorin en lugar de Tinsley · Cordelia suma daño Ignis 
+ con 5 copias (Fuente: IWinToLose Gaming\, 2026-12-14)\n- Con Red Rose: Cin
+ derella + Red Rose + Alf + Gratia o Firtho (Fuente: AllThings.How / Roonby
+ )\n- Red Rose sin Cinderella: Red Rose + Alf o Cordelia + Gratia o Firtho 
+ + sanador (Fuente: Roonby)\n\nFuentes: Gematsu · Silver Palace Meta · Pr
+ ydwen · GamsGo · Icy Veins.\nRevisado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:silverpalace-1.1@calendario-juegos
-DTSTAMP:20261219T230000Z
-SEQUENCE:3
+DTSTAMP:20261226T223800Z
+SEQUENCE:4
 DTSTART:20270125T030000Z
 DTEND:20270218T030000Z
 SUMMARY:Silver Palace 1.1 - Bunsen
 DESCRIPTION:Nombre de la versión: Of Bygone Dreams and First Snow\nEstado:
   CONFIRMADA (fecha del calendario oficial / hora según la del lanzamiento
  ).\n\nNUEVO 5★:\n- Bunsen (banner Twilight Morningstar desde 25-ene) · 
- Gravitas · Guardian · Skill Breaker · arma Queen Vactoria · rol no ofi
- cial: soporte flexible / sub-DPS (especulación).\n- Fin del banner: 18-fe
- b según la mayoría de las fuentes / una indica 5-feb (con una fase 2 de 
- rerun).\n\nRERUNS: por confirmar (si el banner de Bunsen termina el 5-feb 
- podría haber rerun de Cinderella o Red Rose · especulación).\n\nEQUIPOS
-  SUGERIDOS:\n- Bunsen (especulación): F2P con The Detective + Susan + Cyn
- thia II · combina con DPS de área como Cinderella que aprovechen a los e
- nemigos que agrupa (Fuente: Rosenberry Rooms)\n\nTIRADAS: por confirmar.\n
- \nFuentes: GamsGo · Rosenberry Rooms.\nRevisado: 2026-12-19.
+ Gravitas · Guardian · Skill Breaker · arma Queen Vactoria · Motive de 
+ firma: The Final Journey Mystery · rol no oficial: soporte flexible / sub
+ -DPS (especulación).\n- Banner del 25-ene al 18-feb (Icy Veins · una fue
+ nte anterior indicaba 5-feb con una fase 2 de rerun).\n\nRERUNS: por confi
+ rmar (sin filtraciones · Cinderella sería la primera candidata · especu
+ lación).\n\nEQUIPOS SUGERIDOS:\n- Bunsen (especulación): F2P con The Det
+ ective + Susan + Cynthia II · combina con DPS de área como Cinderella qu
+ e aprovechen a los enemigos que agrupa (Fuente: Rosenberry Rooms)\n\nTIRAD
+ AS: por confirmar.\n\nFuentes: GamsGo · Rosenberry Rooms · Icy Veins.\nR
+ evisado: 2026-12-26.
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silverpalace-1.2@calendario-juegos
+DTSTAMP:20261226T223800Z
+SEQUENCE:0
+DTSTART:20270218T030000Z
+DTEND:20270311T030000Z
+SUMMARY:Silver Palace 1.2 - por confirmar [estimada]
+DESCRIPTION:Estado: ESTIMADA (no anunciada · el banner de Bunsen termina e
+ l 18-feb · estimación de mediados a fines de febrero).\nPersonajes: por 
+ confirmar (sin filtraciones).\n\nEQUIPOS SUGERIDOS: por confirmar.\n\nTIRA
+ DAS: por confirmar.\n\nFuente: GamsGo.\nRevisado: 2026-12-26.
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

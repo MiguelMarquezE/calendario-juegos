@@ -11,38 +11,41 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:endfield-1.7@calendario-juegos
-DTSTAMP:20261217T140057Z
-SEQUENCE:5
+DTSTAMP:20261226T223800Z
+SEQUENCE:6
 DTSTART:20261125T040000Z
 DTEND:20270107T040000Z
 SUMMARY:Arknights: Endfield 1.7 - Kay
 DESCRIPTION:Nombre de la versión: Meeting You in the World o'Shrooms\nEsta
- do: CONFIRMADA (versión en curso).\nNuevo: Kay · Mimino gratis.\n\nEQUIP
- OS SUGERIDOS:\n- Kay: pull de comodidad recomendado sobre todo para Typhoe
- us · Naturaleza mono: Typhoeus + Kay + Lo o Gilberta · su combo fuerza e
- stallidos de Naturaleza (cargas para Typhoeus) y su habilidad aplica combu
- stión · si faltan piezas: Ardelia / Perlica / Fluorite (Fuente: IWinToLo
- se Gaming\, 2026-11-25)\n- Kay en otros equipos (Arts DPS / Rossi / Yvonne
- ): funciona pero no conviene tirarla por ellos · con un DPS de Arts rinde
-  menos que Akekuri o Camille porque no da Link (Fuente: IWinToLose Gaming\
- , 2026-11-25)\n- Kay armas: firma Sweet Deal (buff de ATK y daño Arts al 
- equipo) · F2P: Raid Comet (pase) / Beacon of Duty / Chimeric Justice / fi
- rma de Camille · set Frontier con prioridad en ganancia de definitiva · 
- potenciales no necesarios (Fuente: IWinToLose Gaming\, 2026-11-25)\n\nRevi
- sado: 2026-12-17.
+ do: CONFIRMADA (versión en curso).\nNuevo: Kay (banner del 25-nov al 23-d
+ ic · terminado) · Mimino gratis.\nRERUNS: Gilberta · Rossi (RE-Factor H
+ eadhunting del 16-dic al 7-ene).\n\nEQUIPOS SUGERIDOS:\n- Kay: pull de com
+ odidad recomendado sobre todo para Typhoeus · Naturaleza mono: Typhoeus +
+  Kay + Lo o Gilberta · su combo fuerza estallidos de Naturaleza (cargas p
+ ara Typhoeus) y su habilidad aplica combustión · si faltan piezas: Ardel
+ ia / Perlica / Fluorite (Fuente: IWinToLose Gaming\, 2026-11-25)\n- Kay en
+  otros equipos (Arts DPS / Rossi / Yvonne): funciona pero no conviene tira
+ rla por ellos · con un DPS de Arts rinde menos que Akekuri o Camille porq
+ ue no da Link (Fuente: IWinToLose Gaming\, 2026-11-25)\n- Kay armas: firma
+  Sweet Deal (buff de ATK y daño Arts al equipo) · F2P: Raid Comet (pase)
+  / Beacon of Duty / Chimeric Justice / firma de Camille · set Frontier co
+ n prioridad en ganancia de definitiva · potenciales no necesarios (Fuente
+ : IWinToLose Gaming\, 2026-11-25)\n\nFuentes: Joytify · AccountShark.\nRe
+ visado: 2026-12-26.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:endfield-2.0-live@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:Arknights: Endfield 2.0 - Livestream de preview [estimada]
-DESCRIPTION:Estado: fecha ESTIMADA (el de la 1.7 fue 4 días antes de la ve
- rsión).\nRevisado: 2026-12-17.
-STATUS:TENTATIVE
+DTSTAMP:20261226T223800Z
+SEQUENCE:1
+DTSTART:20261229T113000Z
+DTEND:20261229T130000Z
+SUMMARY:Arknights: Endfield 2.0 - Livestream de preview
+DESCRIPTION:Estado: CONFIRMADA (Anniversary Celebration & Version 2.0 Previ
+ ew Special Program · 29-dic 19:30 UTC+8).\nFuente: Endfield Tools.\nRevis
+ ado: 2026-12-26.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -58,16 +61,29 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:endfield-2.0@calendario-juegos
-DTSTAMP:20261217T120000Z
-SEQUENCE:2
+DTSTAMP:20261226T223800Z
+SEQUENCE:3
 DTSTART:20270107T040000Z
 DTEND:20270218T040000Z
-SUMMARY:Arknights: Endfield 2.0 - Warfarin / M3 (especulación) [estimada]
-DESCRIPTION:Estado: ESTIMADA (anunciada para el año nuevo sin fecha).\n\nC
- ONTENIDO: nueva región Gypsosia · nave de Rhodes Island explorable · 10
-  operadores nuevos a lo largo del capítulo (Warfarin y M3 ya revelados).\
- n\nBanners / armas / equipos / tiradas: por confirmar.\n\nFuentes: Dot Esp
- orts · KeenGamer · GamsGo.\nRevisado: 2026-12-17.
+SUMMARY:Arknights: Endfield 2.0 - Warfarin / Namtch (especulación) [estima
+ da]
+DESCRIPTION:Estado: ESTIMADA (anunciada para inicios de 2027 sin fecha · l
+ a 1.7 termina con mantenimiento el 7-ene · livestream el 29-dic).\n\nCONT
+ ENIDO: nueva región Gypsosia · nave de Rhodes Island explorable · 10 op
+ eradores nuevos a lo largo del capítulo.\n\nNUEVOS (especulación · juga
+ bles en builds de preview · rareza / elemento / orden de banners sin anun
+ ciar):\n- Warfarin · líder de Rhodes Island · DPS con espada y Originiu
+ m · posible Calor (por el color de sus habilidades).\n- Namtch · tribu G
+ olden Branch · ataque a distancia con pistola electrificada · su definit
+ iva dispara siete tiros y devuelve puntos de habilidad · posible Eléctri
+ co.\n- M3 aparece en la historia y el tráiler pero no está confirmada co
+ mo jugable.\n\nEQUIPOS SUGERIDOS: por confirmar (sin kits oficiales).\n\nT
+ IRADAS:\n- Cada tirada cuesta 500 Oroberyl · 80 tiradas (~40.000) dan 50%
+  al destacado y 120 (~60.000) lo garantizan · si quieres a Warfarin y tie
+ nes menos de 120 tiradas conviene esperar la 2.0 en vez de tirar por Rossi
+  · ir por Warfarin y Namtch puede exigir hasta ~120.000 (especulación) (
+ Fuente: Joytify)\n\nFuentes: Dot Esports · KeenGamer · GamsGo · Endfiel
+ d Tools · Joytify.\nRevisado: 2026-12-26.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
