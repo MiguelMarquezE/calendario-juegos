@@ -55,8 +55,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f1@calendario-juegos
-DTSTAMP:20261226T223800Z
-SEQUENCE:6
+DTSTAMP:20261231T193600Z
+SEQUENCE:7
 DTSTART:20261222T030000Z
 DTEND:20270114T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 1 - Anna
@@ -71,43 +71,63 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna en Tonalidad de Impacto: 
  Aemeath + Anna + Mornye (único equipo de Impacto hoy · Anna ocupa el pue
  sto de Lynae) · monofusión con Lupa en lugar de Mornye rinde bastante me
- nos · sin Mornye pierde muchos bufos (Fuente: IWinToLose Gaming\, 2026-12
- -22 · Kanen\, 2026-12-19 · Haruki Raiden\, 2026-12-19)\n- Anna frente a 
- Lynae con Aemeath: rinden casi igual · Lynae da +24% de daño a todo el e
- quipo y Anna +40% solo al DPS · Lynae es más cómoda: con Anna hay que h
- acer bien la ruptura de tonalidad o se pierde mucho daño (Fuente: Haruki 
- Raiden\, 2026-12-19 · Kanen\, 2026-12-19)\n- Anna en Concordia (comodín 
- de ataque básico): Suoming + Anna + Mornye (mejor que con Shorekeeper por
- que Anna bufa más con Mornye) · también Camellya / Brant / Encore / Can
- tarella · Suoming y Brant son los más fuertes · aún no hay DPS de Conc
- ordia (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19 · Har
- uki Raiden\, 2026-12-19)\n- Anna F2P: S0 es sólido y no necesita copias s
- alvo como DPS principal · su arma firma (+24% de daño al equipo) es la m
- ejor pero suma solo ~8-10% al equipo frente a un Rectificador F2P como Aug
- ment (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19)\n- Luc
- ielle: soporte que cura y bufa · se intuye que sube la eficiencia de tona
- lidad como Mornye (¿una Mornye 2.0?) pero no se sabe si servirá en Impac
- to · se espera para Concordia junto a un DPS específico aún sin anuncia
- r · con Anna formaría el núcleo de esos equipos (Fuente: Kanen\, 2026-1
- 2-19 · Haruki Raiden\, 2026-12-19 · IWinToLose Gaming\, 2026-12-22)\n- Q
- ingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: Kanen\, 2026-12
- -12)\n\nTIRADAS:\n- Conteo F2P: ~17.120 Astritas + 22 Radiant Tides ≈ 13
- 6 tiradas limitadas (~129 si todo va al banner de personaje) · con Lunite
-  ~160 · con Lunite + pase ~169 (Fuente: TopUpLive\, 2026-12-24)\n- Anna: 
- de momento aporta poco (Lynae y Suoming con Hsin ya rinden bien) pero mejo
- rará cuando salga su DPS de Concordia (aún sin anunciar) (Fuente: Kanen\
- , 2026-12-19)\n- Anna: buena inversión como comodín (Impacto y ataque b
- ásico) · tirar solo con lo ahorrado y sin ir por su arma a toda costa (F
- uente: Haruki Raiden\, 2026-12-19)\n- Lucielle: no tirar salvo que guste 
- · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n\nFuentes: 
- fpsgen · Timesaver · TopUpLive · The Click.\nRevisado: 2026-12-26.
+ nos · sin Mornye pierde muchos bufos · el set Neón solo rinde completo 
+ con Mornye en el equipo (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\,
+  2026-12-19 · Haruki Raiden\, 2026-12-24)\n- Anna frente a Lynae con Aeme
+ ath: rinden casi igual · Lynae da +24% de daño a todo el equipo y Anna +
+ 40% solo al DPS · Lynae es más cómoda: con Anna hay que hacer bien la r
+ uptura de tonalidad o se pierde mucho daño · los puntos de impulso de An
+ na exigen gastar 40 de Sed de sangre con el 4.º básico y tener a Mornye 
+ o Lucilla · Lynae sirve con cualquier equipo (Fuente: Haruki Raiden\, 202
+ 6-12-24 · Kanen\, 2026-12-19)\n- Anna en Concordia (comodín de ataque b
+ ásico): Suoming + Anna + Mornye (mejor que con Shorekeeper porque Anna bu
+ fa más con Mornye) · también Camellya / Brant / Encore / Cantarella · 
+ Suoming y Brant son los más fuertes · aún no hay DPS de Concordia · su
+  outro no tiene condiciones en Concordia · con Luuk funciona pero sin sin
+ ergia perfecta (pide respuesta Atención en los tres y a Mornye) (Fuente: 
+ IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19 · Haruki Raiden\, 20
+ 26-12-24)\n- Anna F2P: S0 es sólido y no necesita copias salvo como DPS p
+ rincipal · su arma firma (+24% de daño al equipo) es la mejor pero suma 
+ solo ~8-10% al equipo frente a un Rectificador F2P como Augment (Fuente: I
+ WinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19)\n- Anna build y rotac
+ ión: su mecánica clave es Sed de sangre (la definitiva da 40 puntos · e
+ l 4.º básico seguido gasta 40 y da +40% de daño al personaje entrante 
+ · si se guardan los puntos hasta la habilidad potenciada suben su daño h
+ asta +200%) · en Concordia gana 2 puntos por respuesta (máx 100) y en Im
+ pacto 10 por personaje que responde · rotación: intro + habilidad → de
+ finitiva para cancelar → estado potenciado → 4 básicos seguidos → h
+ abilidad especial → eco → outro · prioridad: circuito forte > definit
+ iva > básicos > habilidad > intro · ecos: set Carrete para Impacto / Ne
+ ón solo con Mornye / Nubes sirve en cualquier equipo / el set nuevo de Es
+ pinas es el mejor pero pide un DPS con respuesta Concordia (aún no hay) 
+ · crítico en coste 4 · Fusión o ATK en coste 3 · ~120% de recarga · 
+ su arma firma es buena pero Anna vale la pena sin ella (Fuente: Haruki Rai
+ den\, 2026-12-24)\n- Lucielle: soporte que cura y bufa · se intuye que su
+ be la eficiencia de tonalidad como Mornye (¿una Mornye 2.0?) pero no se s
+ abe si servirá en Impacto · se espera para Concordia junto a un DPS espe
+ cífico aún sin anunciar · con Anna formaría el núcleo de esos equipos
+  (Fuente: Kanen\, 2026-12-19 · Haruki Raiden\, 2026-12-19 · IWinToLose G
+ aming\, 2026-12-22)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia 
+ (Fuente: Kanen\, 2026-12-12)\n\nTIRADAS:\n- Conteo F2P: ~17.120 Astritas +
+  22 Radiant Tides ≈ 136 tiradas limitadas (~129 si todo va al banner de 
+ personaje) · con Lunite ~160 · con Lunite + pase ~169 (Fuente: TopUpLive
+ \, 2026-12-24)\n- Anna: de momento aporta poco (Lynae y Suoming con Hsin y
+ a rinden bien) pero mejorará cuando salga su DPS de Concordia (aún sin a
+ nunciar) (Fuente: Kanen\, 2026-12-19)\n- Anna: vale la pena incluso sin su
+  arma · si tienes pocas Astritas puedes ahorrar para Lucielle · promete 
+ seguir siendo relevante y podría ser DPS principal en Concordia (E1 y E3 
+ refuerzan su daño personal · E2 poco atractiva) · tirar solo con lo aho
+ rrado y sin ir por su arma a toda costa (Fuente: Haruki Raiden\, 2026-12-2
+ 4)\n- Lucielle: no tirar salvo que guste · Lucy y Rebecca solo si gustan 
+ (Fuente: Kanen\, 2026-12-12)\n\nFuentes: fpsgen · Timesaver · TopUpLive 
+ · The Click.\nRevisado: 2026-12-31.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-f2@calendario-juegos
-DTSTAMP:20261226T223800Z
-SEQUENCE:6
+DTSTAMP:20261231T193600Z
+SEQUENCE:7
 DTSTART:20270114T030000Z
 DTEND:20270202T030000Z
 SUMMARY:Wuthering Waves 4.0 · Fase 2 - Lucielle
@@ -122,36 +142,56 @@ DESCRIPTION:Nombre de la versión: Embers of the Everbright\nEstado: CONFIR
  r Mechsuit gratis.\n\nEQUIPOS SUGERIDOS:\n- Anna en Tonalidad de Impacto: 
  Aemeath + Anna + Mornye (único equipo de Impacto hoy · Anna ocupa el pue
  sto de Lynae) · monofusión con Lupa en lugar de Mornye rinde bastante me
- nos · sin Mornye pierde muchos bufos (Fuente: IWinToLose Gaming\, 2026-12
- -22 · Kanen\, 2026-12-19 · Haruki Raiden\, 2026-12-19)\n- Anna frente a 
- Lynae con Aemeath: rinden casi igual · Lynae da +24% de daño a todo el e
- quipo y Anna +40% solo al DPS · Lynae es más cómoda: con Anna hay que h
- acer bien la ruptura de tonalidad o se pierde mucho daño (Fuente: Haruki 
- Raiden\, 2026-12-19 · Kanen\, 2026-12-19)\n- Anna en Concordia (comodín 
- de ataque básico): Suoming + Anna + Mornye (mejor que con Shorekeeper por
- que Anna bufa más con Mornye) · también Camellya / Brant / Encore / Can
- tarella · Suoming y Brant son los más fuertes · aún no hay DPS de Conc
- ordia (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19 · Har
- uki Raiden\, 2026-12-19)\n- Anna F2P: S0 es sólido y no necesita copias s
- alvo como DPS principal · su arma firma (+24% de daño al equipo) es la m
- ejor pero suma solo ~8-10% al equipo frente a un Rectificador F2P como Aug
- ment (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19)\n- Luc
- ielle: soporte que cura y bufa · se intuye que sube la eficiencia de tona
- lidad como Mornye (¿una Mornye 2.0?) pero no se sabe si servirá en Impac
- to · se espera para Concordia junto a un DPS específico aún sin anuncia
- r · con Anna formaría el núcleo de esos equipos (Fuente: Kanen\, 2026-1
- 2-19 · Haruki Raiden\, 2026-12-19 · IWinToLose Gaming\, 2026-12-22)\n- Q
- ingxiao (rerun fase 2): depende de Mornye o Denia (Fuente: Kanen\, 2026-12
- -12)\n\nTIRADAS:\n- Conteo F2P: ~17.120 Astritas + 22 Radiant Tides ≈ 13
- 6 tiradas limitadas (~129 si todo va al banner de personaje) · con Lunite
-  ~160 · con Lunite + pase ~169 (Fuente: TopUpLive\, 2026-12-24)\n- Anna: 
- de momento aporta poco (Lynae y Suoming con Hsin ya rinden bien) pero mejo
- rará cuando salga su DPS de Concordia (aún sin anunciar) (Fuente: Kanen\
- , 2026-12-19)\n- Anna: buena inversión como comodín (Impacto y ataque b
- ásico) · tirar solo con lo ahorrado y sin ir por su arma a toda costa (F
- uente: Haruki Raiden\, 2026-12-19)\n- Lucielle: no tirar salvo que guste 
- · Lucy y Rebecca solo si gustan (Fuente: Kanen\, 2026-12-12)\n\nFuentes: 
- fpsgen · Timesaver · TopUpLive · The Click.\nRevisado: 2026-12-26.
+ nos · sin Mornye pierde muchos bufos · el set Neón solo rinde completo 
+ con Mornye en el equipo (Fuente: IWinToLose Gaming\, 2026-12-22 · Kanen\,
+  2026-12-19 · Haruki Raiden\, 2026-12-24)\n- Anna frente a Lynae con Aeme
+ ath: rinden casi igual · Lynae da +24% de daño a todo el equipo y Anna +
+ 40% solo al DPS · Lynae es más cómoda: con Anna hay que hacer bien la r
+ uptura de tonalidad o se pierde mucho daño · los puntos de impulso de An
+ na exigen gastar 40 de Sed de sangre con el 4.º básico y tener a Mornye 
+ o Lucilla · Lynae sirve con cualquier equipo (Fuente: Haruki Raiden\, 202
+ 6-12-24 · Kanen\, 2026-12-19)\n- Anna en Concordia (comodín de ataque b
+ ásico): Suoming + Anna + Mornye (mejor que con Shorekeeper porque Anna bu
+ fa más con Mornye) · también Camellya / Brant / Encore / Cantarella · 
+ Suoming y Brant son los más fuertes · aún no hay DPS de Concordia · su
+  outro no tiene condiciones en Concordia · con Luuk funciona pero sin sin
+ ergia perfecta (pide respuesta Atención en los tres y a Mornye) (Fuente: 
+ IWinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19 · Haruki Raiden\, 20
+ 26-12-24)\n- Anna F2P: S0 es sólido y no necesita copias salvo como DPS p
+ rincipal · su arma firma (+24% de daño al equipo) es la mejor pero suma 
+ solo ~8-10% al equipo frente a un Rectificador F2P como Augment (Fuente: I
+ WinToLose Gaming\, 2026-12-22 · Kanen\, 2026-12-19)\n- Anna build y rotac
+ ión: su mecánica clave es Sed de sangre (la definitiva da 40 puntos · e
+ l 4.º básico seguido gasta 40 y da +40% de daño al personaje entrante 
+ · si se guardan los puntos hasta la habilidad potenciada suben su daño h
+ asta +200%) · en Concordia gana 2 puntos por respuesta (máx 100) y en Im
+ pacto 10 por personaje que responde · rotación: intro + habilidad → de
+ finitiva para cancelar → estado potenciado → 4 básicos seguidos → h
+ abilidad especial → eco → outro · prioridad: circuito forte > definit
+ iva > básicos > habilidad > intro · ecos: set Carrete para Impacto / Ne
+ ón solo con Mornye / Nubes sirve en cualquier equipo / el set nuevo de Es
+ pinas es el mejor pero pide un DPS con respuesta Concordia (aún no hay) 
+ · crítico en coste 4 · Fusión o ATK en coste 3 · ~120% de recarga · 
+ su arma firma es buena pero Anna vale la pena sin ella (Fuente: Haruki Rai
+ den\, 2026-12-24)\n- Lucielle: soporte que cura y bufa · se intuye que su
+ be la eficiencia de tonalidad como Mornye (¿una Mornye 2.0?) pero no se s
+ abe si servirá en Impacto · se espera para Concordia junto a un DPS espe
+ cífico aún sin anunciar · con Anna formaría el núcleo de esos equipos
+  (Fuente: Kanen\, 2026-12-19 · Haruki Raiden\, 2026-12-19 · IWinToLose G
+ aming\, 2026-12-22)\n- Qingxiao (rerun fase 2): depende de Mornye o Denia 
+ (Fuente: Kanen\, 2026-12-12)\n\nTIRADAS:\n- Conteo F2P: ~17.120 Astritas +
+  22 Radiant Tides ≈ 136 tiradas limitadas (~129 si todo va al banner de 
+ personaje) · con Lunite ~160 · con Lunite + pase ~169 (Fuente: TopUpLive
+ \, 2026-12-24)\n- Anna: de momento aporta poco (Lynae y Suoming con Hsin y
+ a rinden bien) pero mejorará cuando salga su DPS de Concordia (aún sin a
+ nunciar) (Fuente: Kanen\, 2026-12-19)\n- Anna: vale la pena incluso sin su
+  arma · si tienes pocas Astritas puedes ahorrar para Lucielle · promete 
+ seguir siendo relevante y podría ser DPS principal en Concordia (E1 y E3 
+ refuerzan su daño personal · E2 poco atractiva) · tirar solo con lo aho
+ rrado y sin ir por su arma a toda costa (Fuente: Haruki Raiden\, 2026-12-2
+ 4)\n- Lucielle: no tirar salvo que guste · Lucy y Rebecca solo si gustan 
+ (Fuente: Kanen\, 2026-12-12)\n\nFuentes: fpsgen · Timesaver · TopUpLive 
+ · The Click.\nRevisado: 2026-12-31.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
